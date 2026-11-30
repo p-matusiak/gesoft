@@ -53,8 +53,14 @@ class SitemapWriter
 
         foreach ($this->apps->keys() as $slug) {
             $urls[] = $this->urlXml('https://gesoft.pl/aplikacje/'.$slug, null, 'monthly', '0.8');
-            $urls[] = $this->urlXml('https://gesoft.pl/aplikacje/'.$slug.'/polityka-prywatnosci', null, 'yearly', '0.5');
-            $urls[] = $this->urlXml('https://gesoft.pl/aplikacje/'.$slug.'/regulamin', null, 'yearly', '0.5');
+            // apps with privacyUrl/termsUrl keep their legal documents on their own site
+            $app = $this->apps->find($slug);
+            if (! empty($app['privacy'])) {
+                $urls[] = $this->urlXml('https://gesoft.pl/aplikacje/'.$slug.'/polityka-prywatnosci', null, 'yearly', '0.5');
+            }
+            if (! empty($app['terms'])) {
+                $urls[] = $this->urlXml('https://gesoft.pl/aplikacje/'.$slug.'/regulamin', null, 'yearly', '0.5');
+            }
         }
 
         $xml = '<?xml version="1.0" encoding="UTF-8"?>'."\n"

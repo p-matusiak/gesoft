@@ -5,7 +5,7 @@ import { getArticleFaqs } from '@/data/articles-format'
 import { getCachedArticle, getCachedArticles } from '@/composables/useArticles'
 import { findService } from '@/data/services'
 import privacyPolicy from '@/data/privacy-policy.json'
-import { findApp } from '@/data/apps'
+import { findApp, appList } from '@/data/apps'
 import laravelMeta from '@/data/laravel-guide-meta.json'
 import vuePrimeVueMeta from '@/data/vue-primevue-guide-meta.json'
 
@@ -273,7 +273,7 @@ export function useSeo() {
       config = {
         title: 'Nasze oprogramowanie | GESOFT',
         description: 'Oprogramowanie tworzone i rozwijane przez GESOFT. Każda aplikacja ma opis, funkcje, politykę prywatności i regulamin.',
-        keywords: 'aplikacje, GESOFT, PinTrail, Android',
+        keywords: `aplikacje, GESOFT, ${appList().map((a) => a.name).join(', ')}, Android`,
         canonical: `${BASE_URL}/aplikacje`
       }
     }
@@ -285,6 +285,10 @@ export function useSeo() {
         return
       }
       const doc = appMatch[2]
+      // apps whose legal documents live on their own site (privacyUrl/termsUrl) have no page here
+      if ((doc === 'polityka-prywatnosci' && !publishedApp.privacy) || (doc === 'regulamin' && !publishedApp.terms)) {
+        return
+      }
       if (doc === 'polityka-prywatnosci') {
         seoKey = 'app-privacy'
         config = {

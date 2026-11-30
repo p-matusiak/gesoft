@@ -43,7 +43,7 @@
                   <router-link :to="`/aplikacje/${app.slug}`" class="gx-btn">
                     Zobacz aplikację <span class="gx-arrow" aria-hidden="true">→</span>
                   </router-link>
-                  <a v-if="app.playUrl" :href="app.playUrl" class="gx-ghost">Pobierz z Google Play</a>
+                  <GooglePlayBadge v-if="app.playUrl" :href="app.playUrl" :app-name="app.name" />
                 </div>
               </div>
 
@@ -84,6 +84,7 @@
 import PageHeader from '@/components/common/PageHeader.vue'
 import AppImage from '@/components/apps/AppImage.vue'
 import PhoneMock from '@/components/apps/PhoneMock.vue'
+import GooglePlayBadge from '@/components/apps/GooglePlayBadge.vue'
 import { appList } from '@/data/apps'
 
 const apps = appList()

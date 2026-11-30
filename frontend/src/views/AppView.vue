@@ -34,9 +34,9 @@
                 </div>
               </dl>
               <p class="mt-2 text-sm text-gray-600">{{ app.platformNote }}</p>
-              <div v-if="app.appUrl || app.playUrl" class="mt-6 flex flex-wrap gap-3">
-                <a v-if="app.appUrl" :href="app.appUrl" class="btn-primary">Otwórz Warun PG</a>
-                <a v-if="app.playUrl" :href="app.playUrl" class="btn-secondary">Pobierz z Google Play</a>
+              <div v-if="app.appUrl || app.playUrl" class="mt-6 flex flex-wrap items-center gap-4">
+                <GooglePlayBadge v-if="app.playUrl" :href="app.playUrl" :app-name="app.name" />
+                <a v-if="app.appUrl" :href="app.appUrl" class="btn-primary">{{ app.appUrlLabel || `Otwórz ${app.name}` }}</a>
               </div>
             </div>
           </div>
@@ -170,12 +170,14 @@
           <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Dokumenty i informacje</h2>
           <ul class="space-y-3 text-gray-800">
             <li>
-              <router-link :to="`/aplikacje/${app.slug}/polityka-prywatnosci`" class="text-brand-600 hover:text-brand-700 font-medium">
+              <a v-if="app.privacyUrl" :href="app.privacyUrl" class="text-brand-600 hover:text-brand-700 font-medium">Polityka prywatności</a>
+              <router-link v-else :to="`/aplikacje/${app.slug}/polityka-prywatnosci`" class="text-brand-600 hover:text-brand-700 font-medium">
                 Polityka prywatności
               </router-link>
             </li>
             <li>
-              <router-link :to="`/aplikacje/${app.slug}/regulamin`" class="text-brand-600 hover:text-brand-700 font-medium">
+              <a v-if="app.termsUrl" :href="app.termsUrl" class="text-brand-600 hover:text-brand-700 font-medium">Regulamin</a>
+              <router-link v-else :to="`/aplikacje/${app.slug}/regulamin`" class="text-brand-600 hover:text-brand-700 font-medium">
                 Regulamin
               </router-link>
             </li>
@@ -216,6 +218,7 @@ import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import AppImage from '@/components/apps/AppImage.vue'
 import PhoneMock from '@/components/apps/PhoneMock.vue'
+import GooglePlayBadge from '@/components/apps/GooglePlayBadge.vue'
 import { findApp } from '@/data/apps'
 
 const route = useRoute()
