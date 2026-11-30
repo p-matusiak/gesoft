@@ -16,6 +16,7 @@
     <Footer v-if="!isAdminRoute" />
     <SalesChat v-if="!isAdminRoute" />
     <ExitIntentPopup v-if="!isAdminRoute" />
+    <CookieConsent v-if="!isAdminRoute" />
   </div>
 </template>
 
@@ -26,6 +27,7 @@ import NavBar from '@/components/layout/NavBar.vue'
 import Footer from '@/components/layout/Footer.vue'
 import SalesChat from '@/components/common/SalesChat.vue'
 import ExitIntentPopup from '@/components/common/ExitIntentPopup.vue'
+import CookieConsent from '@/components/common/CookieConsent.vue'
 import { useSeo } from '@/composables/useSeo'
 import { viewTransitionState } from '@/router/portfolioViewTransition'
 

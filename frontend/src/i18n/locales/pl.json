@@ -7,7 +7,9 @@
     "portfolio": "Inspiracje",
     "apps": "Nasze oprogramowanie",
     "articles": "Artykuły",
-    "contact": "Kontakt"
+    "contact": "Kontakt",
+    "allServices": "Wszystkie usługi",
+    "servicesMenu": "Pokaż listę usług"
   },
   "hero": {
     "badge": "GESOFT · Paweł Matusiak",
@@ -397,6 +399,15 @@
           "Dobór słów kluczowych",
           "Raport z rekomendacjami",
           "Analiza konkurencji"
+        ]
+      },
+      "marketing": {
+        "title": "Marketing i Social Media",
+        "description": "Prowadzimy firmowe profile na Facebooku, Instagramie, TikToku i X: harmonogram, grafiki, rolki, moderacja i miesięczne raporty.",
+        "features": [
+          "Pakiety od 990 zł netto/mies.",
+          "Grafiki, posty i krótkie wideo",
+          "Kampanie płatne jako osobne rozszerzenie"
         ]
       }
     },
@@ -1169,7 +1180,9 @@
     "quickLinks": "Szybkie linki",
     "services": "Usługi",
     "contact": "Kontakt",
-    "copyright": "Wszelkie prawa zastrzeżone."
+    "copyright": "Wszelkie prawa zastrzeżone.",
+    "privacy": "Polityka prywatności",
+    "cookieSettings": "Ustawienia cookies"
   },
   "author": {
     "role": "Założyciel / programista, GESOFT",
@@ -1383,5 +1396,50 @@
   "floatingCta": {
     "question": "Masz pytania?",
     "cta": "Porozmawiajmy"
+  },
+  "serviceInquiry": {
+    "name": "Imię i nazwisko lub firma",
+    "namePlaceholder": "Jan Kowalski / Nazwa firmy",
+    "email": "Email",
+    "emailPlaceholder": "twoj{'@'}email.pl",
+    "phone": "Telefon",
+    "phonePlaceholder": "+48 123 456 789",
+    "package": "Pakiet",
+    "packageNone": "Jeszcze nie wiem — doradźcie",
+    "channels": "Kanały",
+    "channelsHint": "Zaznacz te, które chcecie prowadzić.",
+    "ads": "Interesują nas też kampanie płatne (Meta Ads, TikTok Ads)",
+    "message": "Wiadomość",
+    "messagePlaceholder": "Czym zajmuje się firma, jakie profile już macie, czego oczekujecie…",
+    "required": "*",
+    "optional": "(opcjonalnie)",
+    "privacy": "Wysyłając formularz, przekazujesz nam dane, aby przygotować odpowiedź. Szczegóły w",
+    "privacyLink": "Polityce prywatności",
+    "submit": "Wyślij zapytanie",
+    "submitting": "Wysyłanie…",
+    "errors": {
+      "nameRequired": "Podaj imię i nazwisko lub nazwę firmy.",
+      "emailRequired": "Adres email jest wymagany.",
+      "emailInvalid": "Podaj prawidłowy adres email.",
+      "phoneInvalid": "Podaj prawidłowy numer telefonu.",
+      "messageRequired": "Napisz kilka słów o tym, czego potrzebujecie.",
+      "messageMin": "Wiadomość musi zawierać co najmniej 10 znaków.",
+      "summary": "Popraw zaznaczone pola i wyślij ponownie.",
+      "server": "Nie udało się wysłać zapytania. Spróbuj ponownie albo napisz na biuro{'@'}gesoft.pl."
+    },
+    "success": {
+      "title": "Dziękujemy za zapytanie!",
+      "body": "Odpowiemy z propozycją zakresu i ceny, zwykle w ciągu 24 godzin roboczych. Potwierdzenie wysłaliśmy na adres:",
+      "again": "Wyślij kolejne zapytanie"
+    },
+    "choose": "Zapytaj o ten pakiet"
+  },
+  "cookies": {
+    "title": "Pliki cookie",
+    "body": "Używamy plików niezbędnych do działania strony (np. sesja, zabezpieczenie formularzy, wybór języka). Za Twoją zgodą użyjemy też Google Analytics (statystyki odwiedzin) i Google Ads (pomiar skuteczności reklam). Bez zgody te skrypty się nie uruchomią.",
+    "policy": "Polityka prywatności",
+    "accept": "Zaakceptuj",
+    "reject": "Odrzuć",
+    "settings": "Ustawienia cookies"
   }
 }

@@ -14,13 +14,14 @@ class NewContactNotificationMail extends Mailable
     use Queueable, SerializesModels;
 
     public function __construct(
-        public ContactRequest $contactRequest
+        public ContactRequest $contactRequest,
+        public ?string $service = null,
     ) {}
 
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Nowe Zapytanie',
+            subject: $this->service ? 'Nowe zapytanie: '.$this->service : 'Nowe Zapytanie',
         );
     }
 

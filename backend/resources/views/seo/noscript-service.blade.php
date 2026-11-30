@@ -7,6 +7,9 @@
     </nav>
     <h1>{{ $service['h1'] }}</h1>
     <p>{{ $service['lead'] }}</p>
+    @if (! empty($service['leadMore']))
+        <p>{{ $service['leadMore'] }}</p>
+    @endif
     @foreach ($service['sections'] ?? [] as $section)
         <h2>{{ $section['title'] }}</h2>
         @if (! empty($section['text']))
@@ -20,6 +23,27 @@
             </ul>
         @endif
     @endforeach
+    @if (! empty($service['packages']))
+        <h2>{{ $service['packagesTitle'] ?? ($locale === 'en' ? 'Packages' : 'Pakiety') }}</h2>
+        @foreach ($service['packages'] as $package)
+            <h3>{{ $package['name'] }} — {{ $package['price'] }} {{ $package['period'] ?? '' }}</h3>
+            <p>{{ $package['channels'] ?? '' }}</p>
+            <ul>
+                @foreach ($package['stats'] ?? [] as $stat)
+                    <li>{{ $stat['label'] }}: {{ $stat['value'] }}</li>
+                @endforeach
+                @foreach ($package['includes'] ?? [] as $item)
+                    <li>{{ $item }}</li>
+                @endforeach
+            </ul>
+        @endforeach
+        @if (! empty($service['packagesNote']))
+            <p>{{ $service['packagesNote'] }}</p>
+        @endif
+        @if (! empty($service['adsNote']))
+            <p>{{ $service['adsNote'] }}</p>
+        @endif
+    @endif
     @if (! empty($service['faq']))
         <h2>{{ $locale === 'en' ? 'Frequently asked questions' : 'Najczęściej zadawane pytania' }}</h2>
         <dl>

@@ -764,5 +764,313 @@
         "lawweb"
       ]
     }
+  },
+  "marketing-social-media": {
+    "pl": {
+      "navLabel": "Marketing i Social Media",
+      "seoTitle": "Marketing i Social Media – prowadzenie profili FB, IG, TikTok | GESOFT",
+      "h1": "Marketing i Social Media",
+      "description": "Prowadzenie profili firmowych na Facebooku, Instagramie, TikToku i X: harmonogram, grafiki, rolki, moderacja i raporty. Pakiety od 990 zł netto/mies.",
+      "keywords": "marketing w social media, prowadzenie social media dla firm, prowadzenie profilu Facebook, Instagram dla firmy, TikTok dla firm, GESOFT",
+      "lead": "Klienci coraz częściej sprawdzają firmę na Facebooku czy Instagramie, zanim zadzwonią albo wejdą na stronę. Regularne, przemyślane publikacje budują rozpoznawalność marki, pokazują, że firma działa, i dają klientom prosty kanał kontaktu — w komentarzach i wiadomościach.",
+      "leadMore": "Prowadzimy profile firmowe na Facebooku, Instagramie, TikToku i X: planujemy treści, przygotowujemy grafiki, posty i krótkie wideo, publikujemy je i odpowiadamy na komentarze. Kampanie płatne możemy dołożyć jako rozszerzenie — z osobnym budżetem reklamowym.",
+      "offerCta": "Poproś o ofertę",
+      "sections": [
+        {
+          "title": "Zakres usługi",
+          "text": "Każdy pakiet obejmuje przygotowanie i publikację treści. Konkretną liczbę postów, relacji i wideo opisują pakiety poniżej.",
+          "items": [
+            "Prowadzenie profili firmowych: Facebook, Instagram, TikTok i X",
+            "Harmonogram publikacji na cały miesiąc, przesyłany do akceptacji przed startem",
+            "Grafiki i posty z tekstami dopasowanymi do każdego kanału",
+            "Krótkie wideo: rolki, TikToki i Stories",
+            "Edycja zdjęć i filmów, które nam dostarczacie",
+            "Moderacja komentarzy i odpowiedzi na wiadomości w ustalonych godzinach",
+            "Miesięczny raport: zasięgi, interakcje, najlepsze publikacje i plan zmian",
+            "Sesje zdjęciowe i nagrania wideo na miejscu — tylko po wcześniejszym uzgodnieniu, wyceniane osobno"
+          ]
+        },
+        {
+          "title": "Kampanie reklamowe — osobno",
+          "text": "Kampanie płatne (Meta Ads na Facebooku i Instagramie, TikTok Ads i inne) nie wchodzą w skład pakietów. Budżet reklamowy płacicie bezpośrednio platformie, a za przygotowanie, prowadzenie i rozliczenie kampanii doliczamy prowizję od budżetu, ustalaną w ofercie. Dzięki temu zawsze widać, ile kosztują treści, a ile reklama."
+        }
+      ],
+      "packagesTitle": "Pakiety i ceny",
+      "packagesIntro": "Trzy warianty prowadzenia profili. Pakiet można zmienić z miesiąca na miesiąc.",
+      "packages": [
+        {
+          "id": "podstawowy",
+          "name": "Pakiet Podstawowy",
+          "price": "990 zł",
+          "period": "netto / mies.",
+          "channels": "1 kanał, np. Facebook albo Instagram",
+          "stats": [
+            {
+              "label": "Posty",
+              "value": "8"
+            },
+            {
+              "label": "Relacje (Stories)",
+              "value": "4"
+            },
+            {
+              "label": "Krótkie wideo",
+              "value": "—"
+            }
+          ],
+          "includes": [
+            "Grafiki i teksty postów",
+            "Harmonogram publikacji",
+            "Moderacja komentarzy",
+            "Miesięczny raport"
+          ]
+        },
+        {
+          "id": "rozszerzony",
+          "name": "Pakiet Rozszerzony",
+          "price": "1 490 zł",
+          "period": "netto / mies.",
+          "channels": "2 kanały, np. Facebook i Instagram",
+          "featured": true,
+          "stats": [
+            {
+              "label": "Posty",
+              "value": "12"
+            },
+            {
+              "label": "Relacje (Stories)",
+              "value": "8"
+            },
+            {
+              "label": "Krótkie wideo (rolki)",
+              "value": "2"
+            }
+          ],
+          "includes": [
+            "Wszystko z pakietu Podstawowego",
+            "Strategia contentu na start",
+            "Montaż krótkich wideo i edycja Waszych materiałów",
+            "Raport z rekomendacjami na kolejny miesiąc"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Pakiet Premium",
+          "price": "1 990 zł",
+          "period": "netto / mies.",
+          "channels": "3–4 kanały: Facebook, Instagram, TikTok, X",
+          "stats": [
+            {
+              "label": "Posty",
+              "value": "16"
+            },
+            {
+              "label": "Relacje (Stories)",
+              "value": "12"
+            },
+            {
+              "label": "Krótkie wideo (rolki)",
+              "value": "4"
+            }
+          ],
+          "includes": [
+            "Wszystko z pakietu Rozszerzonego",
+            "Comiesięczna analiza wyników i optymalizacja treści",
+            "Rekomendacje do kampanii płatnych (samą obsługę reklam zamawia się osobno)",
+            "Priorytetowa moderacja komentarzy i wiadomości"
+          ]
+        }
+      ],
+      "packagesNote": "Ceny są orientacyjne (do potwierdzenia w ofercie), podane netto, i obejmują wyłącznie prowadzenie treści. Nie zawierają budżetu reklamowego ani sesji foto/wideo na miejscu.",
+      "adsNote": "Kampanie płatne (Meta Ads, TikTok Ads) można dołożyć do każdego pakietu jako rozszerzenie: budżet reklamowy płacicie platformie, a za obsługę kampanii doliczamy prowizję od budżetu.",
+      "faq": [
+        {
+          "q": "Jakie materiały musimy przygotować?",
+          "a": "Na start: logo, kolory, dostęp do profili i krótką rozmowę o ofercie. Zdjęcia i filmy z firmy bardzo pomagają — edytujemy je pod każdy kanał. Jeśli ich nie macie, pracujemy na grafikach, a sesję na miejscu możemy uzgodnić osobno."
+        },
+        {
+          "q": "Czy kampanie reklamowe są w cenie pakietu?",
+          "a": "Nie. Pakiet to treści i moderacja. Reklamy to osobny budżet płacony platformie plus prowizja za obsługę — oba koszty widzicie oddzielnie."
+        },
+        {
+          "q": "Kto zatwierdza posty przed publikacją?",
+          "a": "Wy. Harmonogram z gotowymi postami wysyłamy z wyprzedzeniem, a publikujemy dopiero po akceptacji."
+        },
+        {
+          "q": "Na jak długo podpisujemy umowę?",
+          "a": "Rozliczamy się miesięcznie, a okres współpracy ustalamy w ofercie. Efekty działań organicznych widać zwykle po kilku miesiącach regularnych publikacji, dlatego nie obiecujemy cudów po pierwszym tygodniu."
+        },
+        {
+          "q": "Czy gwarantujecie liczbę obserwujących albo sprzedaż?",
+          "a": "Nie. Gwarantujemy uzgodnioną liczbę publikacji, terminowość i rzetelny raport. Liczby obserwujących kupionych „na szybko” nie przekładają się na klientów."
+        }
+      ],
+      "inquiry": {
+        "source": "marketing-social-media",
+        "title": "Poproś o ofertę",
+        "subtitle": "Napisz, jakie kanały prowadzicie i czego oczekujecie. Odpowiemy z propozycją zakresu i ceny.",
+        "channels": [
+          "Facebook",
+          "Instagram",
+          "TikTok",
+          "X"
+        ]
+      },
+      "relatedArticles": [],
+      "relatedInspirations": []
+    },
+    "en": {
+      "navLabel": "Marketing & Social Media",
+      "seoTitle": "Marketing & Social Media – FB, IG, TikTok management | GESOFT",
+      "h1": "Marketing & Social Media",
+      "description": "Company profile management on Facebook, Instagram, TikTok and X: content plan, graphics, reels, moderation and reports. Packages from PLN 990 net/month.",
+      "keywords": "social media marketing, social media management for companies, Facebook page management, Instagram for business, TikTok for business, GESOFT",
+      "lead": "Customers increasingly check a company on Facebook or Instagram before they call or visit the website. Regular, well-planned posts build brand recognition, show that the business is active and give customers a simple way to get in touch — in comments and messages.",
+      "leadMore": "We run company profiles on Facebook, Instagram, TikTok and X: we plan content, prepare graphics, posts and short videos, publish them and reply to comments. Paid campaigns can be added as an extension — with a separate ad budget.",
+      "offerCta": "Request a quote",
+      "sections": [
+        {
+          "title": "What the service covers",
+          "text": "Every package covers creating and publishing content. The exact number of posts, stories and videos is listed in the packages below.",
+          "items": [
+            "Company profile management: Facebook, Instagram, TikTok and X",
+            "A monthly publishing schedule, sent for approval before it starts",
+            "Graphics and posts with copy tailored to each channel",
+            "Short videos: reels, TikToks and Stories",
+            "Editing photos and videos you provide",
+            "Comment moderation and replies to messages within agreed hours",
+            "Monthly report: reach, engagement, best posts and planned changes",
+            "On-site photo and video sessions — only when agreed in advance, priced separately"
+          ]
+        },
+        {
+          "title": "Ad campaigns — separately",
+          "text": "Paid campaigns (Meta Ads on Facebook and Instagram, TikTok Ads and others) are not part of the packages. You pay the ad budget directly to the platform, and we add a commission on the budget for setting up, running and reporting the campaigns, agreed in the quote. That way it is always clear what content costs and what advertising costs."
+        }
+      ],
+      "packagesTitle": "Packages and prices",
+      "packagesIntro": "Three ways to run your profiles. You can switch packages month to month.",
+      "packages": [
+        {
+          "id": "podstawowy",
+          "name": "Basic",
+          "price": "PLN 990",
+          "period": "net / month",
+          "channels": "1 channel, e.g. Facebook or Instagram",
+          "stats": [
+            {
+              "label": "Posts",
+              "value": "8"
+            },
+            {
+              "label": "Stories",
+              "value": "4"
+            },
+            {
+              "label": "Short videos",
+              "value": "—"
+            }
+          ],
+          "includes": [
+            "Graphics and post copy",
+            "Publishing schedule",
+            "Comment moderation",
+            "Monthly report"
+          ]
+        },
+        {
+          "id": "rozszerzony",
+          "name": "Extended",
+          "price": "PLN 1,490",
+          "period": "net / month",
+          "channels": "2 channels, e.g. Facebook and Instagram",
+          "featured": true,
+          "stats": [
+            {
+              "label": "Posts",
+              "value": "12"
+            },
+            {
+              "label": "Stories",
+              "value": "8"
+            },
+            {
+              "label": "Short videos (reels)",
+              "value": "2"
+            }
+          ],
+          "includes": [
+            "Everything in Basic",
+            "Content strategy to start with",
+            "Short video editing and editing of your materials",
+            "Report with recommendations for the next month"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium",
+          "price": "PLN 1,990",
+          "period": "net / month",
+          "channels": "3–4 channels: Facebook, Instagram, TikTok, X",
+          "stats": [
+            {
+              "label": "Posts",
+              "value": "16"
+            },
+            {
+              "label": "Stories",
+              "value": "12"
+            },
+            {
+              "label": "Short videos (reels)",
+              "value": "4"
+            }
+          ],
+          "includes": [
+            "Everything in Extended",
+            "Monthly performance analysis and content optimisation",
+            "Recommendations for paid campaigns (ad management is ordered separately)",
+            "Priority moderation of comments and messages"
+          ]
+        }
+      ],
+      "packagesNote": "Prices are indicative (to be confirmed in the quote), net of VAT, and cover content management only. They do not include the ad budget or on-site photo/video sessions.",
+      "adsNote": "Paid campaigns (Meta Ads, TikTok Ads) can be added to any package as an extension: you pay the ad budget to the platform, and we add a commission on the budget for running the campaigns.",
+      "faq": [
+        {
+          "q": "What materials do we need to provide?",
+          "a": "To start: your logo, colours, access to the profiles and a short conversation about your offer. Photos and videos from your business help a lot — we edit them for each channel. If you have none, we work with graphics, and an on-site session can be agreed separately."
+        },
+        {
+          "q": "Are ad campaigns included in the package?",
+          "a": "No. A package covers content and moderation. Ads are a separate budget paid to the platform plus a management commission — you see both costs separately."
+        },
+        {
+          "q": "Who approves posts before they go live?",
+          "a": "You do. We send the schedule with ready posts in advance and publish only after approval."
+        },
+        {
+          "q": "How long is the contract?",
+          "a": "We bill monthly and agree the term in the quote. Organic results usually show after a few months of regular posting, so we do not promise miracles in the first week."
+        },
+        {
+          "q": "Do you guarantee followers or sales?",
+          "a": "No. We guarantee the agreed number of posts, punctuality and an honest report. Followers bought in a hurry do not turn into customers."
+        }
+      ],
+      "inquiry": {
+        "source": "marketing-social-media",
+        "title": "Request a quote",
+        "subtitle": "Tell us which channels you run and what you expect. We will reply with a proposed scope and price.",
+        "channels": [
+          "Facebook",
+          "Instagram",
+          "TikTok",
+          "X"
+        ]
+      },
+      "relatedArticles": [],
+      "relatedInspirations": []
+    }
   }
 }

@@ -1,0 +1,118 @@
+{
+  "pl": {
+    "seoTitle": "Polityka prywatności i plików cookie | GESOFT",
+    "description": "Jak GESOFT przetwarza dane z formularzy i czatu oraz jakich plików cookie używa strona gesoft.pl. Analityka i reklamy Google działają tylko po wyrażeniu zgody.",
+    "title": "Polityka prywatności i plików cookie",
+    "updated": "Ostatnia aktualizacja: 30 listopada 2026",
+    "sections": [
+      {
+        "heading": "1. Administrator danych",
+        "paragraphs": [
+          "Administratorem danych osobowych zbieranych przez stronę gesoft.pl jest GESOFT Paweł Matusiak, NIP 9372553467, ul. Wielkopolska 38/2, 43-300 Bielsko-Biała.",
+          "W sprawach dotyczących danych osobowych napisz na biuro@gesoft.pl albo zadzwoń: +48 517 123 374."
+        ]
+      },
+      {
+        "heading": "2. Formularze kontaktowe i zapytania ofertowe",
+        "paragraphs": [
+          "Gdy wysyłasz formularz (kontaktowy albo zapytanie o usługę, np. Marketing i Social Media), przetwarzamy podane dane: e-mail, opcjonalnie imię lub nazwę firmy, telefon, wybrany pakiet i kanały oraz treść wiadomości.",
+          "Dane wykorzystujemy, żeby odpowiedzieć na zapytanie, przygotować ofertę i prowadzić korespondencję (art. 6 ust. 1 lit. b i f RODO). Zapytania zapisujemy w bazie danych strony, a powiadomienie trafia do nas e-mailem i SMS-em.",
+          "Dane przechowujemy przez czas korespondencji i ewentualnej współpracy, a potem do upływu okresu przedawnienia roszczeń."
+        ]
+      },
+      {
+        "heading": "3. Czat na stronie",
+        "paragraphs": [
+          "Wiadomości wpisane w czacie są przesyłane do zewnętrznego dostawcy modelu językowego, który generuje odpowiedź. Nie wpisuj w czacie danych wrażliwych. Jeśli chcesz, żebyśmy się z Tobą skontaktowali, użyj formularza."
+        ]
+      },
+      {
+        "heading": "4. Odbiorcy danych",
+        "paragraphs": [
+          "Dane mogą trafić do dostawców, którzy działają na nasze zlecenie: hostingu serwera, wysyłki e-maili (Resend), powiadomień SMS (SMSAPI), modelu językowego obsługującego czat (Groq) oraz — tylko po wyrażeniu zgody — Google (Google Analytics, Google Ads, Google Tag Manager).",
+          "Niektórzy z tych dostawców mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym; w takim przypadku na podstawie standardowych klauzul umownych lub decyzji Komisji Europejskiej o odpowiednim stopniu ochrony."
+        ]
+      },
+      {
+        "heading": "5. Pliki cookie i podobne technologie",
+        "paragraphs": [
+          "Niezbędne (bez zgody): ciasteczko sesji (laravel_session) i zabezpieczenia formularzy (XSRF-TOKEN), zapis wybranego języka oraz Twojej decyzji w sprawie cookies (localStorage: locale, gesoft-consent), a także informacje, czy pokazaliśmy już okno powitalne czatu lub okienko przy wyjściu ze strony. Bez nich strona nie działa poprawnie.",
+          "Analityczne (tylko za zgodą): Google Analytics 4 — anonimowe statystyki odwiedzin, np. które podstrony są czytane i skąd przychodzą odwiedzający (pliki _ga, _ga_*).",
+          "Reklamowe (tylko za zgodą): Google Ads — pomiar skuteczności naszych reklam, np. czy ktoś po kliknięciu reklamy wysłał zapytanie (pliki _gcl_* i pliki Google).",
+          "Do czasu kliknięcia „Zaakceptuj” skrypty Google nie są w ogóle ładowane (Google Consent Mode v2, wartości domyślne: odmowa). Decyzję możesz zmienić w każdej chwili przyciskiem „Ustawienia cookies” w stopce strony; po odmowie usuwamy pliki _ga i _gcl_ zapisane wcześniej w naszej domenie."
+        ]
+      },
+      {
+        "heading": "6. Twoje prawa",
+        "paragraphs": [
+          "Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przeniesienia oraz wniesienia sprzeciwu. Zgodę na cookies analityczne i reklamowe możesz wycofać w dowolnym momencie — nie wpływa to na zgodność z prawem wcześniejszego przetwarzania.",
+          "Masz też prawo wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa)."
+        ]
+      },
+      {
+        "heading": "7. Zmiany polityki",
+        "paragraphs": [
+          "Gdy zmienimy sposób przetwarzania danych lub listę narzędzi, zaktualizujemy tę stronę i datę na górze."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "seoTitle": "Privacy and cookie policy | GESOFT",
+    "description": "How GESOFT processes data from forms and chat, and which cookies gesoft.pl uses. Google Analytics and ads run only after you consent.",
+    "title": "Privacy and cookie policy",
+    "updated": "Last updated: 30 November 2026",
+    "sections": [
+      {
+        "heading": "1. Data controller",
+        "paragraphs": [
+          "The controller of personal data collected by gesoft.pl is GESOFT Paweł Matusiak, VAT ID (NIP) 9372553467, ul. Wielkopolska 38/2, 43-300 Bielsko-Biała, Poland.",
+          "For any data protection matter, email biuro@gesoft.pl or call +48 517 123 374."
+        ]
+      },
+      {
+        "heading": "2. Contact forms and quote requests",
+        "paragraphs": [
+          "When you send a form (contact form or a service enquiry, e.g. Marketing & Social Media) we process the data you provide: email, optionally your name or company, phone, chosen package and channels, and your message.",
+          "We use it to answer the enquiry, prepare a quote and correspond with you (Art. 6(1)(b) and (f) GDPR). Enquiries are stored in the site database and we are notified by email and SMS.",
+          "We keep the data for the duration of our correspondence and any cooperation, and then until claims become time-barred."
+        ]
+      },
+      {
+        "heading": "3. Website chat",
+        "paragraphs": [
+          "Messages typed into the chat are sent to an external language-model provider that generates the reply. Do not enter sensitive data in the chat. If you want us to contact you, use the form."
+        ]
+      },
+      {
+        "heading": "4. Recipients",
+        "paragraphs": [
+          "Data may be processed by providers acting on our behalf: server hosting, email delivery (Resend), SMS notifications (SMSAPI), the language model behind the chat (Groq) and — only with your consent — Google (Google Analytics, Google Ads, Google Tag Manager).",
+          "Some of these providers may process data outside the European Economic Area; in that case on the basis of standard contractual clauses or a European Commission adequacy decision."
+        ]
+      },
+      {
+        "heading": "5. Cookies and similar technologies",
+        "paragraphs": [
+          "Necessary (no consent needed): the session cookie (laravel_session) and form protection (XSRF-TOKEN), your language choice and your cookie decision (localStorage: locale, gesoft-consent), and whether we have already shown the chat greeting or the exit popup. The site does not work properly without them.",
+          "Analytics (consent only): Google Analytics 4 — anonymous visit statistics, e.g. which pages are read and where visitors come from (_ga, _ga_* cookies).",
+          "Advertising (consent only): Google Ads — measuring how our ads perform, e.g. whether someone sent an enquiry after clicking an ad (_gcl_* and Google cookies).",
+          "Until you click “Accept”, Google scripts are not loaded at all (Google Consent Mode v2, defaults: denied). You can change your decision at any time with the “Cookie settings” button in the footer; after you reject, we delete _ga and _gcl_ cookies previously set on our domain."
+        ]
+      },
+      {
+        "heading": "6. Your rights",
+        "paragraphs": [
+          "You have the right to access, rectify, erase, restrict and port your data and to object to processing. You can withdraw consent to analytics and advertising cookies at any time — this does not affect the lawfulness of earlier processing.",
+          "You may also lodge a complaint with the President of the Personal Data Protection Office (UODO, ul. Stawki 2, 00-193 Warsaw)."
+        ]
+      },
+      {
+        "heading": "7. Changes",
+        "paragraphs": [
+          "When we change how we process data or which tools we use, we will update this page and the date at the top."
+        ]
+      }
+    ]
+  }
+}

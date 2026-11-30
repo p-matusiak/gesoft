@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { getArticleFaqs } from '@/data/articles-format'
 import { getCachedArticle, getCachedArticles } from '@/composables/useArticles'
 import { findService } from '@/data/services'
+import privacyPolicy from '@/data/privacy-policy.json'
 import { findApp } from '@/data/apps'
 import laravelMeta from '@/data/laravel-guide-meta.json'
 import vuePrimeVueMeta from '@/data/vue-primevue-guide-meta.json'
@@ -103,6 +104,12 @@ const seoConfig = {
   }
 }
 
+seoConfig.privacy = Object.fromEntries(Object.entries(privacyPolicy).map(([lang, doc]) => [lang, {
+  title: doc.seoTitle,
+  description: doc.description,
+  keywords: lang === 'pl' ? 'polityka prywatności, cookies, RODO, GESOFT' : 'privacy policy, cookies, GDPR, GESOFT'
+}]))
+
 // Route to SEO key mapping
 const routeToSeoKey = {
   '/': 'home',
@@ -110,7 +117,8 @@ const routeToSeoKey = {
   '/uslugi': 'services',
   '/technologie': 'technologies',
   '/portfolio': 'portfolio',
-  '/kontakt': 'contact'
+  '/kontakt': 'contact',
+  '/polityka-prywatnosci': 'privacy'
 }
 
 function setMetaTag(name, content, isProperty = false) {

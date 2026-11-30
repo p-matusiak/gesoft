@@ -190,7 +190,7 @@ class SpaSeoInjector
 
     private function isPublicPage(string $path): bool
     {
-        return in_array($path, ['/', '/o-nas', '/uslugi', '/technologie', '/portfolio', '/kontakt'], true);
+        return in_array($path, ['/', '/o-nas', '/uslugi', '/technologie', '/portfolio', '/kontakt', '/polityka-prywatnosci'], true);
     }
 
     private function pageNoscript(string $path, string $locale): string
@@ -203,6 +203,7 @@ class SpaSeoInjector
             '/o-nas' => view('seo.noscript-about', ['locale' => $locale])->render(),
             '/uslugi' => view('seo.noscript-services', ['locale' => $locale, 'services' => $services])->render(),
             '/technologie' => view('seo.noscript-technologies', ['locale' => $locale])->render(),
+            '/polityka-prywatnosci' => view('seo.noscript-privacy', ['policy' => $this->privacyPolicy($locale), 'locale' => $locale])->render(),
             default => $this->defaultNoscript($locale),
         };
     }
@@ -383,9 +384,35 @@ class SpaSeoInjector
             'provider' => $this->organizationJsonLd($locale),
             'areaServed' => 'PL',
         ];
+        if (! empty($service['packages'])) {
+            $serviceLd['hasOfferCatalog'] = [
+                '@type' => 'OfferCatalog',
+                'name' => $service['packagesTitle'] ?? $service['h1'],
+                'itemListElement' => array_map(fn (array $package) => [
+                    '@type' => 'Offer',
+                    'name' => $package['name'],
+                    'description' => $package['channels'] ?? '',
+                    'priceSpecification' => [
+                        '@type' => 'UnitPriceSpecification',
+                        'price' => preg_replace('/\D/', '', (string) $package['price']),
+                        'priceCurrency' => 'PLN',
+                        'valueAddedTaxIncluded' => false,
+                        'unitText' => $locale === 'en' ? 'month' : 'miesiąc',
+                    ],
+                ], $service['packages']),
+            ];
+        }
+        $breadcrumb = [
+            '@type' => 'BreadcrumbList',
+            'itemListElement' => [
+                ['@type' => 'ListItem', 'position' => 1, 'name' => 'GESOFT', 'item' => $this->localeUrl('/', $locale)],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => $locale === 'en' ? 'Services' : 'Usługi', 'item' => $this->localeUrl('/uslugi', $locale)],
+                ['@type' => 'ListItem', 'position' => 3, 'name' => $service['navLabel'], 'item' => $url],
+            ],
+        ];
         $jsonLd = [
             '@context' => 'https://schema.org',
-            '@graph' => [$this->organizationJsonLd($locale), $serviceLd],
+            '@graph' => [$this->organizationJsonLd($locale), $serviceLd, $breadcrumb],
         ];
         if ($faq !== []) {
             $jsonLd['@graph'][] = [
@@ -686,8 +713,8 @@ class SpaSeoInjector
                 'en' => ['title' => 'About - GESOFT | Paweł Matusiak', 'description' => 'GESOFT software house. We design and ship Laravel, Vue.js and Android apps. Quote in 24 hours, 6-month warranty.', 'keywords' => 'about us, GESOFT, team, experience, software company, web development'],
             ],
             '/uslugi' => [
-                'pl' => ['title' => 'Usługi - GESOFT | Strony, aplikacje, sklepy, CRM', 'description' => 'Kompleksowe usługi webowe: strony internetowe, aplikacje webowe, sklepy e-commerce, systemy CRM/ERP, integracje API, fotografia, filmowanie dronem.', 'keywords' => 'usługi, strony internetowe, aplikacje webowe, sklepy online, CRM, ERP, API, fotografia, dron, SEO'],
-                'en' => ['title' => 'Services - GESOFT | Websites, Apps, E-commerce, CRM', 'description' => 'Comprehensive web services: websites, web applications, e-commerce stores, CRM/ERP systems, API integrations, photography, drone footage.', 'keywords' => 'services, websites, web applications, online stores, CRM, ERP, API, photography, drone, SEO'],
+                'pl' => ['title' => 'Usługi - GESOFT | Strony, aplikacje, sklepy, CRM', 'description' => 'Usługi GESOFT: strony internetowe, aplikacje webowe, sklepy, systemy CRM/ERP, integracje API, marketing i social media, fotografia, filmowanie dronem.', 'keywords' => 'usługi, strony internetowe, aplikacje webowe, sklepy online, CRM, ERP, API, marketing, social media, fotografia, dron, SEO'],
+                'en' => ['title' => 'Services - GESOFT | Websites, Apps, E-commerce, CRM', 'description' => 'GESOFT services: websites, web applications, online stores, CRM/ERP systems, API integrations, marketing and social media, photography, drone footage.', 'keywords' => 'services, websites, web applications, online stores, CRM, ERP, API, marketing, social media, photography, drone, SEO'],
             ],
             '/technologie' => [
                 'pl' => ['title' => 'Technologie - GESOFT | Laravel, Vue.js, PHP, MySQL', 'description' => 'Poznaj technologie, których używamy: Laravel, Vue.js 3, PHP 8, MySQL 8, TailwindCSS, Docker, Redis, Nginx. Sprawdzone i wydajne rozwiązania.', 'keywords' => 'technologie, Laravel, Vue.js, PHP, MySQL, TailwindCSS, Docker, Redis, Nginx, stack technologiczny'],
@@ -711,7 +738,33 @@ class SpaSeoInjector
             ],
         ];
 
+        if ($path === '/polityka-prywatnosci') {
+            $policy = $this->privacyPolicy($locale);
+
+            return [
+                'title' => $policy['seoTitle'],
+                'description' => $policy['description'],
+                'keywords' => $locale === 'en' ? 'privacy policy, cookies, GDPR, GESOFT' : 'polityka prywatności, cookies, RODO, GESOFT',
+            ];
+        }
+
         return $pages[$path][$locale] ?? $pages['/'][$locale];
+    }
+
+    /** Site privacy & cookie policy, shared with the SPA (frontend/src/data/privacy-policy.json). */
+    private function privacyPolicy(string $locale): array
+    {
+        $path = dirname(base_path()).'/frontend/src/data/privacy-policy.json';
+        $decoded = is_file($path) ? json_decode((string) file_get_contents($path), true) : null;
+        $policy = is_array($decoded) ? ($decoded[$locale] ?? $decoded['pl'] ?? null) : null;
+
+        return is_array($policy) ? $policy : [
+            'seoTitle' => 'Polityka prywatności | GESOFT',
+            'description' => 'Polityka prywatności i plików cookie strony gesoft.pl.',
+            'title' => 'Polityka prywatności',
+            'updated' => '',
+            'sections' => [],
+        ];
     }
 
     private function organizationJsonLd(string $locale): array

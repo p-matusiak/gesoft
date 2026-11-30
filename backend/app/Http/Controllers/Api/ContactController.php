@@ -16,9 +16,9 @@ class ContactController extends Controller
 {
     public function store(StoreContactRequest $request): JsonResponse
     {
-        $contactRequest = ContactRequest::create($request->validated());
+        $contactRequest = ContactRequest::create($request->contactAttributes());
 
-        $this->notifyAdmin($contactRequest);
+        $this->notifyAdmin($contactRequest, $request->serviceLabel());
         $this->confirmToClient($contactRequest);
 
         return response()->json([
@@ -36,13 +36,13 @@ class ContactController extends Controller
         }
     }
 
-    private function notifyAdmin(ContactRequest $contactRequest): void
+    private function notifyAdmin(ContactRequest $contactRequest, ?string $service = null): void
     {
         $adminEmail = config('app.admin_email');
         $adminPhone = config('app.admin_phone');
 
         try {
-            Mail::to($adminEmail)->send(new NewContactNotificationMail($contactRequest));
+            Mail::to($adminEmail)->send(new NewContactNotificationMail($contactRequest, $service));
         } catch (\Exception $e) {
             Log::error('Failed to send admin notification email', ['error' => $e->getMessage()]);
         }
@@ -52,7 +52,7 @@ class ContactController extends Controller
             $phone = $contactRequest->phone ? " (tel: {$contactRequest->phone})" : '';
             $sms->send(
                 $adminPhone,
-                "GESOFT: Nowe zapytanie od {$contactRequest->email}{$phone}. Sprawdź panel: gesoft.pl/admin"
+                'GESOFT: Nowe zapytanie'.($service ? " ({$service})" : '')." od {$contactRequest->email}{$phone}. Sprawdź panel: gesoft.pl/admin"
             );
         } catch (\Exception $e) {
             Log::error('Failed to send admin SMS notification', ['error' => $e->getMessage()]);

@@ -106,7 +106,8 @@ const services = [
   { id: 7, titleKey: 'services.items.support.title', descKey: 'services.items.support.description', featuresKey: 'services.items.support.features' },
   { id: 8, titleKey: 'services.items.photography.title', descKey: 'services.items.photography.description', featuresKey: 'services.items.photography.features' },
   { id: 9, titleKey: 'services.items.drone.title', descKey: 'services.items.drone.description', featuresKey: 'services.items.drone.features' },
-  { id: 10, titleKey: 'services.items.seoAudit.title', descKey: 'services.items.seoAudit.description', featuresKey: 'services.items.seoAudit.features' }
+  { id: 10, titleKey: 'services.items.seoAudit.title', descKey: 'services.items.seoAudit.description', featuresKey: 'services.items.seoAudit.features' },
+  { id: 11, titleKey: 'services.items.marketing.title', descKey: 'services.items.marketing.description', featuresKey: 'services.items.marketing.features', to: '/uslugi/marketing-social-media' }
 ]
 
 const processSteps = computed(() => tm('home.process.steps'))

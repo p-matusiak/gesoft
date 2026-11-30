@@ -23,6 +23,7 @@ class SitemapWriter
             ['loc' => 'https://gesoft.pl/kontakt', 'lastmod' => null, 'changefreq' => 'monthly', 'priority' => '0.9'],
             ['loc' => 'https://gesoft.pl/aplikacje', 'lastmod' => null, 'changefreq' => 'monthly', 'priority' => '0.8'],
             ['loc' => 'https://gesoft.pl/autor/pawel-matusiak', 'lastmod' => null, 'changefreq' => 'monthly', 'priority' => '0.6'],
+            ['loc' => 'https://gesoft.pl/polityka-prywatnosci', 'lastmod' => null, 'changefreq' => 'yearly', 'priority' => '0.3'],
         ];
 
         $urls = array_map(fn (array $page) => $this->urlXml(

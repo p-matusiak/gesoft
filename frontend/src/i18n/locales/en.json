@@ -7,7 +7,9 @@
     "portfolio": "Inspirations",
     "apps": "Our software",
     "articles": "Articles",
-    "contact": "Contact"
+    "contact": "Contact",
+    "allServices": "All services",
+    "servicesMenu": "Show services list"
   },
   "hero": {
     "badge": "GESOFT · Paweł Matusiak",
@@ -397,6 +399,15 @@
           "Keyword research",
           "Recommendation report",
           "Competitor analysis"
+        ]
+      },
+      "marketing": {
+        "title": "Marketing & Social Media",
+        "description": "We run company profiles on Facebook, Instagram, TikTok and X: content schedule, graphics, reels, moderation and monthly reports.",
+        "features": [
+          "Packages from PLN 990 net/month",
+          "Graphics, posts and short videos",
+          "Paid campaigns as a separate extension"
         ]
       }
     },
@@ -1169,7 +1180,9 @@
     "quickLinks": "Quick links",
     "services": "Services",
     "contact": "Contact",
-    "copyright": "All rights reserved."
+    "copyright": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "cookieSettings": "Cookie settings"
   },
   "author": {
     "role": "Founder / software developer, GESOFT",
@@ -1383,5 +1396,50 @@
   "floatingCta": {
     "question": "Have questions?",
     "cta": "Let's talk"
+  },
+  "serviceInquiry": {
+    "name": "Name or company",
+    "namePlaceholder": "John Smith / Company name",
+    "email": "Email",
+    "emailPlaceholder": "you{'@'}email.com",
+    "phone": "Phone",
+    "phonePlaceholder": "+48 123 456 789",
+    "package": "Package",
+    "packageNone": "Not sure yet — advise us",
+    "channels": "Channels",
+    "channelsHint": "Tick the ones you want us to run.",
+    "ads": "We are also interested in paid campaigns (Meta Ads, TikTok Ads)",
+    "message": "Message",
+    "messagePlaceholder": "What your company does, which profiles you already have, what you expect…",
+    "required": "*",
+    "optional": "(optional)",
+    "privacy": "By sending the form you share your data so we can reply. Details in our",
+    "privacyLink": "Privacy Policy",
+    "submit": "Send enquiry",
+    "submitting": "Sending…",
+    "errors": {
+      "nameRequired": "Enter your name or company name.",
+      "emailRequired": "Email address is required.",
+      "emailInvalid": "Enter a valid email address.",
+      "phoneInvalid": "Enter a valid phone number.",
+      "messageRequired": "Write a few words about what you need.",
+      "messageMin": "The message must be at least 10 characters long.",
+      "summary": "Fix the highlighted fields and send again.",
+      "server": "We could not send your enquiry. Try again or email biuro{'@'}gesoft.pl."
+    },
+    "success": {
+      "title": "Thank you for your enquiry!",
+      "body": "We will reply with a proposed scope and price, usually within 24 business hours. A confirmation was sent to:",
+      "again": "Send another enquiry"
+    },
+    "choose": "Ask about this package"
+  },
+  "cookies": {
+    "title": "Cookies",
+    "body": "We use cookies that the site needs to work (e.g. session, form protection, language choice). With your consent we will also use Google Analytics (visit statistics) and Google Ads (ad performance measurement). Without consent these scripts do not run.",
+    "policy": "Privacy Policy",
+    "accept": "Accept",
+    "reject": "Reject",
+    "settings": "Cookie settings"
   }
 }

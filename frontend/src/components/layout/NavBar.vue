@@ -25,15 +25,78 @@
 
         <!-- Desktop Navigation -->
         <div class="hidden lg:flex items-center space-x-6 xl:space-x-8">
-          <router-link
-            v-for="link in navLinks"
-            :key="link.path"
-            :to="link.path"
-            class="gx-nav-a"
-            :class="{ 'is-active': isActive(link.path) }"
-          >
-            {{ $t(link.i18nKey) }}
-          </router-link>
+          <template v-for="link in navLinks" :key="link.path">
+            <div
+              v-if="link.path === '/uslugi'"
+              class="gx-subnav relative flex items-center gap-1"
+              @mouseenter="openServices"
+              @mouseleave="closeServicesSoon"
+              @focusout="onServicesFocusOut"
+              @keydown.esc="closeServices(true)"
+            >
+              <router-link :to="link.path" class="gx-nav-a" :class="{ 'is-active': isActive(link.path) }">
+                {{ $t(link.i18nKey) }}
+              </router-link>
+              <button
+                ref="servicesToggle"
+                type="button"
+                class="p-1 -mr-1 text-[#c9cde0] hover:text-white transition-colors"
+                :aria-expanded="isServicesOpen"
+                aria-controls="nav-services-menu"
+                :aria-label="$t('nav.servicesMenu')"
+                @click="isServicesOpen ? closeServices() : openServices()"
+              >
+                <svg class="w-4 h-4 transition-transform" :class="{ 'rotate-180': isServicesOpen }" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </button>
+              <transition
+                enter-active-class="transition-all duration-150 ease-out"
+                leave-active-class="transition-all duration-100 ease-in"
+                enter-from-class="opacity-0 -translate-y-1"
+                leave-to-class="opacity-0 -translate-y-1"
+              >
+                <div
+                  v-show="isServicesOpen"
+                  id="nav-services-menu"
+                  class="absolute left-1/2 top-full -translate-x-1/2 pt-3 w-72"
+                  data-testid="nav-services-menu"
+                >
+                  <div class="bg-[#11121f] border border-white/10 rounded-xl shadow-2xl overflow-hidden py-2">
+                    <ul>
+                      <li v-for="item in serviceLinks" :key="item.slug">
+                        <router-link
+                          :to="`/uslugi/${item.slug}`"
+                          class="block px-4 py-2.5 text-[15px] text-[#c9cde0] hover:text-white hover:bg-white/5 focus-visible:bg-white/10 focus-visible:text-white outline-none transition-colors"
+                          :class="{ '!text-white bg-white/10': route.path === `/uslugi/${item.slug}` }"
+                          @click="closeServices()"
+                        >
+                          {{ item.navLabel }}
+                        </router-link>
+                      </li>
+                      <li class="border-t border-white/10 mt-1 pt-1">
+                        <router-link
+                          to="/uslugi"
+                          class="block px-4 py-2.5 text-[15px] font-semibold text-white hover:bg-white/5 focus-visible:bg-white/10 outline-none"
+                          @click="closeServices()"
+                        >
+                          {{ $t('nav.allServices') }} →
+                        </router-link>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </transition>
+            </div>
+            <router-link
+              v-else
+              :to="link.path"
+              class="gx-nav-a"
+              :class="{ 'is-active': isActive(link.path) }"
+            >
+              {{ $t(link.i18nKey) }}
+            </router-link>
+          </template>
 
           <!-- Language Switcher -->
           <div class="relative">
@@ -106,16 +169,53 @@
     >
       <div v-if="isMobileMenuOpen" id="mobile-menu" class="lg:hidden border-t border-white/10">
         <div class="px-4 py-4 space-y-2">
-          <router-link
-            v-for="link in navLinks"
-            :key="link.path"
-            :to="link.path"
-            class="block px-4 py-2.5 text-[#c9cde0] hover:text-white hover:bg-white/5 rounded-lg transition-colors"
-            :class="{ '!text-white bg-white/10': isActive(link.path) }"
-            @click="isMobileMenuOpen = false"
-          >
-            {{ $t(link.i18nKey) }}
-          </router-link>
+          <template v-for="link in navLinks" :key="link.path">
+            <div v-if="link.path === '/uslugi'">
+              <div class="flex items-center gap-1">
+                <router-link
+                  :to="link.path"
+                  class="flex-1 block px-4 py-2.5 text-[#c9cde0] hover:text-white hover:bg-white/5 rounded-lg transition-colors"
+                  :class="{ '!text-white bg-white/10': isActive(link.path) }"
+                  @click="isMobileMenuOpen = false"
+                >
+                  {{ $t(link.i18nKey) }}
+                </router-link>
+                <button
+                  type="button"
+                  class="p-3 text-[#c9cde0] hover:text-white rounded-lg hover:bg-white/5"
+                  :aria-expanded="isMobileServicesOpen"
+                  aria-controls="mobile-services-menu"
+                  :aria-label="$t('nav.servicesMenu')"
+                  @click="isMobileServicesOpen = !isMobileServicesOpen"
+                >
+                  <svg class="w-5 h-5 transition-transform" :class="{ 'rotate-180': isMobileServicesOpen }" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                  </svg>
+                </button>
+              </div>
+              <ul v-show="isMobileServicesOpen" id="mobile-services-menu" class="ml-4 mt-1 mb-2 pl-3 border-l border-white/10 space-y-1">
+                <li v-for="item in serviceLinks" :key="item.slug">
+                  <router-link
+                    :to="`/uslugi/${item.slug}`"
+                    class="block px-3 py-2 text-[15px] text-[#a9aec8] hover:text-white hover:bg-white/5 rounded-lg transition-colors"
+                    :class="{ '!text-white bg-white/10': route.path === `/uslugi/${item.slug}` }"
+                    @click="isMobileMenuOpen = false"
+                  >
+                    {{ item.navLabel }}
+                  </router-link>
+                </li>
+              </ul>
+            </div>
+            <router-link
+              v-else
+              :to="link.path"
+              class="block px-4 py-2.5 text-[#c9cde0] hover:text-white hover:bg-white/5 rounded-lg transition-colors"
+              :class="{ '!text-white bg-white/10': isActive(link.path) }"
+              @click="isMobileMenuOpen = false"
+            >
+              {{ $t(link.i18nKey) }}
+            </router-link>
+          </template>
 
           <!-- Mobile Language Switcher -->
           <div class="flex px-4 py-2 space-x-2">
@@ -152,6 +252,7 @@
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute, useRouter } from 'vue-router'
+import { serviceList } from '@/data/services'
 
 const { locale } = useI18n()
 const route = useRoute()
@@ -161,7 +262,40 @@ const isScrolled = ref(false)
 const isHidden = ref(false)
 const isMobileMenuOpen = ref(false)
 const isLangMenuOpen = ref(false)
+const isServicesOpen = ref(false)
+const isMobileServicesOpen = ref(false)
+const servicesToggle = ref(null)
 let lastScrollY = 0
+let servicesCloseTimer = 0
+
+const serviceLinks = computed(() => serviceList(locale.value))
+
+const openServices = () => {
+  clearTimeout(servicesCloseTimer)
+  isServicesOpen.value = true
+}
+
+const closeServices = (returnFocus = false) => {
+  clearTimeout(servicesCloseTimer)
+  isServicesOpen.value = false
+  if (returnFocus) {
+    // template ref inside v-for resolves to an array
+    const toggle = Array.isArray(servicesToggle.value) ? servicesToggle.value[0] : servicesToggle.value
+    toggle?.focus()
+  }
+}
+
+const closeServicesSoon = () => {
+  clearTimeout(servicesCloseTimer)
+  servicesCloseTimer = setTimeout(() => { isServicesOpen.value = false }, 180)
+}
+
+// Close when keyboard focus leaves the services group
+const onServicesFocusOut = (event) => {
+  if (!event.currentTarget.contains(event.relatedTarget)) {
+    isServicesOpen.value = false
+  }
+}
 
 const currentLocale = computed(() => locale.value)
 
@@ -224,6 +358,7 @@ watch(
   () => {
     isHidden.value = false
     isMobileMenuOpen.value = false
+    isServicesOpen.value = false
   }
 )
 
@@ -236,5 +371,6 @@ onMounted(() => {
 onUnmounted(() => {
   window.removeEventListener('scroll', handleScroll)
   document.removeEventListener('click', handleClickOutside)
+  clearTimeout(servicesCloseTimer)
 })
 </script>

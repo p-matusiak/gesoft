@@ -1,4 +1,5 @@
 import { createApp } from 'vue'
+import { initConsent } from './services/consent'
 import { createPinia } from 'pinia'
 import App from './App.vue'
 import router from './router'
@@ -7,6 +8,9 @@ import './assets/main.css'
 // Loaded separately so Tailwind's @apply in main.css never copies these remap rules into component classes
 import './assets/theme-dark.css'
 import './assets/portfolio-fx.css'
+
+// Consent Mode defaults must be queued before any Google tag can load
+initConsent()
 
 const app = createApp(App)
 

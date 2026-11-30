@@ -101,6 +101,10 @@
       <!-- Copyright -->
       <div class="border-t border-white/10 mt-4 pt-6 text-center text-[#8f94ad]">
         <p><small>&copy; {{ currentYear }} GESOFT Paweł Matusiak. {{ $t('footer.copyright') }}</small></p>
+        <p class="mt-2 flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm">
+          <router-link to="/polityka-prywatnosci" class="hover:text-white transition-colors">{{ $t('footer.privacy') }}</router-link>
+          <button type="button" class="hover:text-white transition-colors" data-testid="cookie-settings" @click="openConsentSettings">{{ $t('footer.cookieSettings') }}</button>
+        </p>
       </div>
     </div>
   </footer>
@@ -110,6 +114,7 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { serviceList } from '@/data/services'
+import { openConsentSettings } from '@/services/consent'
 
 const { locale } = useI18n()
 const currentYear = computed(() => new Date().getFullYear())

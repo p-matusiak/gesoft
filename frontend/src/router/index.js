@@ -70,6 +70,12 @@ const routes = [
     meta: { title: 'Kontakt - GESOFT' }
   },
   {
+    path: '/polityka-prywatnosci',
+    name: 'privacy',
+    component: () => import('@/views/PrivacyPolicyView.vue'),
+    meta: { title: 'Polityka prywatności | GESOFT' }
+  },
+  {
     path: '/aplikacje',
     name: 'apps',
     component: () => import('@/views/AppsView.vue'),

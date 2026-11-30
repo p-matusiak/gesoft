@@ -9,6 +9,8 @@
     ·
     <a href="https://gesoft.pl/uslugi/aplikacje-android">Android</a>
     ·
+    <a href="https://gesoft.pl/uslugi/marketing-social-media">{{ $locale === 'en' ? 'Marketing & Social Media' : 'Marketing i Social Media' }}</a>
+    ·
     <a href="https://gesoft.pl/portfolio">{{ $locale === 'en' ? 'Inspirations' : 'Inspiracje' }}</a>
     ·
     <a href="https://gesoft.pl/aplikacje">{{ $locale === 'en' ? 'Our software' : 'Nasze oprogramowanie' }}</a>
