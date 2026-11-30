@@ -1,5 +1,6 @@
 @import './fonts/inter.css';
 @import './fonts/outfit.css';
+@import './redesign.css';
 
 @tailwind base;
 @tailwind components;

@@ -7,7 +7,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -17,7 +16,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/o-nas"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/o-nas?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/o-nas"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -27,7 +25,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/uslugi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/uslugi?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/uslugi"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -37,9 +34,26 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/technologie"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/technologie?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/technologie"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gesoft.pl/technologie/laravel</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/technologie/laravel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/technologie/laravel"/>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://gesoft.pl/technologie/vue-primevue</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/technologie/vue-primevue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/technologie/vue-primevue"/>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <url>
@@ -47,7 +61,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -57,18 +70,16 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/kontakt"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/kontakt?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/kontakt"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://gesoft.pl/artykuly</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly"/>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://gesoft.pl/aplikacje</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje"/>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
@@ -77,19 +88,8 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/autor/pawel-matusiak"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/autor/pawel-matusiak?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/autor/pawel-matusiak"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/rss.xml</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/rss.xml"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/rss.xml?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/rss.xml"/>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
   </url>
 
   <url>
@@ -97,7 +97,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/uslugi/aplikacje-webowe"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/uslugi/aplikacje-webowe?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/uslugi/aplikacje-webowe"/>
-    <lastmod>2026-09-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -107,7 +106,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/uslugi/oprogramowanie-na-zamowienie"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/uslugi/oprogramowanie-na-zamowienie?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/uslugi/oprogramowanie-na-zamowienie"/>
-    <lastmod>2026-09-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -117,7 +115,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/uslugi/aplikacje-android"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/uslugi/aplikacje-android?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/uslugi/aplikacje-android"/>
-    <lastmod>2026-09-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -127,7 +124,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/uslugi/laravel-vue"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/uslugi/laravel-vue?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/uslugi/laravel-vue"/>
-    <lastmod>2026-09-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -137,7 +133,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/uslugi/integracje-api"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/uslugi/integracje-api?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/uslugi/integracje-api"/>
-    <lastmod>2026-09-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -147,7 +142,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/uslugi/systemy-b2b"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/uslugi/systemy-b2b?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/uslugi/systemy-b2b"/>
-    <lastmod>2026-09-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -157,7 +151,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/uslugi/strony-internetowe"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/uslugi/strony-internetowe?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/uslugi/strony-internetowe"/>
-    <lastmod>2026-09-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -167,7 +160,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/crm"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/crm?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/crm"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -177,7 +169,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/furniture"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/furniture?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/furniture"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -187,7 +178,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/medical"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/medical?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/medical"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -197,7 +187,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/corporate"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/corporate?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/corporate"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -207,7 +196,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/projectMgmt"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/projectMgmt?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/projectMgmt"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -217,7 +205,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/booking"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/booking?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/booking"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -227,7 +214,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/delivery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/delivery?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/delivery"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -237,7 +223,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/fieldService"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/fieldService?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/fieldService"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -247,7 +232,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/restaurant"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/restaurant?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/restaurant"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -257,7 +241,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/realEstate"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/realEstate?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/realEstate"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -267,7 +250,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/hr"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/hr?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/hr"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -277,7 +259,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/fitness"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/fitness?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/fitness"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -287,7 +268,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/parking"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/parking?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/parking"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -297,7 +277,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/pharmacy"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/pharmacy?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/pharmacy"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -307,7 +286,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/fleet"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/fleet?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/fleet"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -317,7 +295,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/schoolapp"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/schoolapp?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/schoolapp"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -327,7 +304,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/warehousemobile"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/warehousemobile?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/warehousemobile"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -337,7 +313,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/taxiapp"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/taxiapp?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/taxiapp"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -347,7 +322,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/eventsapp"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/eventsapp?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/eventsapp"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -357,7 +331,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/cosmetics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/cosmetics?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/cosmetics"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -367,7 +340,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/electronics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/electronics?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/electronics"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -377,7 +349,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/foodshop"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/foodshop?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/foodshop"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -387,7 +358,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/autoparts"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/autoparts?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/autoparts"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -397,7 +367,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/bookstore"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/bookstore?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/bookstore"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -407,7 +376,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/sportsstore"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/sportsstore?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/sportsstore"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -417,7 +385,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/wholesale"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/wholesale?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/wholesale"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -427,7 +394,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/invoicing"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/invoicing?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/invoicing"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -437,7 +403,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/inventory"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/inventory?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/inventory"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -447,7 +412,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/rental"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/rental?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/rental"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -457,7 +421,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/dental"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/dental?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/dental"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -467,7 +430,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/lawcrm"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/lawcrm?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/lawcrm"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -477,7 +439,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/hotel"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/hotel?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/hotel"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -487,7 +448,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/construction"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/construction?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/construction"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -497,7 +457,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/saloncrm"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/saloncrm?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/saloncrm"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -507,7 +466,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/elearning"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/elearning?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/elearning"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -517,7 +475,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/survey"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/survey?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/survey"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -527,7 +484,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/logistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/logistics?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/logistics"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -537,7 +493,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/helpdesk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/helpdesk?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/helpdesk"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -547,7 +502,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/timesheet"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/timesheet?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/timesheet"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -557,7 +511,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/monitoring"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/monitoring?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/monitoring"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -567,7 +520,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/recruitment"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/recruitment?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/recruitment"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -577,7 +529,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/subscription"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/subscription?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/subscription"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -587,7 +538,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/analyticsapp"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/analyticsapp?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/analyticsapp"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -597,7 +547,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/chat"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/chat?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/chat"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -607,7 +556,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/agencyweb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/agencyweb?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/agencyweb"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -617,7 +565,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/constructionweb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/constructionweb?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/constructionweb"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -627,7 +574,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/clinicweb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/clinicweb?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/clinicweb"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -637,7 +583,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/lawweb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/lawweb?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/lawweb"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -647,7 +592,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/eventweb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/eventweb?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/eventweb"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -657,7 +601,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/gymweb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/gymweb?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/gymweb"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -667,7 +610,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/portfolioweb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/portfolioweb?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/portfolioweb"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -677,7 +619,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/marketplace"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/marketplace?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/marketplace"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -687,7 +628,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/posystem"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/posystem?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/posystem"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -697,7 +637,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/telemedicine"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/telemedicine?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/telemedicine"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -707,7 +646,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/gymmanagement"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/gymmanagement?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/gymmanagement"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -717,7 +655,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/property"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/property?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/property"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -727,7 +664,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/schoollms"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/schoollms?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/schoollms"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -737,7 +673,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/insurance"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/insurance?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/insurance"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -747,7 +682,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/freelancer"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/freelancer?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/freelancer"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -757,7 +691,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/eventmgmt"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/eventmgmt?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/eventmgmt"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -767,619 +700,89 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/portfolio/transport"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/portfolio/transport?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/portfolio/transport"/>
-    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gesoft.pl/artykuly/oprogramowanie-dla-firmy-transportowej</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/oprogramowanie-dla-firmy-transportowej"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/oprogramowanie-dla-firmy-transportowej?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/oprogramowanie-dla-firmy-transportowej"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://gesoft.pl/aplikacje/pintrail</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/pintrail"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/pintrail?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/pintrail"/>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://gesoft.pl/artykuly/bdo-ewidencja-odpadow-w-firmie</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/bdo-ewidencja-odpadow-w-firmie"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/bdo-ewidencja-odpadow-w-firmie?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/bdo-ewidencja-odpadow-w-firmie"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://gesoft.pl/aplikacje/pintrail/polityka-prywatnosci</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/pintrail/polityka-prywatnosci"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/pintrail/polityka-prywatnosci?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/pintrail/polityka-prywatnosci"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://gesoft.pl/aplikacje/pintrail/regulamin</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/pintrail/regulamin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/pintrail/regulamin?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/pintrail/regulamin"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://gesoft.pl/aplikacje/warunpg</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/warunpg"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/warunpg?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/warunpg"/>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://gesoft.pl/artykuly/oprogramowanie-dla-biura-rachunkowego</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/oprogramowanie-dla-biura-rachunkowego"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/oprogramowanie-dla-biura-rachunkowego?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/oprogramowanie-dla-biura-rachunkowego"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://gesoft.pl/aplikacje/warunpg/polityka-prywatnosci</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/warunpg/polityka-prywatnosci"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/warunpg/polityka-prywatnosci?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/warunpg/polityka-prywatnosci"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://gesoft.pl/aplikacje/warunpg/regulamin</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/warunpg/regulamin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/warunpg/regulamin?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/warunpg/regulamin"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://gesoft.pl/aplikacje/work-time-tracker</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/work-time-tracker"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/work-time-tracker?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/work-time-tracker"/>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-agencji-zatrudnienia</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-agencji-zatrudnienia"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-agencji-zatrudnienia?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-agencji-zatrudnienia"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://gesoft.pl/aplikacje/work-time-tracker/polityka-prywatnosci</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/work-time-tracker/polityka-prywatnosci"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/work-time-tracker/polityka-prywatnosci?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/work-time-tracker/polityka-prywatnosci"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-wspolnoty-mieszkaniowej</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-wspolnoty-mieszkaniowej"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-wspolnoty-mieszkaniowej?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-wspolnoty-mieszkaniowej"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/oprogramowanie-dla-spoldzielni-mieszkaniowej</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/oprogramowanie-dla-spoldzielni-mieszkaniowej"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/oprogramowanie-dla-spoldzielni-mieszkaniowej?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/oprogramowanie-dla-spoldzielni-mieszkaniowej"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-stowarzyszenia-i-fundacji</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-stowarzyszenia-i-fundacji"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-stowarzyszenia-i-fundacji?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-stowarzyszenia-i-fundacji"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-zarzadcy-nieruchomosci</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-zarzadcy-nieruchomosci"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-zarzadcy-nieruchomosci?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-zarzadcy-nieruchomosci"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-osp-i-klubu-sportowego</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-osp-i-klubu-sportowego"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-osp-i-klubu-sportowego?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-osp-i-klubu-sportowego"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-escape-room</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-escape-room"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-escape-room?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-escape-room"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-optyka-salon-optyczny</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-optyka-salon-optyczny"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-optyka-salon-optyczny?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-optyka-salon-optyczny"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/aplikacja-dla-firmy-fotowoltaicznej</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/aplikacja-dla-firmy-fotowoltaicznej"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/aplikacja-dla-firmy-fotowoltaicznej?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/aplikacja-dla-firmy-fotowoltaicznej"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-logopedy</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-logopedy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-logopedy?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-logopedy"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-cateringu-dietetycznego</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-cateringu-dietetycznego"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-cateringu-dietetycznego?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-cateringu-dietetycznego"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-groomera</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-groomera"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-groomera?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-groomera"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-studio-tatuazu</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-studio-tatuazu"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-studio-tatuazu?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-studio-tatuazu"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-dietetyka</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-dietetyka"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-dietetyka?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-dietetyka"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-fizjoterapeuta</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-fizjoterapeuta"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-fizjoterapeuta?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-fizjoterapeuta"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-do-wypozyczalni-sprzetu</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-do-wypozyczalni-sprzetu"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-do-wypozyczalni-sprzetu?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-do-wypozyczalni-sprzetu"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-komisu-samochodowego</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-komisu-samochodowego"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-komisu-samochodowego?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-komisu-samochodowego"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-sala-zabaw</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-sala-zabaw"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-sala-zabaw?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-sala-zabaw"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-pralni</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-pralni"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-pralni?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-pralni"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/aplikacja-pomoc-drogowa-laweta</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/aplikacja-pomoc-drogowa-laweta"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/aplikacja-pomoc-drogowa-laweta?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/aplikacja-pomoc-drogowa-laweta"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/ile-kosztuje-prowizja-glovo-pyszne-uber-eats</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/ile-kosztuje-prowizja-glovo-pyszne-uber-eats"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/ile-kosztuje-prowizja-glovo-pyszne-uber-eats?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/ile-kosztuje-prowizja-glovo-pyszne-uber-eats"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/no-show-ile-kosztuje-pusta-godzina</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/no-show-ile-kosztuje-pusta-godzina"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/no-show-ile-kosztuje-pusta-godzina?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/no-show-ile-kosztuje-pusta-godzina"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/ksef-obowiazkowy-w-aplikacji-firmowej</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/ksef-obowiazkowy-w-aplikacji-firmowej"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/ksef-obowiazkowy-w-aplikacji-firmowej?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/ksef-obowiazkowy-w-aplikacji-firmowej"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/google-wizytowka-czy-strona-internetowa</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/google-wizytowka-czy-strona-internetowa"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/google-wizytowka-czy-strona-internetowa?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/google-wizytowka-czy-strona-internetowa"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-gabinetu-weterynaryjnego</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-gabinetu-weterynaryjnego"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-gabinetu-weterynaryjnego?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-gabinetu-weterynaryjnego"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-myjnia-samochodowa</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-myjnia-samochodowa"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-myjnia-samochodowa?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-myjnia-samochodowa"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/oprogramowanie-szkola-jazdy</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/oprogramowanie-szkola-jazdy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/oprogramowanie-szkola-jazdy?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/oprogramowanie-szkola-jazdy"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-dla-przedszkola-i-zlobka</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-dla-przedszkola-i-zlobka"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-dla-przedszkola-i-zlobka?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-dla-przedszkola-i-zlobka"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/aplikacja-dla-firmy-sprzatajacej</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/aplikacja-dla-firmy-sprzatajacej"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/aplikacja-dla-firmy-sprzatajacej?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/aplikacja-dla-firmy-sprzatajacej"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-sprzedazy-biletow-online</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-sprzedazy-biletow-online"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-sprzedazy-biletow-online?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-sprzedazy-biletow-online"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-stolikow-online-restauracja</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-stolikow-online-restauracja"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-stolikow-online-restauracja?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-stolikow-online-restauracja"/>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/menu-qr-zamowienia-do-stolika</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/menu-qr-zamowienia-do-stolika"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/menu-qr-zamowienia-do-stolika?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/menu-qr-zamowienia-do-stolika"/>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/wlasny-system-zamowien-online-restauracja</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/wlasny-system-zamowien-online-restauracja"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/wlasny-system-zamowien-online-restauracja?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/wlasny-system-zamowien-online-restauracja"/>
-    <lastmod>2026-08-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-lojalnosciowy-dla-restauracji</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-lojalnosciowy-dla-restauracji"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-lojalnosciowy-dla-restauracji?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-lojalnosciowy-dla-restauracji"/>
-    <lastmod>2026-08-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-online-hotel-pensjonat</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-online-hotel-pensjonat"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-online-hotel-pensjonat?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-online-hotel-pensjonat"/>
-    <lastmod>2026-08-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-online-salon-fryzjerski</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-online-salon-fryzjerski"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-online-salon-fryzjerski?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-online-salon-fryzjerski"/>
-    <lastmod>2026-08-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-do-salonu-kosmetycznego</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-do-salonu-kosmetycznego"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-do-salonu-kosmetycznego?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-do-salonu-kosmetycznego"/>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-umawiania-wizyt-gabinet-lekarski</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-umawiania-wizyt-gabinet-lekarski"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-umawiania-wizyt-gabinet-lekarski?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-umawiania-wizyt-gabinet-lekarski"/>
-    <lastmod>2026-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/oprogramowanie-gabinet-stomatologiczny</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/oprogramowanie-gabinet-stomatologiczny"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/oprogramowanie-gabinet-stomatologiczny?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/oprogramowanie-gabinet-stomatologiczny"/>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-karnetow-i-zajec-silownia</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-karnetow-i-zajec-silownia"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-karnetow-i-zajec-silownia?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-karnetow-i-zajec-silownia"/>
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-rezerwacji-online-dla-uslug</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-rezerwacji-online-dla-uslug"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-rezerwacji-online-dla-uslug?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-rezerwacji-online-dla-uslug"/>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/program-do-warsztatu-samochodowego</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/program-do-warsztatu-samochodowego"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/program-do-warsztatu-samochodowego?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/program-do-warsztatu-samochodowego"/>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/crm-dla-kancelarii-prawnej</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/crm-dla-kancelarii-prawnej"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/crm-dla-kancelarii-prawnej?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/crm-dla-kancelarii-prawnej"/>
-    <lastmod>2026-08-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/panel-b2b-dla-hurtowni</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/panel-b2b-dla-hurtowni"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/panel-b2b-dla-hurtowni?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/panel-b2b-dla-hurtowni"/>
-    <lastmod>2026-08-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/crm-nieruchomosci-dla-dewelopera</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/crm-nieruchomosci-dla-dewelopera"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/crm-nieruchomosci-dla-dewelopera?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/crm-nieruchomosci-dla-dewelopera"/>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/aplikacja-dla-serwisu-terenowego</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/aplikacja-dla-serwisu-terenowego"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/aplikacja-dla-serwisu-terenowego?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/aplikacja-dla-serwisu-terenowego"/>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/system-zapisow-na-kursy-szkola</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/system-zapisow-na-kursy-szkola"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/system-zapisow-na-kursy-szkola?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/system-zapisow-na-kursy-szkola"/>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/oprogramowanie-dla-firmy-budowlanej</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/oprogramowanie-dla-firmy-budowlanej"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/oprogramowanie-dla-firmy-budowlanej?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/oprogramowanie-dla-firmy-budowlanej"/>
-    <lastmod>2026-08-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/sklep-internetowy-dla-lokalnego-biznesu</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/sklep-internetowy-dla-lokalnego-biznesu"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/sklep-internetowy-dla-lokalnego-biznesu?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/sklep-internetowy-dla-lokalnego-biznesu"/>
-    <lastmod>2026-08-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/gotowy-program-czy-oprogramowanie-na-zamowienie</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/gotowy-program-czy-oprogramowanie-na-zamowienie"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/gotowy-program-czy-oprogramowanie-na-zamowienie?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/gotowy-program-czy-oprogramowanie-na-zamowienie"/>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/dlaczego-laravel-na-aplikacje-biznesowe</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/dlaczego-laravel-na-aplikacje-biznesowe"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/dlaczego-laravel-na-aplikacje-biznesowe?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/dlaczego-laravel-na-aplikacje-biznesowe"/>
-    <lastmod>2026-04-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/bezpieczenstwo-aplikacji-laravel</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/bezpieczenstwo-aplikacji-laravel"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/bezpieczenstwo-aplikacji-laravel?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/bezpieczenstwo-aplikacji-laravel"/>
-    <lastmod>2026-05-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/rodo-w-aplikacjach-webowych</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/rodo-w-aplikacjach-webowych"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/rodo-w-aplikacjach-webowych?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/rodo-w-aplikacjach-webowych"/>
-    <lastmod>2026-06-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/wordpress-vs-laravel</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/wordpress-vs-laravel"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/wordpress-vs-laravel?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/wordpress-vs-laravel"/>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/audyt-bezpieczenstwa-aplikacji-php</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/audyt-bezpieczenstwa-aplikacji-php"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/audyt-bezpieczenstwa-aplikacji-php?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/audyt-bezpieczenstwa-aplikacji-php"/>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/uwierzytelnianie-2fa-laravel</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/uwierzytelnianie-2fa-laravel"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/uwierzytelnianie-2fa-laravel?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/uwierzytelnianie-2fa-laravel"/>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/ile-kosztuje-aplikacja-laravel</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/ile-kosztuje-aplikacja-laravel"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/ile-kosztuje-aplikacja-laravel?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/ile-kosztuje-aplikacja-laravel"/>
-    <lastmod>2026-05-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gesoft.pl/artykuly/laravel-vue-crm-panele</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/artykuly/laravel-vue-crm-panele"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/artykuly/laravel-vue-crm-panele?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/artykuly/laravel-vue-crm-panele"/>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://gesoft.pl/aplikacje/work-time-tracker/regulamin</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/work-time-tracker/regulamin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/work-time-tracker/regulamin?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/work-time-tracker/regulamin"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
 
 </urlset>

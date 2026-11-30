@@ -11,7 +11,7 @@
     ·
     <a href="https://gesoft.pl/portfolio">{{ $locale === 'en' ? 'Inspirations' : 'Inspiracje' }}</a>
     ·
-    <a href="https://gesoft.pl/artykuly">{{ $locale === 'en' ? 'Articles' : 'Artykuły' }}</a>
+    <a href="https://gesoft.pl/aplikacje">{{ $locale === 'en' ? 'Our software' : 'Nasze oprogramowanie' }}</a>
     ·
     <a href="https://gesoft.pl/o-nas">{{ $locale === 'en' ? 'About' : 'O nas' }}</a>
     ·

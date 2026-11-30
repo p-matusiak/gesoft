@@ -2,6 +2,7 @@
 
 namespace App\Services\Seo;
 
+use App\Services\Content\AppCatalog;
 use App\Services\Content\ArticleRepository;
 use App\Services\Content\InspirationCatalog;
 use App\Services\Content\ServiceCatalog;
@@ -15,8 +16,8 @@ class SpaSeoInjector
         private ArticleRepository $articles,
         private InspirationCatalog $inspirations,
         private ServiceCatalog $services,
-    ) {
-    }
+        private AppCatalog $apps,
+    ) {}
 
     public function inject(string $html, Request $request): array
     {
@@ -33,22 +34,32 @@ class SpaSeoInjector
         }
 
         $html = $this->replaceTitle($html, $seo['title']);
-        $html = preg_replace('/<html lang="[^"]*">/', '<html lang="'.$locale.'">', $html, 1) ?? $html;
+        $htmlLang = $seo['htmlLang'] ?? $locale;
+        $ogTitle = $seo['ogTitle'] ?? $seo['title'];
+        $ogDescription = $seo['ogDescription'] ?? $seo['description'];
+        $html = preg_replace('/<html lang="[^"]*">/', '<html lang="'.$htmlLang.'">', $html, 1) ?? $html;
         $html = $this->replaceMeta($html, 'description', $seo['description']);
         $html = $this->replaceMeta($html, 'keywords', $seo['keywords']);
         $html = $this->replaceMeta($html, 'robots', $seo['robots']);
-        $html = $this->replaceMeta($html, 'og:title', $seo['title'], true);
-        $html = $this->replaceMeta($html, 'og:description', $seo['description'], true);
+        $html = $this->replaceMeta($html, 'og:title', $ogTitle, true);
+        $html = $this->replaceMeta($html, 'og:description', $ogDescription, true);
         $html = $this->replaceMeta($html, 'og:type', $seo['ogType'], true);
         $html = $this->replaceMeta($html, 'og:url', $seo['url'], true);
         if (! empty($seo['image'])) {
             $html = $this->replaceMeta($html, 'og:image', $seo['image'], true);
             $html = $this->replaceMeta($html, 'twitter:image', $seo['image']);
         }
-        $html = $this->replaceMeta($html, 'twitter:title', $seo['title']);
-        $html = $this->replaceMeta($html, 'twitter:description', $seo['description']);
+        if (! empty($seo['imageWidth'])) {
+            $html = $this->replaceMeta($html, 'og:image:width', (string) $seo['imageWidth'], true);
+            $html = $this->replaceMeta($html, 'og:image:height', (string) $seo['imageHeight'], true);
+        }
+        $html = $this->replaceMeta($html, 'twitter:title', $ogTitle);
+        $html = $this->replaceMeta($html, 'twitter:description', $ogDescription);
         $html = $this->replaceLink($html, 'canonical', $seo['url']);
         $html = $this->replaceHreflang($html, $seo['path']);
+        if ($seo['singleLanguage'] ?? false) {
+            $html = preg_replace('/<link rel="alternate" hreflang="en" href="[^"]*">/', '', $html) ?? $html;
+        }
         $html = $this->replaceJsonLd($html, $seo['jsonLd']);
         $html = $this->replaceNoscript($html, $seo['noscript']);
 
@@ -72,12 +83,8 @@ class SpaSeoInjector
             ];
         }
 
-        if (preg_match('#^/artykuly/([a-z0-9-]+)$#', $path, $matches)) {
-            return $this->articleSeo($this->baseSeo('/artykuly', $locale, $path), $matches[1], $locale);
-        }
-
-        if ($path === '/artykuly') {
-            return $this->listingSeo($this->baseSeo($path, $locale), $locale, is_string($category) ? $category : null);
+        if (preg_match('#^/technologie/(laravel|vue-primevue)$#', $path, $technology)) {
+            return $this->technologyGuideSeo($technology[1]);
         }
 
         if (preg_match('#^/portfolio/([A-Za-z0-9_-]+)$#', $path, $matches)) {
@@ -94,6 +101,13 @@ class SpaSeoInjector
 
         if ($path === '/autor/pawel-matusiak') {
             return $this->authorSeo($locale);
+        }
+
+        if ($path === '/aplikacje' || str_starts_with($path, '/aplikacje/')) {
+            $appPage = $this->appSeo($path);
+            if ($appPage !== null) {
+                return $appPage;
+            }
         }
 
         if ($this->isPublicPage($path)) {
@@ -113,6 +127,45 @@ class SpaSeoInjector
             'status' => 404,
             'jsonLd' => $this->organizationJsonLd($locale),
             'noscript' => view('seo.noscript-missing', ['locale' => $locale])->render(),
+        ];
+    }
+
+    private function technologyGuideSeo(string $slug): array
+    {
+        $guide = json_decode((string) file_get_contents(base_path('../frontend/src/data/'.$slug.'-guide.json')), true);
+        $url = self::BASE_URL.'/technologie/'.$slug;
+
+        return [
+            'title' => $guide['seoTitle'],
+            'description' => $guide['description'],
+            'keywords' => $guide['title'].', aplikacje biznesowe, GESOFT',
+            'path' => '/technologie/'.$slug,
+            'url' => $url,
+            'ogType' => 'article',
+            'image' => self::BASE_URL.$guide['photos'][0]['src'],
+            'imageWidth' => 1600,
+            'imageHeight' => 1067,
+            'robots' => 'index, follow',
+            'status' => 200,
+            'htmlLang' => 'pl',
+            'singleLanguage' => true,
+            'jsonLd' => [
+                '@context' => 'https://schema.org',
+                '@type' => 'TechArticle',
+                'headline' => $guide['title'],
+                'description' => $guide['description'],
+                'url' => $url,
+                'mainEntityOfPage' => $url,
+                'inLanguage' => 'pl-PL',
+                'articleSection' => 'Technologie',
+                'datePublished' => $guide['updated'],
+                'dateModified' => $guide['updated'],
+                'image' => self::BASE_URL.$guide['photos'][0]['src'],
+                'author' => ['@type' => 'Organization', 'name' => 'GESOFT', 'url' => self::BASE_URL],
+                'publisher' => ['@type' => 'Organization', 'name' => 'GESOFT', 'url' => self::BASE_URL],
+                'citation' => array_values(array_unique(array_merge(...array_map(fn ($section) => array_column($section['sources'], 'url'), $guide['sections'])))),
+            ],
+            'noscript' => view('seo.noscript-technology-guide', ['guide' => $guide])->render(),
         ];
     }
 
@@ -137,7 +190,7 @@ class SpaSeoInjector
 
     private function isPublicPage(string $path): bool
     {
-        return in_array($path, ['/', '/o-nas', '/uslugi', '/technologie', '/portfolio', '/kontakt', '/artykuly'], true);
+        return in_array($path, ['/', '/o-nas', '/uslugi', '/technologie', '/portfolio', '/kontakt'], true);
     }
 
     private function pageNoscript(string $path, string $locale): string
@@ -321,14 +374,6 @@ class SpaSeoInjector
         }
 
         $url = $this->localeUrl($path, $locale);
-        $relatedArticles = [];
-        foreach ($service['relatedArticles'] ?? [] as $articleSlug) {
-            $raw = $this->articles->find((string) $articleSlug);
-            if ($raw) {
-                $relatedArticles[] = $this->articles->localized($raw, $locale);
-            }
-        }
-
         $faq = $service['faq'] ?? [];
         $serviceLd = [
             '@type' => 'Service',
@@ -365,7 +410,7 @@ class SpaSeoInjector
             'jsonLd' => $jsonLd,
             'noscript' => view('seo.noscript-service', [
                 'service' => $service,
-                'relatedArticles' => $relatedArticles,
+                'relatedArticles' => [],
                 'locale' => $locale,
             ])->render(),
         ];
@@ -380,7 +425,6 @@ class SpaSeoInjector
         $description = $locale === 'en'
             ? 'Paweł Matusiak designs and ships Laravel, Vue.js and Android applications at GESOFT.'
             : 'Paweł Matusiak projektuje i wdraża aplikacje Laravel, Vue.js i Android w GESOFT.';
-        $articles = array_slice($this->articles->listed($locale), 0, 20);
 
         return [
             'title' => $title,
@@ -399,7 +443,7 @@ class SpaSeoInjector
             ],
             'noscript' => view('seo.noscript-author', [
                 'locale' => $locale,
-                'articles' => $articles,
+                'articles' => [],
             ])->render(),
         ];
     }
@@ -487,6 +531,147 @@ class SpaSeoInjector
         ])->render();
 
         return $defaults;
+    }
+
+    private function appSeo(string $path): ?array
+    {
+        if ($path === '/aplikacje') {
+            $apps = $this->apps->all();
+
+            return [
+                'title' => 'Nasze oprogramowanie | GESOFT',
+                'description' => 'Oprogramowanie tworzone i rozwijane przez GESOFT. Każda aplikacja ma opis, funkcje, politykę prywatności i regulamin.',
+                'keywords' => 'aplikacje, GESOFT, PinTrail, Warun PG, Work Time Tracker, Android',
+                'path' => $path,
+                'url' => self::BASE_URL.'/aplikacje',
+                'ogType' => 'website',
+                'robots' => 'index, follow',
+                'status' => 200,
+                'htmlLang' => 'pl',
+                'jsonLd' => [
+                    '@context' => 'https://schema.org',
+                    '@type' => 'CollectionPage',
+                    'name' => 'Nasze oprogramowanie | GESOFT',
+                    'url' => self::BASE_URL.'/aplikacje',
+                    'isPartOf' => self::BASE_URL,
+                    'mainEntity' => array_map(fn (array $app) => [
+                        '@type' => 'SoftwareApplication',
+                        'name' => $app['name'],
+                        'url' => self::BASE_URL.'/aplikacje/'.$app['slug'],
+                        'operatingSystem' => $app['operatingSystem'] ?? 'Android',
+                        'applicationCategory' => $app['applicationCategory'] ?? 'TravelApplication',
+                    ], $apps),
+                ],
+                'noscript' => view('seo.noscript-apps', [
+                    'apps' => $apps,
+                    'catalog' => $this->apps,
+                    'locale' => 'pl',
+                ])->render(),
+            ];
+        }
+
+        if (! preg_match('#^/aplikacje/([a-z0-9-]+)(?:/(polityka-prywatnosci|regulamin))?$#', $path, $matches)) {
+            return null;
+        }
+
+        $app = $this->apps->find($matches[1]);
+        if ($app === null) {
+            return null;
+        }
+
+        $documentKey = $matches[2] ?? null;
+        if ($documentKey === 'polityka-prywatnosci') {
+            return $this->appDocumentSeo($app, $app['privacy'], $path);
+        }
+        if ($documentKey === 'regulamin') {
+            return $this->appDocumentSeo($app, $app['terms'], $path);
+        }
+
+        $image = self::BASE_URL.$app['ogImage'];
+
+        return [
+            'title' => $app['seoTitle'],
+            'description' => $app['seoDescription'],
+            'keywords' => $app['keywords'],
+            'path' => $path,
+            'url' => $app['canonical'],
+            'ogTitle' => $app['ogTitle'],
+            'ogDescription' => $app['ogDescription'],
+            'image' => $image,
+            'imageWidth' => $app['ogImageWidth'],
+            'imageHeight' => $app['ogImageHeight'],
+            'ogType' => 'website',
+            'robots' => 'index, follow',
+            'status' => 200,
+            'htmlLang' => 'pl',
+            'jsonLd' => [
+                '@context' => 'https://schema.org',
+                '@graph' => [
+                    $this->organizationJsonLd('pl'),
+                    [
+                        '@type' => 'SoftwareApplication',
+                        'name' => $app['name'],
+                        'description' => $app['seoDescription'],
+                        'url' => $app['canonical'],
+                        'operatingSystem' => $app['operatingSystem'] ?? 'Android 8.0',
+                        'applicationCategory' => $app['applicationCategory'] ?? 'TravelApplication',
+                        'offers' => [
+                            '@type' => 'Offer',
+                            'price' => '0',
+                            'priceCurrency' => 'PLN',
+                        ],
+                        'publisher' => [
+                            '@type' => 'Organization',
+                            'name' => $app['publisherName'],
+                            'url' => self::BASE_URL,
+                        ],
+                    ],
+                    [
+                        '@type' => 'BreadcrumbList',
+                        'itemListElement' => [
+                            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Strona główna', 'item' => self::BASE_URL],
+                            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Nasze oprogramowanie', 'item' => self::BASE_URL.'/aplikacje'],
+                            ['@type' => 'ListItem', 'position' => 3, 'name' => $app['name'], 'item' => $app['canonical']],
+                        ],
+                    ],
+                ],
+            ],
+            'noscript' => view('seo.noscript-app', [
+                'app' => $app,
+                'catalog' => $this->apps,
+                'locale' => 'pl',
+            ])->render(),
+        ];
+    }
+
+    private function appDocumentSeo(array $app, array $document, string $path): array
+    {
+        return [
+            'title' => $document['seoTitle'],
+            'description' => $document['seoDescription'],
+            'keywords' => $document['seoTitle'].', '.$app['name'].', GESOFT',
+            'path' => $path,
+            'url' => $document['canonical'],
+            'ogType' => 'article',
+            'robots' => 'index, follow',
+            'status' => 200,
+            'htmlLang' => 'pl',
+            'jsonLd' => [
+                '@context' => 'https://schema.org',
+                '@type' => 'WebPage',
+                'name' => $document['seoTitle'],
+                'description' => $document['seoDescription'],
+                'url' => $document['canonical'],
+                'inLanguage' => 'pl-PL',
+                'dateModified' => $document['modified'] ?? '2026-10-20',
+                'isPartOf' => self::BASE_URL.'/aplikacje/'.$app['slug'],
+            ],
+            'noscript' => view('seo.noscript-app-document', [
+                'app' => $app,
+                'document' => $document,
+                'locale' => 'pl',
+            ])->render(),
+        ];
     }
 
     private function pageSeo(string $path, string $locale): array

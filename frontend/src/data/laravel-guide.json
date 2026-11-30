@@ -1,0 +1,529 @@
+{
+  "slug": "laravel",
+  "category": "Technologie",
+  "title": "Laravel w aplikacjach dla firm",
+  "seoTitle": "Laravel w aplikacjach dla firm | GESOFT",
+  "description": "Dlaczego wybieramy Laravel do aplikacji dla firm. Prosto o logowaniu, danych, zamówieniach, bezpieczeństwie i połączeniach z innymi usługami.",
+  "lead": "Laravel pomaga nam tworzyć aplikacje, które porządkują pracę firmy. Wyjaśniamy, jak obsługuje formularze, zamówienia, dokumenty i dostęp do danych oraz dlaczego wybieramy go do takich projektów.",
+  "updated": "2026-11-05",
+  "updatedLabel": "5 listopada 2026",
+  "version": "Na podstawie dokumentacji Laravel 13",
+  "sections": [
+    {
+      "id": "framework",
+      "title": "Dlaczego wybieramy Laravel",
+      "paragraphs": [
+        "Laravel to zestaw narzędzi, który pomaga nam budować aplikacje dla firm. Daje gotowe sposoby obsługi logowania, formularzy, danych i wielu innych potrzebnych funkcji. Dzięki temu możemy więcej uwagi poświęcić temu, jak ma pracować Twoja firma: kto przyjmuje zlecenie, kto je zatwierdza i co powinno stać się po zakończeniu pracy.",
+        "Wybieramy Laravel, gdy aplikację trzeba dopasować do konkretnych zasad. Może to być osobny cennik dla każdego klienta, planowanie wizyt albo połączenie zamówień z magazynem. Wspólna podstawa ułatwia późniejsze dodawanie funkcji. Opisujemy tu możliwości wersji Laravel 13, która wymaga PHP od wersji 8.3. Przy każdym projekcie sprawdzamy również zgodność pozostałych używanych narzędzi."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Dlaczego wybieramy Laravel",
+          "url": "https://laravel.com/docs/13.x/releases"
+        }
+      ]
+    },
+    {
+      "id": "cykl-zadania",
+      "title": "Co dzieje się po kliknięciu przycisku",
+      "paragraphs": [
+        "Kiedy użytkownik klika „Zapisz”, aplikacja wykonuje kilka czynności. Sprawdza, kto wysłał polecenie, czy ma odpowiedni dostęp i czy podane informacje są poprawne. Następnie zapisuje zmianę i pokazuje wynik. Laravel pomaga uporządkować te kroki, żeby podobne operacje w różnych częściach systemu działały według tych samych zasad.",
+        "Przy rezerwacji sali aplikacja sprawdzi na przykład datę, liczbę osób i dostęp użytkownika do danego miejsca. Dzięki wyraźnemu podziałowi łatwiej znaleźć przyczynę błędu. Wiadomo, czy problem dotyczy formularza, wolnego terminu czy zapisu. Ten porządek ma znaczenie także później: zmiana sposobu wysyłania potwierdzeń może objąć jedną część aplikacji i pozostawić pozostałe funkcje w dotychczasowej postaci."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Co dzieje się po kliknięciu przycisku",
+          "url": "https://laravel.com/docs/13.x/lifecycle"
+        }
+      ],
+      "visual": "architecture"
+    },
+    {
+      "id": "kontener",
+      "title": "Łatwiejsze zmiany dostawców usług",
+      "paragraphs": [
+        "Aplikacja często korzysta z zewnętrznych usług, na przykład firmy kurierskiej, płatności lub wysyłki wiadomości. Laravel pomaga oddzielić sposób korzystania z takiej usługi od reszty programu. Dla pracownika przycisk nadal oznacza „Zamów kuriera”, nawet gdy pod spodem zmieni się sposób połączenia z przewoźnikiem.",
+        "Taki podział ułatwia zmianę dostawcy i sprawdzanie działania programu. Podczas testu możemy przygotować odpowiedź próbną, aby zobaczyć, co aplikacja zrobi po przyjęciu przesyłki albo po błędzie. Firma zachowuje dzięki temu większą swobodę rozwoju. Każde takie oddzielenie powinno mieć praktyczne uzasadnienie, na przykład planowaną zmianę usługi lub potrzebę dokładnego sprawdzenia jej działania."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Łatwiejsze zmiany dostawców usług",
+          "url": "https://laravel.com/docs/13.x/container"
+        }
+      ]
+    },
+    {
+      "id": "routing",
+      "title": "Adresy stron i dostęp do funkcji",
+      "paragraphs": [
+        "Każdy ważny ekran i każda czynność potrzebują swojego miejsca w aplikacji. Laravel pozwala określić, co ma się wydarzyć po otwarciu listy zleceń, zapisaniu klienta lub zatwierdzeniu dokumentu. Ułatwia to tworzenie czytelnych odnośników i utrzymanie porządku, gdy system rozrasta się o kolejne moduły.",
+        "Sprawdzamy też dostęp do każdej funkcji. Osoba otwierająca zamówienie powinna widzieć wyłącznie dane, do których została upoważniona. Dlatego aplikacja kontroluje właściciela dokumentu również wtedy, gdy ktoś ręcznie zmieni numer w adresie strony. Te same zasady obowiązują przy wejściu z komputera, telefonu i innego programu korzystającego z systemu. Ochrona działa po stronie serwera, na którym przetwarzane są dane."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Adresy stron i dostęp do funkcji",
+          "url": "https://laravel.com/docs/13.x/routing"
+        }
+      ]
+    },
+    {
+      "id": "walidacja",
+      "title": "Sprawdzanie danych w formularzach",
+      "paragraphs": [
+        "Poprawny formularz pomaga uniknąć pomyłek jeszcze przed zapisaniem danych. Laravel umożliwia sprawdzenie wymaganych pól, dat, liczb i załączników. Aplikacja może wskazać, że brakuje numeru telefonu albo że termin zakończenia wypada przed terminem rozpoczęcia. Użytkownik otrzymuje wtedy informację przy odpowiednim polu i może szybko poprawić wpis.",
+        "Przy bardziej złożonych operacjach dochodzą zasady firmy. Rezerwacja wymaga zarówno poprawnej daty, jak i wolnego miejsca. Zapis zamówienia może zależeć od dostępnego towaru. Dlatego sprawdzenie formularza łączymy ze sprawdzeniem bieżącej sytuacji. Jasne komunikaty i zachowanie wpisanych informacji ograniczają powtarzanie pracy, szczególnie przy długich formularzach i słabszym połączeniu internetowym."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Sprawdzanie danych w formularzach",
+          "url": "https://laravel.com/docs/13.x/validation"
+        }
+      ],
+      "code": {
+        "title": "Sprawdzanie terminu w formularzu",
+        "text": "return [\n    'resource_id' => ['required', 'integer', 'exists:resources,id'],\n    'starts_at' => ['required', 'date'],\n    'ends_at' => ['required', 'date', 'after:starts_at'],\n];",
+        "note": "Fragment sprawdza wymagane pola i kolejność dat. Aplikacja osobno sprawdza dostęp użytkownika oraz wolny termin."
+      }
+    },
+    {
+      "id": "logowanie",
+      "title": "Wygodne logowanie na komputerze i telefonie",
+      "paragraphs": [
+        "Pracownik powinien móc bezpiecznie wejść do aplikacji na urządzeniu, z którego korzysta w pracy. Laravel Sanctum pomaga obsługiwać logowanie w przeglądarce i dostęp z aplikacji mobilnej. Sposób połączenia dobieramy do sytuacji: firmowy panel w przeglądarce i program na telefonie mogą korzystać z innych rozwiązań technicznych.",
+        "Dostęp telefonu można powiązać z konkretnym urządzeniem i później go odebrać. Jest to przydatne po zgubieniu sprzętu lub zmianie pracownika. Projekt obejmuje także wylogowanie, ochronę danych zapisanych na urządzeniu i wygasanie dostępu. Po zalogowaniu aplikacja sprawdza uprawnienia do poszczególnych dokumentów. Dzięki temu samo posiadanie konta daje dostęp zgodny z przydzielonym zakresem obowiązków."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Wygodne logowanie na komputerze i telefonie",
+          "url": "https://laravel.com/docs/13.x/sanctum"
+        }
+      ]
+    },
+    {
+      "id": "uprawnienia",
+      "title": "Kto może przeglądać i zmieniać dane",
+      "paragraphs": [
+        "W jednej aplikacji mogą pracować handlowcy, kierownicy, księgowość i administratorzy. Każda z tych osób potrzebuje innego zakresu informacji. Laravel pozwala zapisać zasady określające, kto może otworzyć dokument, zmienić jego treść lub zatwierdzić go do dalszej pracy. Te mechanizmy nazywają się Policies i Gates.",
+        "Przykładowo handlowiec może obsługiwać własnych klientów, a kierownik przeglądać pracę całego zespołu. Zatwierdzony dokument może wymagać dodatkowej zgody na poprawkę. Zasady sprawdzamy na serwerze przy każdym działaniu. W testach upewniamy się również, że konto jednej firmy otrzymuje wyłącznie jej dane. Dzięki temu uprawnienia odpowiadają rzeczywistemu podziałowi pracy."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Kto może przeglądać i zmieniać dane",
+          "url": "https://laravel.com/docs/13.x/authorization"
+        }
+      ],
+      "code": {
+        "title": "Sprawdzanie firmy przypisanej do dokumentu",
+        "text": "public function view(User $user, Order $order): bool\n{\n    return $user->company_id !== null\n        && $user->company_id === $order->company_id;\n}",
+        "note": "Przykład sprawdza, czy użytkownik i dokument należą do tej samej firmy. Pełna aplikacja uwzględnia także role i zasady pracy."
+      }
+    },
+    {
+      "id": "eloquent",
+      "title": "Przejrzysta praca z danymi firmy",
+      "paragraphs": [
+        "Aplikacja przechowuje informacje o klientach, zamówieniach, produktach i zleceniach w bazie danych. Eloquent, czyli narzędzie wbudowane w Laravel, ułatwia programiście pobieranie i zapisywanie tych informacji. Pozwala opisać je za pomocą nazw odpowiadających temu, co faktycznie występuje w firmie.",
+        "Ten porządek ułatwia rozwój systemu. Łatwiej ustalić, z jakiego klienta pochodzi zamówienie i gdzie zapisywany jest jego status. Równie ważny jest świadomy wybór pól, które użytkownik może zmieniać. Kwota rabatu lub uprawnienia konta powinny podlegać odpowiednim zasadom. Przy większych zbiorach sprawdzamy również szybkość odczytu, liczbę pobieranych informacji i ustawienia bazy. Wygodna praca z kodem ma wspierać sprawne działanie gotowej aplikacji."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Przejrzysta praca z danymi firmy",
+          "url": "https://laravel.com/docs/13.x/eloquent"
+        }
+      ]
+    },
+    {
+      "id": "relacje",
+      "title": "Szybkie wyświetlanie list",
+      "paragraphs": [
+        "Lista zamówień często pokazuje również nazwę klienta. Można pobierać klienta osobno dla każdego zamówienia albo przygotować potrzebne informacje wspólnie. Laravel daje narzędzia do takiego wspólnego pobierania. Dzięki temu ekran może wykonać znacznie mniej odczytów z bazy danych.",
+        "W prostym przykładzie lista stu zamówień oraz osobne pobranie klienta dla każdego z nich oznaczają 101 odczytów. Przy wspólnym pobraniu tej jednej informacji wystarczą dwa. Programiści nazywają te podejścia problemem N+1 oraz eager loading. Wykres pokazuje rachunek dla opisanego przykładu. Rzeczywisty ekran może potrzebować także innych danych, dlatego zawsze sprawdzamy, jak działa konkretna lista. Pobieramy zakres potrzebny użytkownikowi i oceniamy szybkość na odpowiedniej liczbie pozycji."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Szybkie wyświetlanie list",
+          "url": "https://laravel.com/docs/13.x/eloquent-relationships"
+        }
+      ],
+      "visual": "queries",
+      "code": {
+        "title": "Pobieranie zamówień i danych klientów",
+        "text": "Order::query()\n    ->select(['id', 'customer_id', 'number'])\n    ->with('customer:id,name')\n    ->limit(100)\n    ->get();",
+        "note": "Fragment dla programisty pokazuje wspólne pobieranie danych. Nazwy zamówień, klientów i pól są przykładowe."
+      }
+    },
+    {
+      "id": "transakcje",
+      "title": "Pewny zapis całej operacji",
+      "paragraphs": [
+        "Zapis jednego zamówienia może wymagać dodania kilku informacji: danych klienta, produktów, ilości i powiązanego dokumentu. Wszystkie te kroki powinny zakończyć się w spójny sposób. Laravel pomaga połączyć zmiany w bazie w jedną operację, zwaną transakcją. Przy błędzie można wycofać związane z nią zmiany w tej bazie.",
+        "Wysyłkę wiadomości lub zlecenie przelewu planujemy osobno. Zewnętrzna firma mogła już przyjąć polecenie, zanim pojawił się błąd u nas. Dlatego ustalamy kolejność działań, sposób potwierdzenia wyniku i ewentualnego ponowienia. Dla klienta liczy się jasna odpowiedź: czy zamówienie zostało przyjęte i jaki ma status. Dla firmy ważna jest możliwość odtworzenia przebiegu operacji w razie problemu."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Pewny zapis całej operacji",
+          "url": "https://laravel.com/docs/13.x/database"
+        }
+      ]
+    },
+    {
+      "id": "blokady",
+      "title": "Obsługa kilku osób pracujących jednocześnie",
+      "paragraphs": [
+        "Dwie osoby mogą w tej samej chwili próbować zarezerwować salę albo zamówić ostatnią sztukę produktu. Każda z nich może zobaczyć tę samą informację o dostępności. Aplikacja potrzebuje więc sposobu rozstrzygnięcia, która operacja zostanie przyjęta, i czytelnej informacji dla drugiej osoby.",
+        "Laravel współpracuje z mechanizmami bazy, które pozwalają chronić dane na czas ich zmiany. W innych sytuacjach wystarcza zasada dopuszczająca jeden zapis danego rodzaju. Rozwiązanie dobieramy do procesu: innej ochrony wymaga termin wizyty, a innej numer dokumentu. Ważne są również czas oczekiwania i zachowanie po konflikcie. Użytkownik powinien móc wybrać inny termin albo odświeżyć dane bez zastanawiania się, czy jego wcześniejsza próba została zapisana."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Obsługa kilku osób pracujących jednocześnie",
+          "url": "https://laravel.com/docs/13.x/queries"
+        }
+      ]
+    },
+    {
+      "id": "migracje",
+      "title": "Bezpieczne dodawanie nowych pól i funkcji",
+      "paragraphs": [
+        "Rozwój aplikacji często wymaga zmiany sposobu przechowywania danych. Pojawia się dodatkowy numer klienta, nowa tabela lub powiązanie między dokumentami. Laravel pozwala zapisywać takie zmiany jako kolejne kroki w projekcie. Nazywamy je migracjami. Dzięki nim zespół zna historię zmian i może przygotować te same ustawienia w różnych środowiskach.",
+        "Przy działającym systemie uwzględniamy istniejące dane. Nowe wymagane pole może potrzebować wcześniejszego uzupełnienia starszych wpisów. Czasami zmianę rozkładamy na kilka wdrożeń, aby użytkownicy mogli nadal pracować. Plan obejmuje kopię danych, sprawdzenie działania oraz sposób reakcji na błąd. Takie podejście pomaga rozwijać aplikację stopniowo, z kontrolą wpływu na codzienną pracę firmy."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Bezpieczne dodawanie nowych pól i funkcji",
+          "url": "https://laravel.com/docs/13.x/migrations"
+        }
+      ]
+    },
+    {
+      "id": "api",
+      "title": "Współpraca z innymi programami",
+      "paragraphs": [
+        "Panel w przeglądarce, aplikacja na telefonie i system magazynowy mogą korzystać z tych samych danych. Sposób, w jaki programy je sobie przekazują, nazywamy API. Laravel pomaga przygotować jasny zestaw informacji wysyłanych do każdego z tych odbiorców. Możemy określić potrzebne pola, ich nazwy i format.",
+        "Dzięki temu zmiana wewnątrz bazy może odbyć się z zachowaniem dotychczasowego sposobu pracy telefonu. Jest to ważne, ponieważ pracownicy aktualizują aplikacje w różnym czasie. Ustalamy też, jak przekazywane są błędy, puste wyniki i kolejne strony listy. Dobrze opisane połączenie ułatwia rozwój kilku części systemu równolegle i ogranicza pomyłki przy wymianie danych z inną firmą."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Współpraca z innymi programami",
+          "url": "https://laravel.com/docs/13.x/eloquent-resources"
+        }
+      ]
+    },
+    {
+      "id": "kolejki",
+      "title": "Wykonywanie dłuższych zadań w tle",
+      "paragraphs": [
+        "Przygotowanie dużego raportu, przetworzenie zdjęć albo wysyłka wielu wiadomości może trwać dłużej niż zwykły zapis formularza. Laravel pozwala przekazać taką pracę do wykonania w tle. Użytkownik otrzymuje informację o przyjęciu zadania i może przejść do innych czynności. Gotowy wynik staje się dostępny po zakończeniu pracy.",
+        "Ustalamy przy tym sposób ponawiania zadania po awarii. System powinien rozpoznawać czynności, które już się powiodły, aby zachować poprawne rozliczenia i uniknąć podwójnej wysyłki. Monitorujemy też liczbę oczekujących zadań. Wykres poniżej pokazuje przykładowy podział czasu: szybkie przyjęcie polecenia i dalszą pracę w tle. Samo wykonanie raportu nadal wymaga odpowiedniej ilości czasu i zasobów."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Wykonywanie dłuższych zadań w tle",
+          "url": "https://laravel.com/docs/13.x/queues"
+        }
+      ],
+      "visual": "queue",
+      "code": {
+        "title": "Przygotowanie raportu po zapisie",
+        "text": "DB::transaction(function () use ($order) {\n    $order->update(['status' => 'approved']);\n\n    GenerateOrderReport::dispatch($order->id)->afterCommit();\n});",
+        "note": "Przykład pokazuje, kiedy zlecić przygotowanie raportu. Sprawdzenie uprawnień i zasad zatwierdzania dokumentu odbywa się wcześniej."
+      }
+    },
+    {
+      "id": "zdarzenia",
+      "title": "Automatyczne działania po zmianie statusu",
+      "paragraphs": [
+        "Po zatwierdzeniu zamówienia firma może potrzebować kilku czynności: powiadomienia magazynu, przygotowania dokumentu i odświeżenia raportu. Laravel pomaga powiązać takie działania z konkretnym wydarzeniem w aplikacji. Programista może nazwać je na przykład „Zamówienie zatwierdzone” i wskazać, co powinno nastąpić dalej.",
+        "Takie uporządkowanie ułatwia późniejsze dodawanie kolejnych reakcji. Zespół widzi, które działania są obowiązkową częścią zapisu, a które mogą wykonać się później. Ważne jest też rozróżnienie prośby o wykonanie czynności od potwierdzenia, że już została wykonana. Dzięki jasnym nazwom i sprawdzonym zasadom łatwiej ustalić przebieg procesu oraz wyjaśnić, dlaczego użytkownik otrzymał określony dokument lub wiadomość."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Automatyczne działania po zmianie statusu",
+          "url": "https://laravel.com/docs/13.x/events"
+        }
+      ]
+    },
+    {
+      "id": "harmonogram",
+      "title": "Przypomnienia i zadania o ustalonej porze",
+      "paragraphs": [
+        "Część pracy powinna wykonywać się regularnie: codzienny raport, przypomnienie o wizycie albo pobranie stanów magazynowych. Laravel pozwala zapisać, kiedy takie zadania mają się uruchamiać. Zasady pozostają wtedy częścią projektu i można je zmieniać razem z aplikacją.",
+        "Przy dłuższych operacjach harmonogram może tylko zlecić pracę do wykonania w tle. Ustalamy również, co ma się stać, jeśli poprzednie wykonanie jeszcze trwa albo serwer był chwilowo wyłączony. W firmach działających w różnych miejscach znaczenie ma strefa czasowa. Raport wysyłany o ósmej powinien odpowiadać godzinie ustalonej z odbiorcą. Takie szczegóły pomagają utrzymać przewidywalne działanie automatycznych przypomnień przez cały rok."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Przypomnienia i zadania o ustalonej porze",
+          "url": "https://laravel.com/docs/13.x/scheduling"
+        }
+      ]
+    },
+    {
+      "id": "cache",
+      "title": "Sprawniejsze otwieranie często używanych danych",
+      "paragraphs": [
+        "Niektóre informacje są odczytywane wielokrotnie, chociaż zmieniają się rzadko. Aplikacja może zachować ich przygotowaną kopię, aby przy kolejnym wejściu szybciej pokazać wynik. Taka pamięć podręczna nazywa się cache. Laravel ułatwia jej używanie i określanie czasu ważności danych.",
+        "Projektujemy też sposób odświeżenia kopii. Opis kategorii produktów może mieć inne zasady niż cennik konkretnego kontrahenta. Dane muszą być przypisane do właściwego klienta i zakresu dostępu. Jeśli kilka procesów wykonuje tę samą pracę, możemy dodatkowo skoordynować ich działanie. Ochronę dobieramy do konkretnego zadania, aby niezależni użytkownicy mogli nadal korzystać z aplikacji. Przyspieszenie sprawdzamy na rzeczywistych ekranach i danych."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Sprawniejsze otwieranie często używanych danych",
+          "url": "https://laravel.com/docs/13.x/cache"
+        }
+      ]
+    },
+    {
+      "id": "integracje",
+      "title": "Połączenia z płatnościami i innymi usługami",
+      "paragraphs": [
+        "Laravel ułatwia łączenie aplikacji z usługami takimi jak płatności, kurierzy, faktury i wiadomości SMS. Program przekazuje potrzebne informacje i odbiera wynik. W projekcie ustalamy również zachowanie w mniej wygodnych sytuacjach: podczas opóźnienia, przerwy w działaniu usługi albo odmowy dostępu.",
+        "Ważny jest dopuszczalny czas oczekiwania oraz sposób ponowienia operacji. Po utracie odpowiedzi przewoźnik mógł już utworzyć przesyłkę. Aplikacja powinna wtedy sprawdzić jej wynik po odpowiednim numerze, zanim wyśle kolejne zlecenie. Testujemy takie przypadki i przygotowujemy czytelny komunikat dla pracownika. Dzięki temu problem jednej usługi można rozpoznać i obsłużyć bez utraty kontroli nad całym zamówieniem."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Połączenia z płatnościami i innymi usługami",
+          "url": "https://laravel.com/docs/13.x/http-client"
+        }
+      ]
+    },
+    {
+      "id": "pliki",
+      "title": "Dokumenty i zdjęcia w aplikacji",
+      "paragraphs": [
+        "Umowy, protokoły, zdjęcia z realizacji i raporty potrzebują uporządkowanego miejsca przechowywania. Laravel pozwala obsługiwać pliki na serwerze lub w odpowiednio wybranej usłudze przechowywania. Możemy więc dopasować rozwiązanie do liczby dokumentów, ich rozmiaru i sposobu udostępniania.",
+        "Każdy rodzaj pliku powinien mieć ustalone zasady dostępu. Publiczne zdjęcie produktu i umowa klienta wymagają innej ochrony. Przy dodawaniu załącznika sprawdzamy jego typ i wielkość, a przy pobieraniu także uprawnienia użytkownika. Projekt obejmuje kopie zapasowe i zasady usuwania. Gdy znika zlecenie lub konto, firma powinna wiedzieć, które dokumenty zostają zachowane i kto może później do nich wrócić."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Dokumenty i zdjęcia w aplikacji",
+          "url": "https://laravel.com/docs/13.x/filesystem"
+        }
+      ]
+    },
+    {
+      "id": "powiadomienia",
+      "title": "Wiadomości dopasowane do odbiorcy",
+      "paragraphs": [
+        "Zmiana statusu zlecenia może wymagać informacji dla klienta, technika i kierownika. Laravel pomaga przygotować powiadomienie i wybrać sposób jego przekazania. Może to być wiadomość e-mail, komunikat w aplikacji lub inne dostępne połączenie z usługą wysyłkową.",
+        "Treść dopasowujemy do potrzeb odbiorcy. Technik potrzebuje miejsca i terminu pracy, a kierownik może oczekiwać informacji o opóźnieniu. Sprawdzamy też, jakie dane powinny pojawić się na ekranie telefonu. Przy zadaniach wysyłanych z opóźnieniem oceniamy aktualność wiadomości. Jeśli zlecenie zostało już zamknięte, wcześniejsze przypomnienie może stracić sens. Dobrze zaplanowane powiadomienia wspierają pracę i pomagają szybciej zauważyć ważną zmianę."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Wiadomości dopasowane do odbiorcy",
+          "url": "https://laravel.com/docs/13.x/notifications"
+        }
+      ]
+    },
+    {
+      "id": "realtime",
+      "title": "Zmiany widoczne bez odświeżania strony",
+      "paragraphs": [
+        "Tablica zleceń może pokazywać nowe informacje od razu po zmianie statusu przez innego pracownika. Laravel oferuje narzędzia do przekazywania takich aktualizacji do otwartej strony. W zależności od projektu dobieramy sposób połączenia i wymagane zaplecze serwerowe.",
+        "Przy każdej aktualizacji obowiązują zasady dostępu. Pracownik jednej firmy powinien otrzymywać informacje dotyczące jego pracy. Interfejs musi też poradzić sobie z chwilową utratą połączenia i ponownie pobrać bieżący stan. Niektóre ekrany wymagają natychmiastowej zmiany, a innym wystarcza odświeżenie co pewien czas. Ustalenie potrzebnego tempa pomaga wybrać rozwiązanie wygodne dla użytkowników i odpowiednie do kosztu utrzymania aplikacji."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Zmiany widoczne bez odświeżania strony",
+          "url": "https://laravel.com/docs/13.x/broadcasting"
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": "Wygląd strony i wygoda obsługi",
+      "paragraphs": [
+        "Laravel może przygotowywać gotowe strony za pomocą narzędzia Blade albo współpracować z osobnym interfejsem, na przykład zbudowanym w Vue.js. Blade pozwala tworzyć wspólne elementy widoków i łatwo używać ich na kolejnych podstronach. Wybór podejścia dopasowujemy do tego, co użytkownik ma robić w aplikacji.",
+        "Prosty formularz, publiczny katalog i rozbudowany ekran planowania mogą mieć różne potrzeby. Dla części projektów wygodna będzie strona przygotowywana na serwerze. Dla innych warto rozwinąć bardziej interaktywny panel w przeglądarce. W każdym wariancie serwer sprawdza zapis, uprawnienia i zasady firmy. Interfejs powinien jasno pokazywać możliwe działania, postęp pracy oraz wynik, tak aby obsługa była przewidywalna."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Wygląd strony i wygoda obsługi",
+          "url": "https://laravel.com/docs/13.x/blade"
+        }
+      ]
+    },
+    {
+      "id": "testy",
+      "title": "Sprawdzanie działania aplikacji",
+      "paragraphs": [
+        "Testy pomagają sprawdzić, czy aplikacja wykonuje ustalone zadania. Laravel udostępnia narzędzia do automatycznego powtarzania takich kontroli. Możemy sprawdzić obliczenie rabatu, utworzenie rezerwacji albo zmianę statusu dokumentu. Przy kolejnej aktualizacji łatwiej wtedy zauważyć, że ważna funkcja zaczęła działać inaczej.",
+        "Wybieramy przypadki istotne dla firmy. Obok poprawnego zapisu sprawdzamy brak wymaganych danych, próbę otwarcia dokumentu innego klienta i błąd zewnętrznej usługi. Zestaw testów powinien obejmować również sytuacje graniczne, na przykład ostatnie wolne miejsce lub pustą listę. Dzięki temu ustalenia dotyczące działania programu mają praktyczne potwierdzenie, do którego zespół może wracać podczas dalszego rozwoju."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Sprawdzanie działania aplikacji",
+          "url": "https://laravel.com/docs/13.x/testing"
+        }
+      ]
+    },
+    {
+      "id": "testy-http",
+      "title": "Próby wykonywane tak jak przez użytkownika",
+      "paragraphs": [
+        "Prawidłowy wynik pojedynczego testu daje informację o wybranym fragmencie programu. Gotowy system sprawdzamy również przez jego rzeczywisty interfejs. Wchodzimy na stronę, logujemy się i wykonujemy czynności w takiej kolejności, w jakiej będzie pracować użytkownik. Pozwala to zauważyć problemy z formularzem, połączeniem i wyświetlaniem danych.",
+        "Przy rezerwacji próbny scenariusz obejmuje wyszukanie terminu, wysłanie formularza i sprawdzenie potwierdzenia. Potem próbujemy zająć to samo miejsce ponownie oraz otworzyć zapis z konta innej firmy. Takie sprawdzenie łączy zasady serwera z wygodą obsługi. Szczególnie ważne funkcje oceniamy także na telefonie i przy słabszym połączeniu, aby wynik odpowiadał warunkom codziennej pracy."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Próby wykonywane tak jak przez użytkownika",
+          "url": "https://laravel.com/docs/13.x/http-tests"
+        }
+      ]
+    },
+    {
+      "id": "wdrozenie",
+      "title": "Uruchomienie aplikacji dla użytkowników",
+      "paragraphs": [
+        "Wdrożenie oznacza przygotowanie aplikacji do pracy na właściwym serwerze. Obejmuje ustawienia, połączenie z bazą, zabezpieczenia i pliki potrzebne do wyświetlenia strony. Laravel wskazuje, jak przygotować takie środowisko. Dane poufne przechowujemy poza publiczną częścią strony, a szczegółowe komunikaty techniczne pozostawiamy do użytku zespołu utrzymującego system.",
+        "Zmiana wersji wymaga również uruchomienia odpowiedniego kodu w zadaniach działających w tle. Sprawdzamy dostępność aplikacji, wykonanie zmian w bazie i możliwość powrotu do poprzedniego stanu. Kopie zapasowe obejmują uzgodniony zakres danych, a ich odtwarzanie powinno być przećwiczone. Dobrze opisany sposób wdrożenia pomaga wprowadzać kolejne funkcje z kontrolą wpływu na pracę użytkowników."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Uruchomienie aplikacji dla użytkowników",
+          "url": "https://laravel.com/docs/13.x/deployment"
+        }
+      ]
+    },
+    {
+      "id": "obserwowalnosc",
+      "title": "Szukanie przyczyn problemów",
+      "paragraphs": [
+        "Gdy pojawi się problem, potrzebujemy informacji o przebiegu operacji. Laravel pomaga zapisywać komunikaty techniczne, nazywane logami. Mogą one wskazać numer zlecenia, czas działania i rodzaj błędu. Dzięki temu łatwiej połączyć ze sobą kilka zdarzeń dotyczących tej samej czynności.",
+        "Dobieramy zakres zapisywanych informacji tak, aby wystarczał do diagnozy i chronił dane klientów. Hasła, tajne klucze i pełna treść wrażliwych dokumentów wymagają odpowiedniego traktowania. Historia działań biznesowych może mieć osobne miejsce w systemie: kto zatwierdził dokument, kiedy to zrobił i jaka wartość obowiązywała wcześniej. Firma otrzymuje wtedy zarówno pomoc w utrzymaniu aplikacji, jak i możliwość wyjaśnienia ważnych zmian."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Szukanie przyczyn problemów",
+          "url": "https://laravel.com/docs/13.x/logging"
+        }
+      ]
+    },
+    {
+      "id": "octane",
+      "title": "Obsługa większego ruchu",
+      "paragraphs": [
+        "Przy dużej liczbie użytkowników warto sprawdzić, co zajmuje aplikacji najwięcej czasu. Część pracy może dotyczyć bazy, część pobierania danych z innych usług, a część przygotowania samego programu do obsługi kolejnej osoby. Laravel Octane pozwala utrzymywać aplikację w gotowości w dłużej działających procesach i ograniczyć wybrane powtarzalne czynności.",
+        "Takie rozwiązanie wymaga odpowiedniego przygotowania kodu. Dane jednej osoby muszą pozostać oddzielone od danych kolejnej, a zużycie pamięci powinno być kontrolowane. Zastosowanie Octane poprzedzamy pomiarem i próbą obciążenia. Porównujemy działanie na podobnym serwerze oraz danych, jakie przewidujemy w projekcie. Wynik pomaga zdecydować, czy ta zmiana odpowiada faktycznym potrzebom systemu."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Obsługa większego ruchu",
+          "url": "https://laravel.com/docs/13.x/octane"
+        }
+      ]
+    },
+    {
+      "id": "wyszukiwanie",
+      "title": "Wyszukiwanie klientów i dokumentów",
+      "paragraphs": [
+        "W większej aplikacji samo odnalezienie właściwego wpisu może zajmować dużo czasu. Laravel Scout pomaga łączyć dane systemu z wybraną wyszukiwarką. Zależnie od użytej usługi można rozwijać trafność wyników, obsługę pomyłek w pisowni i wygodne filtry.",
+        "Wyszukiwarka musi zachować zasady widoczności informacji. Klient powinien otrzymać wyniki dotyczące jego firmy, a pracownik dane dostępne w jego roli. Ustalamy również, po jakim czasie nowy lub zmieniony dokument ma pojawić się w wynikach. Dla prostego katalogu może wystarczyć sprawne wyszukiwanie w samej bazie. Osobne narzędzie wybieramy wtedy, gdy jego możliwości rzeczywiście ułatwią użytkownikom pracę i uzasadnią dodatkowe utrzymanie."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Wyszukiwanie klientów i dokumentów",
+          "url": "https://laravel.com/docs/13.x/scout"
+        }
+      ]
+    },
+    {
+      "id": "csrf",
+      "title": "Ochrona zmian wykonywanych na stronie",
+      "paragraphs": [
+        "Przeglądarka i serwer potrzebują sposobu potwierdzenia, że polecenie zmiany danych pochodzi z właściwej strony. Laravel ma mechanizmy wspierające taką ochronę, znane między innymi pod nazwą CSRF. Ich działanie zależy także od poprawnego ustawienia połączenia, ciasteczek i danych przekazywanych przez przeglądarkę.",
+        "Dlatego sprawdzamy formularze w rzeczywistym serwisie, razem z logowaniem i połączeniem HTTPS. Gdy klient i serwer mają różne ustawienia, zapis może zostać odrzucony mimo poprawnej treści formularza. Szukamy wtedy przyczyny rozbieżności i poprawiamy połączenie. Ochronę uzupełniają aktualizacje, uprawnienia i bezpieczne wyświetlanie treści. Wszystkie te elementy razem pomagają chronić dane używane przez firmę."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Ochrona zmian wykonywanych na stronie",
+          "url": "https://laravel.com/docs/13.x/csrf"
+        }
+      ]
+    },
+    {
+      "id": "sekrety",
+      "title": "Szyfrowanie i ochrona poufnych informacji",
+      "paragraphs": [
+        "Wybrane dane mogą wymagać zapisania w postaci, którą można odczytać dopiero z odpowiednim kluczem. Laravel udostępnia narzędzia do takiego szyfrowania. Projekt określa, które informacje chronimy w ten sposób i kto ma mieć możliwość ich późniejszego odczytania.",
+        "Klucz wymaga bezpiecznego przechowywania i planu wymiany. Jego utrata może uniemożliwić odzyskanie zaszyfrowanych informacji. Osobne zasady stosuje się do haseł, które przechowuje się jako wynik specjalnego obliczenia służącego sprawdzaniu logowania. Ochrona obejmuje również kopie danych, dostęp administracyjny i informacje w logach. Dobór całego rozwiązania uwzględnia rodzaj danych oraz obowiązki firmy związane z ich przechowywaniem."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Szyfrowanie i ochrona poufnych informacji",
+          "url": "https://laravel.com/docs/13.x/encryption"
+        }
+      ]
+    },
+    {
+      "id": "limity",
+      "title": "Ochrona przed nadmierną liczbą prób",
+      "paragraphs": [
+        "Formularz, wyszukiwarka i logowanie mogą otrzymywać wiele poleceń w krótkim czasie. Laravel pozwala ustalić limit prób, aby chronić zasoby aplikacji i usługi, z którymi się łączy. Próg dobieramy do konkretnej czynności i zwykłego sposobu pracy użytkowników.",
+        "Rozmowa na czacie może wymagać kilku pytań w ciągu minuty, podczas gdy logowanie ma inny charakter. Zasady powinny uwzględniać te różnice. Po przekroczeniu limitu użytkownik potrzebuje jasnej informacji o możliwości ponowienia. Utrzymanie systemu wymaga też poprawnego rozpoznawania źródła ruchu, szczególnie gdy wiele osób łączy się z jednego biura. Dzięki temu ochrona wspiera dostępność aplikacji i ogranicza przypadkowe blokowanie zwykłej pracy."
+      ],
+      "sources": [
+        {
+          "title": "Laravel — Ochrona przed nadmierną liczbą prób",
+          "url": "https://laravel.com/docs/13.x/rate-limiting"
+        }
+      ]
+    },
+    {
+      "id": "przyklad-systemu",
+      "title": "Jak może działać aplikacja dla serwisu",
+      "paragraphs": [
+        "Przykładowa firma serwisowa przyjmuje zgłoszenie, przypisuje technika i przygotowuje protokół po wykonaniu pracy. Laravel może obsłużyć dane, terminy i uprawnienia. Panel biurowy pokazuje postęp, a aplikacja na telefonie pozwala dodać opis oraz zdjęcia u klienta. Jest to przykład możliwego projektu, który pomaga omówić potrzeby firmy.",
+        "Po zakończeniu zlecenia system może przygotować raport i wysłać powiadomienie. Osobno ustalamy zachowanie telefonu przy braku internetu oraz sposób późniejszego przekazania zmian. Gdy dwie osoby poprawią ten sam wpis, aplikacja potrzebuje jasnej zasady rozstrzygnięcia. Właśnie takie szczegóły decydują o użyteczności narzędzia. Opisujemy je przed pracą, a potem sprawdzamy podczas odbioru."
+      ],
+      "sources": []
+    },
+    {
+      "id": "dobor-architektury",
+      "title": "Jak dobieramy zakres aplikacji",
+      "paragraphs": [
+        "Zaczynamy od tego, kto będzie korzystał z programu i jakie zadania ma wykonywać. Ustalamy, gdzie dziś powstają pomyłki, które informacje są przepisywane i co zajmuje najwięcej czasu. Dzięki temu wybór funkcji ma związek z codzienną pracą firmy, a zakres projektu można ocenić przed rozpoczęciem realizacji.",
+        "Laravel wybieramy chętnie do aplikacji wymagających uporządkowanych danych, uprawnień i połączeń z innymi usługami. Jego narzędzia pomagają rozwijać taki system etapami. Sprawdzamy przy tym, czy potrzeby może już spełnić gotowe rozwiązanie. Własną aplikację warto budować tam, gdzie jej dopasowanie przyniesie konkretną korzyść: krótszą obsługę, mniej pomyłek lub lepszy dostęp do informacji."
+      ],
+      "sources": []
+    }
+  ],
+  "photos": [
+    {
+      "src": "/technologie/laravel/development.jpg",
+      "alt": "Laptop z otwartym edytorem kodu na biurku programisty.",
+      "caption": "Praca nad aplikacją. Zdjęcie służy zilustrowaniu tematu.",
+      "author": "Christopher Gower",
+      "source": "https://unsplash.com/photos/m_HRfLhgABo"
+    },
+    {
+      "src": "/technologie/laravel/collaboration.jpg",
+      "alt": "Zespół wspólnie analizujący materiały i pracujący przy laptopach.",
+      "caption": "Wspólne omawianie projektu. Zdjęcie służy zilustrowaniu tematu.",
+      "author": "Annie Spratt",
+      "source": "https://unsplash.com/photos/QckxruozjRg"
+    }
+  ],
+  "visuals": {
+    "architecture": {
+      "src": "/technologie/laravel/architecture.svg",
+      "title": "Jak aplikacja obsługuje polecenie użytkownika",
+      "alt": "Schemat pokazuje kolejne etapy: polecenie ze strony, sprawdzenie danych i uprawnień, wykonanie czynności, zapis oraz zadania w tle.",
+      "caption": "Przykładowy podział pracy aplikacji. Każdy etap ma swoje zadanie, dzięki czemu łatwiej sprawdzić działanie programu i później go rozwijać."
+    },
+    "queries": {
+      "src": "/technologie/laravel/queries.svg",
+      "title": "Ile razy aplikacja pobiera dane z bazy",
+      "alt": "Dla listy 10, 50 i 100 zamówień osobne pobieranie klienta daje 11, 51 i 101 odczytów. Wspólne pobranie danych klientów daje po 2 odczyty.",
+      "caption": "Przykład dla listy zamówień i jednej informacji o kliencie. Przy osobnym pobieraniu klienta liczba odczytów wynosi 1 + liczba zamówień. Wspólne pobranie daje 2 odczyty. Liczby ilustrują tę zasadę; wynik konkretnej aplikacji zależy od potrzebnych danych."
+    },
+    "queue": {
+      "src": "/technologie/laravel/queue.svg",
+      "title": "Przyjęcie polecenia i wykonanie pracy w tle",
+      "alt": "W przykładzie samo przyjęcie polecenia zajmuje 200 ms, a dalsza praca 2000 ms. Łącznie daje to 2200 ms.",
+      "caption": "Przyjęliśmy przykładowe czasy: 200 ms na obsługę polecenia i 2000 ms na dalszą pracę. W drugim wariancie użytkownik wcześniej otrzymuje potwierdzenie. Rachunek pomija czas przekazania zadania i oczekiwania w kolejce. Wartości służą objaśnieniu wykresu."
+    }
+  },
+  "characterCount": 23906,
+  "readingMinutes": 18,
+  "articleNote": "Opisujemy możliwości Laravel na przykładach codziennej pracy. Liczby na wykresach przyjęliśmy do wyjaśnienia konkretnych zasad. Przy projektowaniu aplikacji sprawdzamy działanie na danych i urządzeniach potrzebnych w danej firmie.",
+  "methodology": "Korzystaliśmy z oficjalnej dokumentacji Laravel 13. Wyjaśnienia, przykłady i wykresy przygotowaliśmy tak, aby pokazać ich znaczenie w pracy firmy. Przy nowym projekcie sprawdzamy możliwości i wymagania wybranej wersji programu.",
+  "ctaText": "Chcesz uporządkować zamówienia, rezerwacje lub obsługę klientów? Opowiedz, jak pracuje Twoja firma i co chcesz ułatwić. Na tej podstawie omówimy potrzebne funkcje i sposób realizacji."
+}

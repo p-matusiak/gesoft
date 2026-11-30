@@ -1,17 +1,18 @@
 <template>
-  <header class="bg-white border-b border-gray-200" :class="compact ? 'py-12 sm:py-16' : 'py-16 sm:py-20'">
+  <header class="relative border-b border-white/10" :class="compact ? 'pt-24 pb-12 sm:pt-28 sm:pb-16' : 'pt-28 pb-16 sm:pt-32 sm:pb-20'">
+    <ScreenshotWall v-if="wallConfig" v-bind="wallConfig" />
     <div
-      class="mx-auto px-4 sm:px-6 lg:px-8"
+      class="relative mx-auto px-4 sm:px-6 lg:px-8"
       :class="[narrow ? 'max-w-3xl' : 'max-w-7xl', align === 'left' ? 'text-left' : 'text-center']"
     >
       <slot name="before" />
-      <component :is="heading" class="font-bold text-gray-900 mb-5" :class="headingClass">
-        <span :class="brand ? 'text-brand-600' : ''">{{ title }}</span>
-        <span v-if="highlight" class="text-brand-600"> {{ highlight }}</span>
+      <component :is="heading" class="gx-h font-bold text-white mb-5 leading-[1.08]" :class="headingClass">
+        <span :class="brand ? 'gx-gt' : ''">{{ title }}</span>
+        <span v-if="highlight" class="gx-gt"> {{ highlight }}</span>
       </component>
       <p
         v-if="subtitle"
-        class="text-lg sm:text-xl text-gray-600 leading-relaxed"
+        class="gx-muted text-lg sm:text-xl leading-relaxed"
         :class="align === 'left' ? 'max-w-4xl' : 'max-w-3xl mx-auto'"
       >
         {{ subtitle }}
@@ -23,6 +24,8 @@
 
 <script setup>
 import { computed } from 'vue'
+import ScreenshotWall from '@/components/common/ScreenshotWall.vue'
+import { resolveHeroWall } from '@/data/heroWalls'
 
 const props = defineProps({
   title: {
@@ -56,12 +59,19 @@ const props = defineProps({
   narrow: {
     type: Boolean,
     default: false
+  },
+  // name of an animated screenshot wall preset from data/heroWalls.js
+  wall: {
+    type: String,
+    default: ''
   }
 })
 
+const wallConfig = computed(() => resolveHeroWall(props.wall))
+
 const headingClass = computed(() => {
   return props.compact
-    ? 'heading-1'
-    : 'text-4xl md:text-5xl'
+    ? 'text-[clamp(30px,4vw,48px)]'
+    : 'text-[clamp(36px,5vw,60px)]'
 })
 </script>

@@ -2,8 +2,8 @@
   <component
     :is="to ? 'router-link' : 'article'"
     :to="to"
-    class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-md hover:border-brand-200 transition-all duration-200 text-left w-full"
-    :class="to ? '' : 'cursor-pointer group'"
+    class="group bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-md hover:border-brand-200 transition-all duration-200 text-left w-full"
+    :class="to ? '' : 'cursor-pointer'"
     @click="!to && $emit('select')"
   >
     <div class="aspect-video bg-gray-100 relative overflow-hidden isolate">
@@ -36,7 +36,8 @@
       <img
         :src="project.image"
         :alt="title"
-        class="w-full h-full object-cover transition-opacity duration-300"
+        :data-vt-key="project.key"
+        class="fx-shot w-full h-full object-cover transition-opacity duration-300"
         :class="imageLoaded ? 'opacity-100' : 'opacity-0'"
         width="640"
         height="360"
@@ -45,11 +46,11 @@
         @load="handleImageLoad"
         @error="handleImageError"
       />
-      <div
-        v-if="overlay && imageLoaded"
-        class="absolute inset-0 bg-gray-900/70 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center"
-      >
-        <span class="text-white font-medium">{{ overlay }}</span>
+      <div v-if="overlay && imageLoaded" class="fx-overlay" aria-hidden="true">
+        <span class="fx-overlay-pill">
+          {{ overlay }}
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </span>
       </div>
     </div>
     <div :class="compact ? 'p-4' : 'p-6'">

@@ -45,20 +45,6 @@
         :all-label="$t('articles.viewAllProjects')"
       />
 
-      <section v-if="relatedArticles.length" class="py-16 bg-white border-t border-gray-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 class="text-2xl font-bold text-gray-900 mb-8">{{ $t('articles.related') }}</h2>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <ArticleCard
-              v-for="article in relatedArticles"
-              :key="article.slug"
-              :article="article"
-              heading="h3"
-            />
-          </div>
-        </div>
-      </section>
-
       <PageCta
         :title="$t('services.cta.title')"
         :subtitle="$t('services.cta.subtitle')"
@@ -74,21 +60,18 @@
 </template>
 
 <script setup>
-import { computed, ref, watch } from 'vue'
+import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { findService } from '@/data/services'
 import { getProjectsByKeys } from '@/data/projects'
-import { fetchArticle } from '@/composables/useArticles'
 import RelatedProjectList from '@/components/articles/RelatedProjectList.vue'
-import ArticleCard from '@/components/articles/ArticleCard.vue'
 import PageCta from '@/components/common/PageCta.vue'
 
 const route = useRoute()
 const { t, locale } = useI18n()
 
 const service = computed(() => findService(route.params.slug, locale.value))
-const relatedArticles = ref([])
 
 const categoryLabelKeys = {
   mobile: 'portfolio.filters.mobile',
@@ -110,18 +93,4 @@ const relatedProjects = computed(() => {
   }))
 })
 
-watch(
-  [service, locale],
-  async () => {
-    relatedArticles.value = []
-    if (!service.value?.relatedArticles?.length) {
-      return
-    }
-    const loaded = await Promise.all(
-      service.value.relatedArticles.map((slug) => fetchArticle(slug, locale.value).catch(() => null))
-    )
-    relatedArticles.value = loaded.filter(Boolean)
-  },
-  { immediate: true }
-)
 </script>

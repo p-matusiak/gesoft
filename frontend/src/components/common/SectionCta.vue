@@ -1,33 +1,20 @@
 <template>
-  <section :class="variant === 'brand' ? 'pb-8 bg-white' : 'py-20 bg-gray-900'">
+  <section class="px-4 sm:px-6 lg:px-8" :class="variant === 'brand' ? 'pb-10' : 'py-16 sm:py-24'">
     <div
-      :class="variant === 'brand'
-        ? 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'
-        : 'max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center'"
+      class="gx-mesh gx-rv-page relative overflow-hidden mx-auto rounded-[28px] border border-white/15 text-center"
+      :class="variant === 'brand' ? 'max-w-7xl px-7 py-12 sm:px-12' : 'max-w-5xl px-7 py-14 sm:px-14 sm:py-20'"
     >
-      <div :class="variant === 'brand' ? 'bg-brand-600 rounded-lg p-8 sm:p-10 text-center' : ''">
-        <h2
-          :class="variant === 'brand'
-            ? 'text-2xl sm:text-3xl font-bold text-white mb-3'
-            : 'text-3xl md:text-4xl font-bold text-white mb-5'"
-        >
+      <div class="gx-grid-bg" style="-webkit-mask-image: radial-gradient(ellipse at center, #000, transparent 75%); mask-image: radial-gradient(ellipse at center, #000, transparent 75%)" aria-hidden="true"></div>
+      <div class="relative">
+        <h2 class="gx-h !text-white font-extrabold leading-[1.08] mb-4" :class="variant === 'brand' ? 'text-2xl sm:text-4xl' : 'text-[clamp(30px,4vw,48px)]'">
           {{ title }}
         </h2>
-        <p
-          v-if="subtitle"
-          :class="variant === 'brand'
-            ? 'text-white/90 mb-6 max-w-xl mx-auto'
-            : 'text-lg text-gray-300 mb-8'"
-        >
+        <p v-if="subtitle" class="text-white/85 mb-8 max-w-2xl mx-auto text-lg">
           {{ subtitle }}
         </p>
-        <router-link
-          :to="to"
-          :class="variant === 'brand'
-            ? 'inline-flex items-center justify-center px-8 py-3 text-base font-semibold text-brand-700 bg-white rounded-md hover:bg-gray-100 transition-colors duration-200'
-            : 'inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-brand-700 bg-white rounded-md hover:bg-gray-100 transition-colors duration-200'"
-        >
+        <router-link :to="to" class="gx-btn-w">
           {{ buttonLabel }}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </router-link>
       </div>
     </div>

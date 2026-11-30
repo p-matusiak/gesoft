@@ -1,6 +1,7 @@
 <template>
   <div>
     <PageHero
+      wall="services"
       :title="$t('services.header.title')"
       :subtitle="$t('services.header.subtitle')"
     />

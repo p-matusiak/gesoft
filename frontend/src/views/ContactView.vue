@@ -1,6 +1,7 @@
 <template>
   <div>
     <PageHero
+      wall="contact"
       :title="$t('contact.header.title')"
       :subtitle="$t('contact.header.subtitle')"
     />

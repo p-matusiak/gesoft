@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# Sekcja artykułów jest wyłączona. Ten skrypt nie generuje już treści.
+echo "Sekcja artykułów została wyłączona. Generator nie zapisuje nowych artykułów." >&2
+exit 0
+
 # Codzienny generator artykułu: ten sam Grok co TUI (OAuth w ~/.grok), bez XAI_API_KEY.
 set -euo pipefail
 

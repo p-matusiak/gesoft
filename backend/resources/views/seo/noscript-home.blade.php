@@ -2,11 +2,7 @@
     @include('seo.partials.nav')
     <h1>{{ $locale === 'en' ? 'Custom web applications and systems for companies' : 'Dedykowane aplikacje webowe i systemy dla firm' }}</h1>
     <p>Laravel · Vue.js · Android · {{ $locale === 'en' ? 'API integrations' : 'integracje API' }}</p>
-    <p>
-        {{ $locale === 'en'
-            ? 'We design web apps, B2B panels, CRM, bookings, KSeF integrations and Android. You describe the process — within 24 hours we come back with a net quote, or we say a ready-made tool is a better fit.'
-            : 'Projektujemy aplikacje webowe, panele B2B, CRM, rezerwacje, integracje KSeF i Android. Opisujesz proces — w 24 godziny wracamy z wyceną netto albo mówimy, że lepiej wziąć gotowy program.' }}
-    </p>
+    <p>{{ $locale === 'en' ? 'We build web and Android applications: B2B panels, CRM, bookings and integrations with the systems your business uses.' : 'Projektujemy aplikacje webowe i Android: panele B2B, CRM, rezerwacje oraz integracje z systemami, z których korzysta Twoja firma.' }}</p>
     <h2>{{ $locale === 'en' ? 'Services' : 'Usługi' }}</h2>
     <ul>
         @foreach ($services as $service)
@@ -19,7 +15,7 @@
     <p>
         <a href="https://gesoft.pl/portfolio">{{ $locale === 'en' ? 'Inspirations' : 'Inspiracje' }}</a>
         ·
-        <a href="https://gesoft.pl/artykuly">{{ $locale === 'en' ? 'Articles' : 'Artykuły' }}</a>
+        <a href="https://gesoft.pl/aplikacje">{{ $locale === 'en' ? 'Apps' : 'Aplikacje' }}</a>
         ·
         <a href="https://gesoft.pl/kontakt">{{ $locale === 'en' ? 'Describe your project' : 'Opisz projekt' }}</a>
     </p>

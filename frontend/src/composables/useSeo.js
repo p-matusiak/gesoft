@@ -4,6 +4,14 @@ import { useI18n } from 'vue-i18n'
 import { getArticleFaqs } from '@/data/articles-format'
 import { getCachedArticle, getCachedArticles } from '@/composables/useArticles'
 import { findService } from '@/data/services'
+import { findApp } from '@/data/apps'
+import laravelMeta from '@/data/laravel-guide-meta.json'
+import vuePrimeVueMeta from '@/data/vue-primevue-guide-meta.json'
+
+const technologyGuides = {
+  '/technologie/laravel': { ...laravelMeta, image: '/technologie/laravel/development.jpg' },
+  '/technologie/vue-primevue': { ...vuePrimeVueMeta, image: '/technologie/laravel/development.jpg' }
+}
 
 const BASE_URL = 'https://gesoft.pl'
 
@@ -102,8 +110,7 @@ const routeToSeoKey = {
   '/uslugi': 'services',
   '/technologie': 'technologies',
   '/portfolio': 'portfolio',
-  '/kontakt': 'contact',
-  '/artykuly': 'articles'
+  '/kontakt': 'contact'
 }
 
 function setMetaTag(name, content, isProperty = false) {
@@ -162,7 +169,8 @@ export function useSeo() {
 
   const updateSeo = () => {
     const path = route.path
-    const lang = locale.value
+    const guideMeta = technologyGuides[path]
+    const lang = guideMeta ? 'pl' : locale.value
 
     // Skip admin routes
     if (path.startsWith('/admin')) {
@@ -173,6 +181,7 @@ export function useSeo() {
     let config = seoKey ? seoConfig[seoKey]?.[lang] : null
     let article = null
     let inspiration = null
+    let publishedApp = null
 
     if (path === '/artykuly' && route.query.kategoria) {
       const labels = {
@@ -251,29 +260,96 @@ export function useSeo() {
       }
     }
 
+    if (path === '/aplikacje') {
+      seoKey = 'apps'
+      config = {
+        title: 'Nasze oprogramowanie | GESOFT',
+        description: 'Oprogramowanie tworzone i rozwijane przez GESOFT. Każda aplikacja ma opis, funkcje, politykę prywatności i regulamin.',
+        keywords: 'aplikacje, GESOFT, PinTrail, Android',
+        canonical: `${BASE_URL}/aplikacje`
+      }
+    }
+
+    const appMatch = path.match(/^\/aplikacje\/([a-z0-9-]+)(?:\/(polityka-prywatnosci|regulamin))?$/)
+    if (appMatch) {
+      publishedApp = findApp(appMatch[1])
+      if (!publishedApp) {
+        return
+      }
+      const doc = appMatch[2]
+      if (doc === 'polityka-prywatnosci') {
+        seoKey = 'app-privacy'
+        config = {
+          title: publishedApp.privacy.seoTitle,
+          description: publishedApp.privacy.seoDescription,
+          keywords: `${publishedApp.privacy.seoTitle}, ${publishedApp.name}, GESOFT`,
+          canonical: publishedApp.privacy.canonical
+        }
+      } else if (doc === 'regulamin') {
+        seoKey = 'app-terms'
+        config = {
+          title: publishedApp.terms.seoTitle,
+          description: publishedApp.terms.seoDescription,
+          keywords: `${publishedApp.terms.seoTitle}, ${publishedApp.name}, GESOFT`,
+          canonical: publishedApp.terms.canonical
+        }
+      } else {
+        seoKey = 'app'
+        config = {
+          title: publishedApp.seoTitle,
+          description: publishedApp.seoDescription,
+          keywords: publishedApp.keywords,
+          canonical: publishedApp.canonical,
+          ogTitle: publishedApp.ogTitle,
+          ogDescription: publishedApp.ogDescription,
+          ogImage: `${BASE_URL}${publishedApp.ogImage}`,
+          ogImageWidth: publishedApp.ogImageWidth,
+          ogImageHeight: publishedApp.ogImageHeight
+        }
+      }
+    }
+
+    if (guideMeta) {
+      seoKey = 'technology-guide'
+      config = {
+        title: guideMeta.seoTitle,
+        description: guideMeta.description,
+        keywords: `${guideMeta.title}, aplikacje biznesowe, GESOFT`,
+        canonical: `${BASE_URL}${path}`,
+        ogImage: `${BASE_URL}${guideMeta.image}`,
+        ogImageWidth: 1600,
+        ogImageHeight: 1067
+      }
+    }
     if (!config) {
       return
     }
+
+    const pageUrl = config.canonical || localeUrl(path, lang)
+    const ogTitle = config.ogTitle || config.title
+    const ogDescription = config.ogDescription || config.description
 
     // Update document title
     document.title = config.title
 
     // Update HTML lang attribute
-    document.documentElement.lang = lang
+    document.documentElement.lang = seoKey === 'technology-guide' ? 'pl' : lang
 
     // Basic meta tags
     setMetaTag('description', config.description)
     setMetaTag('keywords', config.keywords)
-    setMetaTag('author', 'GESOFT Paweł Matusiak')
+    setMetaTag('author', seoKey === 'technology-guide' ? 'GESOFT' : 'GESOFT Paweł Matusiak')
     setMetaTag('robots', 'index, follow')
 
     // Open Graph tags
-    setMetaTag('og:title', config.title, true)
-    setMetaTag('og:description', config.description, true)
-    setMetaTag('og:type', article ? 'article' : 'website', true)
-    setMetaTag('og:url', localeUrl(path, lang), true)
-    const ogImage = inspiration ? `${BASE_URL}${inspiration.image}` : `${BASE_URL}/og-image.png`
+    setMetaTag('og:title', ogTitle, true)
+    setMetaTag('og:description', ogDescription, true)
+    setMetaTag('og:type', article || seoKey === 'technology-guide' || seoKey === 'app-privacy' || seoKey === 'app-terms' ? 'article' : 'website', true)
+    setMetaTag('og:url', pageUrl, true)
+    const ogImage = config.ogImage || (inspiration ? `${BASE_URL}${inspiration.image}` : `${BASE_URL}/og-image.png`)
     setMetaTag('og:image', ogImage, true)
+    setMetaTag('og:image:width', String(config.ogImageWidth || 1200), true)
+    setMetaTag('og:image:height', String(config.ogImageHeight || 630), true)
     setMetaTag('og:site_name', 'GESOFT', true)
     setMetaTag('og:locale', lang === 'pl' ? 'pl_PL' : 'en_US', true)
     if (article) {
@@ -285,16 +361,20 @@ export function useSeo() {
 
     // Twitter Card tags
     setMetaTag('twitter:card', 'summary_large_image')
-    setMetaTag('twitter:title', config.title)
-    setMetaTag('twitter:description', config.description)
+    setMetaTag('twitter:title', ogTitle)
+    setMetaTag('twitter:description', ogDescription)
     setMetaTag('twitter:image', ogImage)
 
     // Canonical URL — EN must self-canonicalise (?lang=en), not point at Polish
-    setLinkTag('canonical', localeUrl(path, lang))
+    setLinkTag('canonical', pageUrl)
 
     // Hreflang tags
     setLinkTag('alternate', localeUrl(path, 'pl'), 'pl')
-    setLinkTag('alternate', localeUrl(path, 'en'), 'en')
+    if (seoKey === 'technology-guide') {
+      document.querySelector('link[rel="alternate"][hreflang="en"]')?.remove()
+    } else {
+      setLinkTag('alternate', localeUrl(path, 'en'), 'en')
+    }
     setLinkTag('alternate', localeUrl(path, 'pl'), 'x-default')
 
     // JSON-LD Structured Data
@@ -341,7 +421,7 @@ export function useSeo() {
         {
           '@type': 'WebPage',
           '@id': `${localeUrl(path, lang)}/#webpage`,
-          'url': localeUrl(path, lang),
+          'url': pageUrl,
           'name': config.title,
           'description': config.description,
           'isPartOf': {
@@ -455,6 +535,34 @@ export function useSeo() {
           'name': 'Paweł Matusiak',
           'item': `${BASE_URL}${path}`
         })
+      } else if (seoKey === 'apps') {
+        breadcrumbItems.push({
+          '@type': 'ListItem',
+          'position': 2,
+          'name': 'Nasze oprogramowanie',
+          'item': `${BASE_URL}/aplikacje`
+        })
+      } else if ((seoKey === 'app' || seoKey === 'app-privacy' || seoKey === 'app-terms') && publishedApp) {
+        breadcrumbItems.push({
+          '@type': 'ListItem',
+          'position': 2,
+          'name': 'Nasze oprogramowanie',
+          'item': `${BASE_URL}/aplikacje`
+        })
+        breadcrumbItems.push({
+          '@type': 'ListItem',
+          'position': 3,
+          'name': publishedApp.name,
+          'item': publishedApp.canonical
+        })
+        if (seoKey !== 'app') {
+          breadcrumbItems.push({
+            '@type': 'ListItem',
+            'position': 4,
+            'name': seoKey === 'app-privacy' ? publishedApp.privacy.title : publishedApp.terms.title,
+            'item': pageUrl
+          })
+        }
       } else if (seoKey === 'inspiration' && inspiration) {
         breadcrumbItems.push({
           '@type': 'ListItem',
@@ -502,6 +610,43 @@ export function useSeo() {
           'headline': item.title,
           'url': localeUrl('/artykuly/' + item.slug, lang)
         }))
+      })
+    }
+
+    if (seoKey === 'technology-guide') {
+      jsonLd['@graph'].push({
+        '@type': 'TechArticle',
+        headline: guideMeta.title,
+        description: guideMeta.description,
+        url: pageUrl,
+        mainEntityOfPage: pageUrl,
+        inLanguage: 'pl-PL',
+        articleSection: 'Technologie',
+        datePublished: guideMeta.updated,
+        dateModified: guideMeta.updated,
+        image: ogImage,
+        author: { '@type': 'Organization', name: 'GESOFT', url: BASE_URL },
+        publisher: { '@id': `${BASE_URL}/#organization` }
+      })
+    }
+    if (seoKey === 'app' && publishedApp) {
+      jsonLd['@graph'].push({
+        '@type': 'SoftwareApplication',
+        '@id': `${publishedApp.canonical}/#app`,
+        'name': publishedApp.name,
+        'description': publishedApp.seoDescription,
+        'url': publishedApp.canonical,
+        'image': ogImage,
+        'operatingSystem': publishedApp.operatingSystem || 'Android 8.0',
+        'applicationCategory': publishedApp.applicationCategory || 'TravelApplication',
+        'offers': {
+          '@type': 'Offer',
+          'price': '0',
+          'priceCurrency': 'PLN'
+        },
+        'publisher': {
+          '@id': `${BASE_URL}/#organization`
+        }
       })
     }
 

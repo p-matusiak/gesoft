@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
+import { installPortfolioViewTransitions } from './portfolioViewTransition'
 
 const routes = [
   {
@@ -39,6 +40,18 @@ const routes = [
     meta: { title: 'Technologie - GESOFT' }
   },
   {
+    path: '/technologie/laravel',
+    name: 'technology-laravel',
+    component: () => import('@/views/LaravelTechnologyView.vue'),
+    meta: { title: 'Laravel w aplikacjach dla firm | GESOFT' }
+  },
+  {
+    path: '/technologie/vue-primevue',
+    name: 'technology-vue-primevue',
+    component: () => import('@/views/VuePrimeVueTechnologyView.vue'),
+    meta: { title: 'Vue.js i PrimeVue w aplikacjach dla firm | GESOFT' }
+  },
+  {
     path: '/portfolio',
     name: 'portfolio',
     component: () => import('@/views/PortfolioView.vue'),
@@ -57,16 +70,28 @@ const routes = [
     meta: { title: 'Kontakt - GESOFT' }
   },
   {
-    path: '/artykuly',
-    name: 'articles',
-    component: () => import('@/views/ArticlesView.vue'),
-    meta: { title: 'Artykuły - GESOFT' }
+    path: '/aplikacje',
+    name: 'apps',
+    component: () => import('@/views/AppsView.vue'),
+    meta: { title: 'Nasze oprogramowanie | GESOFT' }
   },
   {
-    path: '/artykuly/:slug',
-    name: 'article',
-    component: () => import('@/views/ArticleView.vue'),
-    meta: { title: 'Artykuł - GESOFT' }
+    path: '/aplikacje/:slug/polityka-prywatnosci',
+    name: 'app-privacy',
+    component: () => import('@/views/AppDocumentView.vue'),
+    meta: { title: 'Polityka prywatności | GESOFT', document: 'privacy' }
+  },
+  {
+    path: '/aplikacje/:slug/regulamin',
+    name: 'app-terms',
+    component: () => import('@/views/AppDocumentView.vue'),
+    meta: { title: 'Regulamin | GESOFT', document: 'terms' }
+  },
+  {
+    path: '/aplikacje/:slug',
+    name: 'app',
+    component: () => import('@/views/AppView.vue'),
+    meta: { title: 'Aplikacja | GESOFT' }
   },
   {
     path: '/admin',
@@ -101,6 +126,10 @@ const router = createRouter({
     if (savedPosition) {
       return savedPosition
     }
+    // query-only changes (e.g. portfolio filter ?kategoria=) keep the scroll position
+    if (to.path === from.path && to.hash === from.hash) {
+      return false
+    }
     return { top: 0 }
   }
 })
@@ -118,5 +147,7 @@ router.beforeEach((to, from, next) => {
 
   next()
 })
+
+installPortfolioViewTransitions(router)
 
 export default router

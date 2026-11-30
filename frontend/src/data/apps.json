@@ -1,0 +1,706 @@
+{
+  "pintrail": {
+    "name": "PinTrail",
+    "tagline": "Pamiętaj, gdzie byłeś. Odkrywaj kolejne miejsca.",
+    "summary": "Zachowaj wspomnienia z podróży na własnej mapie. Zapisuj odwiedzone miejsca, planuj kolejne wyprawy i odkrywaj nowe kierunki. Pobierz PinTrail na Androida z Google Play.",
+    "publisherName": "GESOFT Paweł Matusiak",
+    "platform": "Android",
+    "platformNote": "Android 8.0 lub nowszy. Brak wersji na iOS i brak wersji w przeglądarce.",
+    "seoTitle": "PinTrail – oficjalna strona | GESOFT",
+    "seoDescription": "Prywatny dziennik podróży na Androida. Zapisuj miejsca, przeglądaj je na mapie i odkrywaj kolejne kierunki. Oficjalna strona PinTrail firmy GESOFT: opis, funkcje, polityka prywatności i regulamin.",
+    "ogTitle": "PinTrail – oficjalna strona | GESOFT",
+    "ogDescription": "Pamiętaj, gdzie byłeś. Odkrywaj kolejne miejsca. Dziennik podróży zapisany na Twoim telefonie.",
+    "canonical": "https://gesoft.pl/aplikacje/pintrail",
+    "keywords": "PinTrail, dziennik podróży, Android, mapa miejsc, GESOFT",
+    "icon": "/aplikacje/pintrail/google-play/icon.png",
+    "iconMissing": "pintrail-icon-512.png",
+    "ogImage": "/aplikacje/pintrail/og.png",
+    "ogImageMissing": "feature-graphic-1024x500.png",
+    "ogImageWidth": 1024,
+    "ogImageHeight": 500,
+    "about": [
+      "Każde miejsce ma swoją historię. Zachowaj ją w PinTrail — osobistym dzienniku podróży, który pomaga zapisywać wspomnienia, porządkować odwiedzone miejsca i odkrywać pomysły na kolejne wyprawy. Weekendowy spacer, ulubiony punkt widokowy czy wakacyjna przygoda mogą zostać na Twojej własnej mapie.",
+      "Zapisuj miejsca odwiedzone i planowane. Dodawaj nazwę, datę wizyty oraz notatki. Wyszukuj wpisy, filtruj je według kraju, regionu, roku i rodzaju miejsca. Statystyki pokazują, jak rozrasta się Twoja kolekcja, a wbudowany katalog miast i atrakcji pomaga znaleźć pomysł na następny wyjazd.",
+      "Osobne lokalne profile pozwalają prowadzić kilka dzienników na jednym urządzeniu. Miejsca możesz eksportować do CSV i Excela oraz zapisać kopię JSON obejmującą ustawienia aplikacji. Sam wybierasz, gdzie przechowujesz pliki. Profile służą porządkowaniu wpisów i działają bez kont internetowych oraz osobnych haseł."
+    ],
+    "features": [
+      {
+        "title": "Mapa miejsc",
+        "text": "Zapisane punkty widać na mapie. Nowe miejsce dodasz z aktualnej pozycji, przez przytrzymanie mapy albo wpisanie współrzędnych."
+      },
+      {
+        "title": "Twoje miejsca",
+        "text": "Lista odwiedzonych i planowanych punktów, wyszukiwanie, filtry, ulubione oraz podsumowanie krajów i regionów."
+      },
+      {
+        "title": "Odkrywaj",
+        "text": "Propozycje kolejnego kierunku dopasowane do miejsc, które już zapisałeś. Możesz zawęzić obszar i zmienić tryb propozycji."
+      },
+      {
+        "title": "Na Twoim telefonie",
+        "text": "Lokalne profile bez konta. Eksport i import CSV, Excela oraz kopii JSON. Motyw jasny, ciemny albo systemowy. Języki: polski, angielski i rosyjski."
+      }
+    ],
+    "steps": [
+      "Uruchom PinTrail. Krótkie wprowadzenie wyjaśnia miejsca, profile i prywatność. Na końcu trzeba zaakceptować regulamin. Aplikacja nie prosi wtedy o lokalizację.",
+      "Otwiera się mapa aktywnego profilu. Na początku może być pusta.",
+      "Dodaj miejsce przyciskiem „Dodaj miejsce”. Możesz użyć swojej pozycji, przytrzymać mapę albo wpisać współrzędne.",
+      "Uzupełnij nazwę, opcjonalną notatkę i datę. Oznacz miejsce jako odwiedzone albo jako „Chcę odwiedzić”. Możesz dodać je do ulubionych.",
+      "Miejsce pojawia się na mapie i na liście „Miejsca”.",
+      "W zakładce „Odkrywaj” dobierz propozycję kolejnego kierunku. Zapisanie propozycji dodaje ją do miejsc.",
+      "W ustawieniach zmienisz wygląd, język i mapę, wyeksportujesz dane albo usuniesz miejsca aktywnego profilu."
+    ],
+    "result": "Dziennik zostaje w telefonie. Producent nie dostaje jego kopii, dopóki sam jej nie wyślesz.",
+    "screenshots": [
+      {
+        "src": "/aplikacje/pintrail/google-play/screen-01.png",
+        "caption": "Twoje odwiedzone i planowane miejsca na mapie.",
+        "alt": "PinTrail: Twoje odwiedzone i planowane miejsca na mapie.",
+        "missing": "screen-01.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/pintrail/google-play/screen-02.png",
+        "caption": "Lista miejsc, wyszukiwanie i podsumowanie podróży.",
+        "alt": "PinTrail: Lista miejsc, wyszukiwanie i podsumowanie podróży.",
+        "missing": "screen-02.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/pintrail/google-play/screen-03.png",
+        "caption": "Pomysły na kolejną podróż dopasowane do Twoich planów.",
+        "alt": "PinTrail: Pomysły na kolejną podróż dopasowane do Twoich planów.",
+        "missing": "screen-03.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/pintrail/google-play/screen-07.png",
+        "caption": "Mapa miejsc na większym ekranie.",
+        "alt": "PinTrail: Mapa miejsc na większym ekranie.",
+        "missing": "screen-07.png",
+        "landscape": true
+      }
+    ],
+    "nip": "9372553467",
+    "email": "kontakt@gesoft.pl",
+    "website": "https://gesoft.pl",
+    "privacy": {
+      "seoTitle": "Polityka prywatności PinTrail | GESOFT",
+      "seoDescription": "Polityka prywatności aplikacji PinTrail. Wydawca: GESOFT Paweł Matusiak, NIP 9372553467. Kontakt: kontakt@gesoft.pl.",
+      "canonical": "https://gesoft.pl/aplikacje/pintrail/polityka-prywatnosci",
+      "title": "Polityka prywatności PinTrail",
+      "date": "20 października 2026",
+      "sections": [
+        {
+          "heading": "1. Wydawca i kontakt",
+          "paragraphs": [
+            "Wydawcą PinTrail jest GESOFT Paweł Matusiak, NIP 9372553467. Kontakt w sprawach aplikacji i prywatności: kontakt@gesoft.pl.",
+            "Wydawca jest administratorem danych, które dobrowolnie przekazujesz mu w korespondencji. Dziennik podróży działa lokalnie: wydawca nie otrzymuje automatycznie jego zawartości i nie ma zdalnego dostępu do zapisanych miejsc.",
+            "Ta sama informacja jest dostępna bez internetu w ustawieniach PinTrail."
+          ]
+        },
+        {
+          "heading": "2. Dane zapisane w telefonie",
+          "paragraphs": [
+            "PinTrail zapisuje nazwy lokalnych profili, wybrany profil, nazwy miejsc, współrzędne, daty wizyt, notatki, miasto, region, kraj, typ miejsca, ulubione oraz daty utworzenia i modyfikacji wpisów. Zapisuje też ustawienia aplikacji, pozycję kamery mapy oraz wersję i datę zaakceptowanego regulaminu.",
+            "Dane te służą prowadzeniu dziennika, wyświetlaniu mapy, wyszukiwaniu i lokalnemu dobieraniu rekomendacji. Nie ma kont internetowych, reklam, zewnętrznej analityki ani serwera synchronizacji dziennika. Rekomendacje nie służą podejmowaniu decyzji wywołujących skutki prawne wobec użytkownika."
+          ]
+        },
+        {
+          "heading": "3. Lokalizacja i dostęp do sieci",
+          "paragraphs": [
+            "Dostęp do bieżącej lokalizacji jest opcjonalny. PinTrail pyta o uprawnienie dopiero przy użyciu odpowiedniej funkcji i pobiera lokalizację na Twoje żądanie. Nie prowadzi ciągłego śledzenia ani śledzenia w tle. Uprawnienie można cofnąć w ustawieniach Androida, a punkty nadal dodawać ręcznie.",
+            "Wyświetlanie Google Maps, pobieranie lokalizacji przez usługi urządzenia i ustalanie adresu punktu przez systemowy Geocoder mogą wymagać sieci. Dostawcy tych usług mogą otrzymywać współrzędne zapytań oraz dane techniczne, takie jak adres IP i informacje o urządzeniu, zgodnie ze swoimi zasadami. Otwarcie mapy może powodować komunikację z Google nawet bez nadania PinTrail uprawnienia do lokalizacji."
+          ]
+        },
+        {
+          "heading": "4. Usługi zewnętrzne i udostępnianie",
+          "paragraphs": [
+            "Google i dostawcy usług lokalizacji przetwarzają dane zgodnie z własnymi zasadami. Mogą one przewidywać przetwarzanie poza Europejskim Obszarem Gospodarczym. Ich polityki opisują odbiorców, okresy przechowywania i zabezpieczenia transferów.",
+            "Polityka prywatności Google: https://policies.google.com/privacy",
+            "Warunki Google Maps: https://maps.google.com/help/terms_maps/",
+            "Zasady Google Maps Platform: https://cloud.google.com/maps-platform/terms",
+            "„Otwórz w mapach” przekazuje wybrany punkt zewnętrznej aplikacji. „Udostępnij lokalizację” przekazuje nazwę miejsca i link do punktu aplikacji lub odbiorcy wybranemu przez Ciebie. Otwarcie zewnętrznego linku podlega zasadom odwiedzanej strony."
+          ]
+        },
+        {
+          "heading": "5. Eksport, kopie i import",
+          "paragraphs": [
+            "CSV, Excel i JSON obejmują miejsca wybranego profilu. Kopia JSON zawiera także wspólne ustawienia. Pliki nie są szyfrowane przez PinTrail. O ich lokalizacji i udostępnieniu decydujesz samodzielnie. Wybranie folderu chmurowego przekazuje plik jego dostawcy.",
+            "Automatyczna kopia aplikacji i transfer jej danych do nowego urządzenia są wyłączone. Akceptacja regulaminu nie jest przenoszona przez import kopii JSON. Usunięcie miejsca w aplikacji nie usuwa wcześniej wyeksportowanych plików ani danych udostępnionych innym aplikacjom."
+          ]
+        },
+        {
+          "heading": "6. Bezpieczeństwo, przechowywanie i usuwanie",
+          "paragraphs": [
+            "Dziennik pozostaje w prywatnym obszarze aplikacji do usunięcia wpisów, wyczyszczenia danych aplikacji albo jej odinstalowania. Profile rozdzielają dane organizacyjnie, lecz nie mają osobnych haseł. Każdy, kto ma dostęp do odblokowanej aplikacji, może zmienić profil. Zabezpiecz urządzenie blokadą ekranu i przechowuj kopie w bezpiecznym miejscu.",
+            "Pojedyncze miejsce usuwasz z jego szczegółów, po potwierdzeniu. „Usuń wszystkie dane podróży” w ustawieniach usuwa miejsca tylko aktywnego profilu. Nie usuwa innych profili ani ich miejsc. Wyczyszczenie danych PinTrail w ustawieniach Androida usuwa także profile, ustawienia i lokalny zapis akceptacji regulaminu. Odinstalowanie aplikacji usuwa lokalne dane razem z nią, z wyjątkiem plików, które wcześniej sam wyeksportowałeś. Wydawca nie może odzyskać dziennika, którego kopii nie posiada.",
+            "PinTrail nie ma konta użytkownika, więc nie ma osobnej funkcji usuwania konta."
+          ]
+        },
+        {
+          "heading": "7. Korespondencja z wydawcą",
+          "paragraphs": [
+            "Jeżeli napiszesz na kontakt@gesoft.pl, przetwarzamy Twój adres e-mail, treść wiadomości i dane, które dołączysz, w celu odpowiedzi i obsługi sprawy. Podanie danych jest dobrowolne, ale bez danych kontaktowych możemy nie móc odpowiedzieć. Nie przesyłaj dziennika ani informacji o innych osobach, jeśli nie jest to potrzebne.",
+            "Podstawą przetwarzania w celu odpowiedzi oraz ustalenia lub obrony roszczeń jest prawnie uzasadniony interes administratora, art. 6 ust. 1 lit. f RODO. W zakresie obowiązków prawnych podstawą jest art. 6 ust. 1 lit. c RODO. Korespondencję przechowujemy przez czas obsługi sprawy, a dłużej tylko w zakresie niezbędnym do obowiązków prawnych albo dochodzenia i obrony roszczeń, do upływu właściwych terminów. Odbiorcami mogą być dostawcy usług pocztowych obsługujący korespondencję i podmioty uprawnione na podstawie prawa."
+          ]
+        },
+        {
+          "heading": "8. Twoje prawa",
+          "paragraphs": [
+            "Dane lokalne możesz przeglądać, poprawiać, eksportować i usuwać w aplikacji. W odniesieniu do danych przetwarzanych przez wydawcę przysługują Ci, na warunkach RODO, prawa dostępu, sprostowania, usunięcia, ograniczenia, sprzeciwu oraz przenoszenia, gdy ma zastosowanie. Wnioski kieruj na kontakt@gesoft.pl. Możesz też wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych: https://uodo.gov.pl",
+            "Wydawca nie może zdalnie wykonać operacji na danych dziennika, których nie otrzymał. Uprawnieniami urządzenia zarządzasz w ustawieniach Androida. Prawami wobec zewnętrznych dostawców zarządzasz zgodnie z ich politykami."
+          ]
+        },
+        {
+          "heading": "9. Zmiany dokumentu",
+          "paragraphs": [
+            "Aktualna wersja obowiązuje od 20 października 2026. Istotna zmiana sposobu przetwarzania wymaga aktualizacji tej strony i informacji w aplikacji. Uprawnienia Androida pozostają niezależne od akceptacji regulaminu."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "seoTitle": "Regulamin PinTrail | GESOFT",
+      "seoDescription": "Regulamin aplikacji PinTrail na Androida. Wydawca: GESOFT Paweł Matusiak, NIP 9372553467. Kontakt: kontakt@gesoft.pl.",
+      "canonical": "https://gesoft.pl/aplikacje/pintrail/regulamin",
+      "title": "Regulamin PinTrail",
+      "date": "20 października 2026",
+      "sections": [
+        {
+          "heading": "1. Wydawca i zakres",
+          "paragraphs": [
+            "Wydawcą i usługodawcą PinTrail jest GESOFT Paweł Matusiak, NIP 9372553467. Kontakt: kontakt@gesoft.pl. Regulamin określa zasady korzystania z aplikacji PinTrail na Androida.",
+            "PinTrail jest lokalnym dziennikiem podróży. Umożliwia zapisywanie miejsc, notatek i dat, oznaczanie miejsc planowanych i ulubionych, przeglądanie mapy oraz listy, rekomendacje, lokalne profile oraz import i eksport danych. Ta wersja nie zawiera opłat, subskrypcji ani zakupów w aplikacji. Dostawca sieci może naliczać opłaty za transmisję danych."
+          ]
+        },
+        {
+          "heading": "2. Wymagania i rozpoczęcie korzystania",
+          "paragraphs": [
+            "Aplikacja wymaga urządzenia z Androidem 8.0 lub nowszym i wolnej pamięci na dane. Funkcje map i ustalania lokalizacji mogą wymagać internetu, usług urządzenia i konfiguracji Google Maps. Dziennik i ręczne wpisywanie współrzędnych są dostępne bez mapy internetowej.",
+            "Przed rozpoczęciem aplikacja udostępnia regulamin i politykę prywatności. Akceptacja regulaminu jest zapisywana lokalnie wraz z wersją i datą. Nie oznacza zgody na marketing ani nadania uprawnienia do lokalizacji. Nie trzeba zakładać konta internetowego."
+          ]
+        },
+        {
+          "heading": "3. Profile i własne wpisy",
+          "paragraphs": [
+            "Lokalny profil jest nazwą oddzielnego zestawu miejsc, a nie kontem zabezpieczonym hasłem. Nie chroni przed inną osobą korzystającą z odblokowanego telefonu. Ochrona dostępu do urządzenia należy do użytkownika.",
+            "Wprowadzaj dane zgodnie z prawem i szanuj prywatność innych osób. Zachowujesz prawa do swoich notatek i innych własnych treści. Aplikacja nie wymaga przekazania wydawcy praw do dziennika ani publikowania go. Eksport, import i usuwanie miejsc dotyczą wybranego profilu. Część ustawień aplikacji jest wspólna dla profili."
+          ]
+        },
+        {
+          "heading": "4. Informacyjny charakter map i rekomendacji",
+          "paragraphs": [
+            "Mapy, adresy, odległości i propozycje kierunków mogą być niedokładne lub nieaktualne. Odległości są przybliżeniem w linii prostej, a nie długością trasy. Rekomendacja nie potwierdza bezpieczeństwa, dostępności, prawa wstępu ani możliwości dojazdu.",
+            "Przed podróżą sprawdź aktualne warunki i lokalne zasady. PinTrail nie jest systemem ratunkowym ani nawigacją zapewniającą bezpieczeństwo. Korzystaj z aplikacji tak, żeby nie odwracała uwagi od prowadzenia pojazdu albo innej czynności wymagającej ostrożności."
+          ]
+        },
+        {
+          "heading": "5. Usługi i licencje zewnętrzne",
+          "paragraphs": [
+            "Korzystanie z Google Maps podlega także warunkom Google Maps i polityce prywatności Google. Zewnętrzne aplikacje mapowe, poczta, udostępnianie i wybrane miejsca zapisu plików podlegają zasadom ich dostawców.",
+            "Komponenty open source i dane geograficzne mają własne licencje, dostępne w aplikacji w sekcji „Licencje open source”. Nie usuwaj oznaczeń autorstwa i nie korzystaj z aplikacji w sposób naruszający prawo albo prawa osób trzecich. Uprawnienia z licencji open source pozostają zachowane.",
+            "Niedozwolone jest obchodzenie zabezpieczeń aplikacji, zakłócanie jej działania oraz używanie jej do naruszania prywatności innych osób."
+          ]
+        },
+        {
+          "heading": "6. Kopie danych i zakończenie korzystania",
+          "paragraphs": [
+            "Możesz wyeksportować dane do CSV, Excela albo JSON. Pliki nie są szyfrowane przez PinTrail. Import dodaje poprawne rekordy i pomija identyczne wizyty. Nie zastępuje automatycznie całego dziennika. Kopia JSON może przywracać wspólne ustawienia.",
+            "Wydawca nie prowadzi serwerowej kopii dziennika. Usunięcie danych aplikacji albo odinstalowanie może spowodować utratę lokalnych wpisów. Korzystanie można zakończyć w dowolnej chwili. Wcześniej utwórz kopię, jeśli chcesz zachować miejsca. Wcześniej wyeksportowane albo udostępnione dane usuwasz niezależnie.",
+            "Nie ma konta do usunięcia. Miejsca aktywnego profilu usuwasz w aplikacji: Ustawienia, potem „Usuń wszystkie dane podróży”, po potwierdzeniu. Jedno miejsce usuwasz z jego szczegółów."
+          ]
+        },
+        {
+          "heading": "7. Zgłoszenia i reklamacje",
+          "paragraphs": [
+            "Błędy, pytania i reklamacje kieruj na kontakt@gesoft.pl. Opisz problem, wersję aplikacji i Androida oraz oczekiwany sposób rozwiązania. Nie musisz dołączać pełnego dziennika ani dokładnej historii lokalizacji. Zgłoszenia rozpatrywane są z uwzględnieniem terminów i uprawnień wynikających z prawa.",
+            "Żadne postanowienie nie wyłącza ani nie ogranicza odpowiedzialności albo praw konsumenta, których nie można wyłączyć lub ograniczyć."
+          ]
+        },
+        {
+          "heading": "8. Zmiany i dostęp do dokumentów",
+          "paragraphs": [
+            "Regulamin oraz polityka prywatności są dostępne w ustawieniach aplikacji bez internetu oraz pod adresami:",
+            "https://gesoft.pl/aplikacje/pintrail/regulamin",
+            "https://gesoft.pl/aplikacje/pintrail/polityka-prywatnosci",
+            "Wersja obowiązuje od 20 października 2026. Nowa wersja regulaminu wymagająca akceptacji zostanie przedstawiona w aplikacji przed dalszym korzystaniem. Zmiany nie pozbawiają użytkownika praw już nabytych."
+          ]
+        }
+      ]
+    },
+    "playUrl": "https://play.google.com/store/apps/details?id=pl.gesoft.pintrail",
+    "playVerifiedAt": "2026-11-05"
+  },
+  "warunpg": {
+    "name": "Warun PG",
+    "tagline": "Twój kierunek na dobry lot.",
+    "summary": "Sprawdź wiatr, opady i prognozę dla startowisk paralotniowych. Porównuj miejsca na mapie, zapisuj ulubione i planuj latanie z wyprzedzeniem. Dostępny na Androida, Android TV i w przeglądarce.",
+    "publisherName": "GESOFT Paweł Matusiak",
+    "platform": "WWW, Android i Android TV",
+    "platformNote": "Korzystaj w przeglądarce albo pobierz aplikację z Google Play. Aktualne dane i synchronizacja wymagają internetu.",
+    "seoTitle": "Warun PG – pogoda i startowiska paralotniowe | GESOFT",
+    "seoDescription": "Odkryj Warun PG: mapa startowisk, pomiary wiatru, prognoza na 7 dni i powiadomienia o warunkach. WWW, Android i Android TV.",
+    "ogTitle": "Warun PG – Twój kierunek na dobry lot",
+    "ogDescription": "Od prognozy do planu na latanie. Startowiska, wiatr i okna pogodowe w jednym miejscu.",
+    "canonical": "https://gesoft.pl/aplikacje/warunpg",
+    "keywords": "Warun PG, paralotniarstwo, startowiska, wiatr, pogoda, Android TV, GESOFT",
+    "icon": "/aplikacje/warunpg/google-play/icon.png",
+    "iconMissing": "Ikona Warun PG",
+    "ogImage": "/aplikacje/warunpg/icon.png",
+    "ogImageWidth": 512,
+    "ogImageHeight": 512,
+    "appUrl": "https://warunpg.gesoft.pl",
+    "playUrl": "https://play.google.com/store/apps/details?id=pl.gesoft.warunpg",
+    "about": [
+      "Planujesz lot na paralotni lub lotni? Warun PG zbiera w jednym miejscu pomiary pogody, prognozy i mapę startowisk. Pomaga szybko porównać miejsca oraz wybrać, gdzie i kiedy warto dokładniej sprawdzić warunki przed wyjazdem.",
+      "Sprawdzaj prędkość i porywy wiatru, jego kierunek, opady oraz temperaturę. Róża wiatrów uwzględnia sektor startowy, a kolorowe oznaczenia ułatwiają odczytanie oceny dostępnych danych. Prognoza godzinowa i 7-dniowa oraz podgląd godzin od 08:00 do 20:00 pomagają zaplanować kolejne dni.",
+      "Przeglądaj startowiska na liście i mapie, wyszukuj je według nazwy i regionu oraz zapisuj ulubione. Po zalogowaniu możesz synchronizować startowiska i ustawienia między urządzeniami. Powiadomienia informują o prognozowanych korzystnych warunkach. Z aplikacji skorzystasz również na Android TV, obsługując ją pilotem, oraz w przeglądarce na warunpg.gesoft.pl.",
+      "Prezentowane pomiary i oceny mają charakter informacyjny. Przed lotem samodzielnie oceń aktualną pogodę, lokalne uwarunkowania i własne umiejętności."
+    ],
+    "features": [
+      {
+        "title": "Pogoda na startowiskach",
+        "text": "Prędkość i porywy wiatru w m/s, kierunek, róża wiatrów z sektorem startowym, opady i temperatura."
+      },
+      {
+        "title": "Prognoza godzinowa i 7-dniowa",
+        "text": "Sprawdzaj najbliższe godziny i planuj kolejne dni. Podgląd od 08:00 do 20:00 ułatwia porównanie prognoz."
+      },
+      {
+        "title": "Mapa i ulubione",
+        "text": "Wyszukuj startowiska według nazwy, regionu i oceny warunków. Zapisuj ulubione i synchronizuj je po zalogowaniu."
+      },
+      {
+        "title": "Powiadomienia i Android TV",
+        "text": "Otrzymuj powiadomienia o prognozowanych korzystnych warunkach. Przeglądaj pogodę również na telewizorze za pomocą pilota."
+      }
+    ],
+    "steps": [
+      "Otwórz Warun PG w przeglądarce lub pobierz aplikację z Google Play.",
+      "Wybierz startowisko z mapy lub listy i sprawdź źródło oraz aktualność danych.",
+      "Porównaj pomiary, kierunek wiatru i prognozę na interesujące Cię godziny.",
+      "Zapisz ulubione miejsca na koncie i ustaw powiadomienia w aplikacji mobilnej."
+    ],
+    "result": "Znajdź miejsce. Wypatrz pogodowe okno. Zaplanuj kolejny wyjazd. Przed startem potwierdź warunki na miejscu — decyzja o locie należy do pilota.",
+    "screenshots": [
+      {
+        "src": "/aplikacje/warunpg/google-play/screen-01.png",
+        "caption": "Mapa startowisk z oznaczeniem warunków.",
+        "alt": "Warun PG: Mapa startowisk z oznaczeniem warunków.",
+        "missing": "screen-01.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/warunpg/google-play/screen-02.png",
+        "caption": "Pomiary pogody i ocena warunków na startowisku.",
+        "alt": "Warun PG: Pomiary pogody i ocena warunków na startowisku.",
+        "missing": "screen-02.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/warunpg/google-play/screen-05.png",
+        "caption": "Lista startowisk z bieżącymi pomiarami.",
+        "alt": "Warun PG: Lista startowisk z bieżącymi pomiarami.",
+        "missing": "screen-05.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/warunpg/google-play/screen-08.png",
+        "caption": "Godzinowy podgląd prognozy dla wybranego dnia.",
+        "alt": "Warun PG: Godzinowy podgląd prognozy dla wybranego dnia.",
+        "missing": "screen-08.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/warunpg/google-play/screen-11.png",
+        "caption": "Wyszukiwanie startowisk i filtry na Android TV.",
+        "alt": "Warun PG: Wyszukiwanie startowisk i filtry na Android TV.",
+        "missing": "screen-11.png",
+        "landscape": true
+      },
+      {
+        "src": "/aplikacje/warunpg/google-play/screen-12.png",
+        "caption": "Prognoza i szczegóły startowiska na Android TV.",
+        "alt": "Warun PG: Prognoza i szczegóły startowiska na Android TV.",
+        "missing": "screen-12.png",
+        "landscape": true
+      }
+    ],
+    "nip": "9372553467",
+    "email": "kontakt@gesoft.pl",
+    "website": "https://gesoft.pl",
+    "privacy": {
+      "seoTitle": "Polityka prywatności Warun PG | GESOFT",
+      "seoDescription": "Polityka prywatności Warun PG. Zasady korzystania, dane konta i kontakt z wydawcą GESOFT Paweł Matusiak.",
+      "canonical": "https://gesoft.pl/aplikacje/warunpg/polityka-prywatnosci",
+      "title": "Polityka prywatności Warun PG",
+      "date": "22 października 2026",
+      "sections": [
+        {
+          "heading": "1. Administrator i zakres",
+          "paragraphs": [
+            "Administratorem danych jest GESOFT Paweł Matusiak, NIP 9372553467, ul. Wielkopolska 38/2, 43-300 Bielsko-Biała. Kontakt w sprawach prywatności: kontakt@gesoft.pl.",
+            "Dokument dotyczy serwisu https://warunpg.gesoft.pl oraz aplikacji Warun PG na Androida i Android TV, identyfikator w Google Play: pl.gesoft.warunpg. Zakres danych zależy od używanych funkcji. Przeglądanie publicznych informacji nie wymaga założenia konta."
+          ]
+        },
+        {
+          "heading": "2. Dane konta i synchronizacja",
+          "paragraphs": [
+            "Przy rejestracji i obsłudze konta przetwarzamy imię, adres e-mail, dane uwierzytelniające, identyfikator konta i dane sesji. Do konta przypisujemy wybrane ulubione startowiska i ustawienia potrzebne do synchronizacji między urządzeniami.",
+            "Obsługa konta, logowanie i synchronizacja służą wykonaniu umowy o świadczenie usługi na żądanie użytkownika — art. 6 ust. 1 lit. b RODO. Dane wymagane w formularzu są potrzebne do utworzenia i obsługi konta. Bez ich podania można nadal przeglądać publiczne informacje."
+          ]
+        },
+        {
+          "heading": "3. Powiadomienia na urządzeniu",
+          "paragraphs": [
+            "Po włączeniu powiadomień przetwarzamy ustawienia powiadomień, identyfikator lub token rejestracyjny aplikacji na urządzeniu oraz informacje o rejestracji i aktywności tego tokenu. Pozwala to dostarczać komunikaty dotyczące wybranych startowisk. Obsługa powiadomień może obejmować historię komunikatów i oznaczenia ich przeczytania.",
+            "Przetwarzanie niezbędne do dostarczenia zamówionych powiadomień opiera się na art. 6 ust. 1 lit. b RODO. Zgoda systemowa Androida jest odrębnym uprawnieniem urządzenia. Powiadomienia można wyłączyć w ustawieniach profilu i w ustawieniach systemowych. Wyłączenie powiadomień nie usuwa konta."
+          ]
+        },
+        {
+          "heading": "4. Dane techniczne i pamięć urządzenia",
+          "paragraphs": [
+            "Połączenie z serwisem wiąże się z przetwarzaniem adresu IP, czasu i parametrów żądania oraz danych o przeglądarce lub aplikacji w zakresie niezbędnym do dostarczenia odpowiedzi, diagnozowania błędów i ochrony usługi. Podstawą zapewnienia bezpieczeństwa i przeciwdziałania nadużyciom jest prawnie uzasadniony interes administratora — art. 6 ust. 1 lit. f RODO.",
+            "Wersja WWW zapisuje wybór języka w localStorage pod kluczem warun-locale oraz token logowania w sessionStorage pod kluczem warun-token. Służy to zachowaniu wybranego języka i sesji. Dane te można usunąć w ustawieniach przeglądarki; usunięcie tokenu powoduje utratę lokalnej sesji, a nie usunięcie konta.",
+            "Ulubione startowisko oznacza wybrane miejsce do obserwowania pogody; samo zapisanie go nie potwierdza pobytu użytkownika w tym miejscu."
+          ]
+        },
+        {
+          "heading": "5. Kontakt i zgłoszenia",
+          "paragraphs": [
+            "Przy kontakcie e-mail przetwarzamy adres nadawcy, treść korespondencji i przekazane załączniki. Odpowiadanie na pytania i ochrona przed roszczeniami opierają się na art. 6 ust. 1 lit. f RODO, obsługa spraw związanych z umową na art. 6 ust. 1 lit. b, a wykonanie obowiązków prawnych na art. 6 ust. 1 lit. c. Nie przesyłaj haseł ani zbędnych danych innych osób."
+          ]
+        },
+        {
+          "heading": "6. Odbiorcy danych",
+          "paragraphs": [
+            "Dane mogą otrzymywać dostawcy infrastruktury serwerowej, obsługi poczty i dostarczania powiadomień, w zakresie niezbędnym do działania danej funkcji, oraz uprawnione organy, jeżeli wynika to z prawa.",
+            "Aplikacja mobilna wyświetla mapy Google. Przy korzystaniu z map dostawca może otrzymywać adres IP, dane techniczne urządzenia oraz obszar wyświetlanej mapy, zgodnie z własnymi zasadami. Samo wyświetlanie mapy nie oznacza udostępnienia wydawcy ciągłej historii przemieszczania się użytkownika.",
+            "Google Play oraz usługi systemowe Google przetwarzają dane zgodnie z zasadami swoich dostawców. Otwarcie zewnętrznej mapy lub linku powoduje połączenie z wybraną usługą. Polityka prywatności Google: https://policies.google.com/privacy",
+            "W przypadku przetwarzania przez zewnętrznych dostawców poza Europejskim Obszarem Gospodarczym zastosowanie mają wymagane przez RODO podstawy transferu, takie jak decyzja o odpowiednim stopniu ochrony lub standardowe klauzule umowne. Informacje o zabezpieczeniach dotyczących danych obsługiwanych przez administratora można uzyskać pod adresem kontakt@gesoft.pl."
+          ]
+        },
+        {
+          "heading": "7. Przechowywanie i usuwanie",
+          "paragraphs": [
+            "Dane konta, ulubione miejsca i ustawienia przechowujemy przez czas utrzymywania konta. Po żądaniu usunięcia dane zbędne do dalszych, zgodnych z prawem celów podlegają usunięciu. Rejestracja urządzenia służy dostarczaniu powiadomień do czasu jej wycofania albo utraty ważności.",
+            "Dane techniczne przetwarzamy przez okres niezbędny do obsługi i zabezpieczenia usługi; dane związane z konkretnym incydentem — do jego wyjaśnienia i ewentualnego upływu właściwego terminu dochodzenia roszczeń. Korespondencję przechowujemy do zakończenia sprawy, a dłużej tylko w zakresie wymaganym prawem lub niezbędnym do dochodzenia albo obrony roszczeń.",
+            "Aby zażądać usunięcia konta i powiązanych danych, napisz na kontakt@gesoft.pl z adresu przypisanego do konta, wskazując Warun PG. Jeżeli to potrzebne, poprosimy o potwierdzenie tożsamości w zakresie niezbędnym do ochrony konta. Odinstalowanie aplikacji lub wyczyszczenie pamięci przeglądarki nie usuwa danych konta na serwerze."
+          ]
+        },
+        {
+          "heading": "8. Twoje prawa",
+          "paragraphs": [
+            "Na warunkach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych oraz sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie. W sprawach danych napisz na kontakt@gesoft.pl. Możesz wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych: https://uodo.gov.pl",
+            "Automatyczna ocena pogody dotyczy warunków na startowisku. Nie stanowi zautomatyzowanej decyzji wywołującej wobec użytkownika skutki prawne ani podobnie istotnie na niego wpływającej."
+          ]
+        },
+        {
+          "heading": "9. Aktualizacja informacji",
+          "paragraphs": [
+            "Dokument obowiązuje od 22 października 2026. Zmiany funkcji wpływające na przetwarzanie danych wymagają aktualizacji polityki oraz poinformowania użytkowników w sposób odpowiedni do znaczenia zmiany. Aktualna wersja: https://gesoft.pl/aplikacje/warunpg/polityka-prywatnosci"
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "seoTitle": "Regulamin Warun PG | GESOFT",
+      "seoDescription": "Regulamin Warun PG. Zasady korzystania, dane konta i kontakt z wydawcą GESOFT Paweł Matusiak.",
+      "canonical": "https://gesoft.pl/aplikacje/warunpg/regulamin",
+      "title": "Regulamin Warun PG",
+      "date": "22 października 2026",
+      "sections": [
+        {
+          "heading": "1. Usługodawca i zakres usługi",
+          "paragraphs": [
+            "Usługodawcą jest GESOFT Paweł Matusiak, NIP 9372553467, ul. Wielkopolska 38/2, 43-300 Bielsko-Biała, e-mail: kontakt@gesoft.pl. Regulamin dotyczy Warun PG w serwisie https://warunpg.gesoft.pl i aplikacjach na Androida oraz Android TV.",
+            "Warun PG udostępnia informacje o startowiskach, pomiary pogodowe, prognozy i automatyczne oceny warunków. Konto umożliwia zapisywanie ulubionych i synchronizację ustawień. Aplikacja mobilna oferuje powiadomienia po ich włączeniu. Zakres funkcji zależy od platformy i wersji aplikacji."
+          ]
+        },
+        {
+          "heading": "2. Wymagania i korzystanie",
+          "paragraphs": [
+            "Wersja WWW wymaga aktualnej przeglądarki z obsługą JavaScript i pamięci przeglądarki. Wersja Android i Android TV wymaga kompatybilnego urządzenia zgodnie z informacjami Google Play. Aktualne pomiary, prognozy, konto i synchronizacja wymagają połączenia z internetem.",
+            "Aplikacja jest oferowana do bezpłatnego pobrania w Google Play. Koszt dostępu do internetu określa operator użytkownika. Ewentualne przyszłe funkcje odpłatne wymagają odrębnego, wyraźnego przedstawienia ceny i warunków przed zakupem.",
+            "Przeglądanie publicznych informacji jest dostępne bez rejestracji. Umowa o prowadzenie konta zostaje zawarta po ukończeniu rejestracji. Dokumenty można zachować przez zapis lub wydruk strony w przeglądarce."
+          ]
+        },
+        {
+          "heading": "3. Konto, ulubione i powiadomienia",
+          "paragraphs": [
+            "Podawaj prawdziwe dane wymagane do obsługi konta, chroń hasło i nie udostępniaj sesji innym osobom. W razie podejrzenia nieuprawnionego dostępu skontaktuj się z usługodawcą.",
+            "Ulubione i ustawienia przypisane do konta mogą być synchronizowane między urządzeniami. Powiadomienia wymagają odpowiedniej konfiguracji profilu, rejestracji urządzenia i uprawnień systemowych. Ich dostarczenie zależy także od sieci i działania systemu urządzenia. Powiadomienie może dotrzeć z opóźnieniem; jego brak nie potwierdza braku zmian pogody."
+          ]
+        },
+        {
+          "heading": "4. Informacje pogodowe i decyzja o locie",
+          "paragraphs": [
+            "Warun PG jest narzędziem informacyjnym i pomocniczym. Pomiary, prognozy, kolorowe oceny i sugerowane okna pogodowe mogą być niepełne, opóźnione lub niedokładne. Pomiar ze stacji nie opisuje wszystkich warunków na całym obszarze lotu. Dla miejsc bez stacji informacje mogą pochodzić z modelu prognozy, a nie z pomiaru na miejscu.",
+            "Korzystna ocena nie stanowi zapewnienia bezpieczeństwa ani zezwolenia na start. Przed lotem pilot samodzielnie sprawdza aktualne warunki lokalne, teren, ograniczenia przestrzeni, dopuszczalność startu, własne umiejętności i sprzęt. Aplikacja nie zastępuje szkolenia, oficjalnych informacji lotniczych ani oceny pilota.",
+            "Informacja o startowisku nie potwierdza prawa wstępu, zgody właściciela terenu ani dostępności infrastruktury. Nie obsługuj urządzenia w sposób odwracający uwagę podczas lotu lub prowadzenia pojazdu."
+          ]
+        },
+        {
+          "heading": "5. Zasady używania i prawa do aplikacji",
+          "paragraphs": [
+            "Możesz korzystać z udostępnionych funkcji zgodnie z ich przeznaczeniem. Zabronione jest dostarczanie treści bezprawnych, naruszanie praw innych osób, nieuprawniony dostęp do cudzych kont, obchodzenie zabezpieczeń oraz zakłócanie działania usługi.",
+            "Prawa do oprogramowania i materiałów wydawcy pozostają przy uprawnionych podmiotach. Dane pogodowe, mapy i komponenty zewnętrzne mogą podlegać własnym licencjom. Korzystanie z aplikacji nie przenosi praw do tych materiałów. Uprawnienia wynikające z obowiązujących przepisów i licencji open source pozostają zachowane."
+          ]
+        },
+        {
+          "heading": "6. Dostępność i zmiany funkcji",
+          "paragraphs": [
+            "Usługa może wymagać prac konserwacyjnych, aktualizacji i usuwania awarii. Dostępność pomiarów oraz prognoz zależy także od zewnętrznych źródeł danych. Sprawdzaj czas aktualizacji i źródło informacji.",
+            "Istotne zmiany warunków korzystania będą komunikowane z wyprzedzeniem odpowiednim do ich zakresu, z podaniem przyczyny i daty wejścia w życie. Nie naruszają praw nabytych ani bezwzględnie obowiązujących przepisów. Użytkownik może zakończyć korzystanie z usługi i zażądać usunięcia konta."
+          ]
+        },
+        {
+          "heading": "7. Reklamacje i kontakt",
+          "paragraphs": [
+            "Pytania, zgłoszenia błędów i reklamacje przesyłaj na kontakt@gesoft.pl. Podaj opis problemu, platformę i wersję aplikacji, przybliżony czas wystąpienia oraz oczekiwany sposób rozwiązania. Nie przesyłaj hasła.",
+            "Odpowiedź na reklamację konsumenta zostanie udzielona w terminie 14 dni od jej otrzymania, chyba że właściwy przepis przewiduje inny termin. Postanowienia regulaminu nie wyłączają ani nie ograniczają ustawowych praw użytkownika, w tym praw konsumenta i odpowiedzialności, której nie można wyłączyć."
+          ]
+        },
+        {
+          "heading": "8. Zakończenie korzystania i prywatność",
+          "paragraphs": [
+            "Możesz przestać korzystać z aplikacji w dowolnej chwili. Aby rozwiązać umowę prowadzenia konta i zażądać usunięcia powiązanych danych, napisz na kontakt@gesoft.pl z adresu przypisanego do konta. Samo odinstalowanie aplikacji nie usuwa konta.",
+            "Zasady przetwarzania danych, ich przechowywania i prawa użytkownika opisuje polityka prywatności: https://gesoft.pl/aplikacje/warunpg/polityka-prywatnosci",
+            "Regulamin obowiązuje od 22 października 2026 i jest dostępny pod adresem: https://gesoft.pl/aplikacje/warunpg/regulamin"
+          ]
+        }
+      ]
+    },
+    "operatingSystem": "Android, Android TV, Web",
+    "applicationCategory": "SportsApplication",
+    "playVerifiedAt": "2026-11-05"
+  },
+  "work-time-tracker": {
+    "name": "Work Time Tracker",
+    "tagline": "Zapisuj czas pracy na swoim urządzeniu.",
+    "summary": "Miej czas pracy pod kontrolą. Uruchamiaj licznik jednym przyciskiem, przeglądaj historię i raporty oraz eksportuj dane do Excela. Bez logowania, z ewidencją dostępną offline.",
+    "publisherName": "GESOFT Paweł Matusiak",
+    "platform": "Android",
+    "platformNote": "Telefon i tablet z Androidem 8.0 lub nowszym. Języki interfejsu: polski, angielski, niemiecki, rosyjski i ukraiński. Panel profilu, plików i dokumenty prawne są po polsku. Brak wersji na iOS i brak wersji w przeglądarce.",
+    "seoTitle": "Work Time Tracker – ewidencja czasu pracy | GESOFT",
+    "seoDescription": "Lokalny licznik czasu pracy na Androida. Sesje, historia i raporty bez konta i bez serwera. Opis, polityka prywatności i regulamin GESOFT.",
+    "ogTitle": "Work Time Tracker – czas pracy na Twoim urządzeniu",
+    "ogDescription": "Zapisuj czas pracy lokalnie. Licznik, historia i raporty dostępne bez internetu.",
+    "canonical": "https://gesoft.pl/aplikacje/work-time-tracker",
+    "keywords": "Work Time Tracker, ewidencja czasu pracy, Android, czas pracy, GESOFT",
+    "icon": "/aplikacje/work-time-tracker/google-play/icon.png",
+    "iconMissing": "work-time-tracker-icon-512.png",
+    "ogImage": "/aplikacje/work-time-tracker/icon.png",
+    "ogImageWidth": 512,
+    "ogImageHeight": 512,
+    "about": [
+      "Zapisuj czas pracy na swoim urządzeniu. Work Time Tracker łączy prosty licznik, historię wpisów i raporty dostępne bez internetu. Po uruchomieniu możesz od razu rozpocząć sesję, bez rejestracji, adresu e-mail i hasła.",
+      "Rozpoczynaj i kończ pracę jednym przyciskiem. Dodawaj wpisy ręcznie, poprawiaj godziny i zapisuj notatki. Przeglądaj podsumowania dnia, tygodnia i miesiąca, wykresy oraz bilans względem dziennej normy 8 godzin. Aplikacja uwzględnia weekendy i polskie święta oraz pozwala oznaczyć własne dni wolne.",
+      "Ewidencja i nazwa lokalnego profilu pozostają na urządzeniu. Aplikacja działa bez serwera, reklam i analityki. Wpisy, dni wolne i nazwę profilu możesz wyeksportować do XLSX, JSON lub CSV. Przy imporcie zobaczysz podgląd; identyczne wpisy są pomijane, a konflikty czasu blokują zapis.",
+      "Work Time Tracker działa na telefonach i tabletach z Androidem 8.0 lub nowszym. Interfejs jest dostępny po polsku, angielsku, niemiecku, rosyjsku i ukraińsku. Raporty służą osobistej ewidencji i wymagają sprawdzenia przed wykorzystaniem do rozliczeń."
+    ],
+    "features": [
+      {
+        "title": "Otwórz i pracuj",
+        "text": "Bez rejestracji, logowania, e-maila i hasła. Ustawiasz nazwę lokalnego profilu, na przykład własne imię, i od razu zaczynasz sesję."
+      },
+      {
+        "title": "Czas pracy pod kontrolą",
+        "text": "Sesję rozpoczynasz i kończysz jednym przyciskiem. Możesz dodać wpis ręcznie, poprawić godziny i zapisać notatkę."
+      },
+      {
+        "title": "Historia i raporty",
+        "text": "Wpisy, miesięczne zestawienia i wykresy. Podsumowania dnia, tygodnia i miesiąca oraz bilans względem dziennej normy 8 godzin. Własne dni wolne, weekendy i polskie święta."
+      },
+      {
+        "title": "Na Twoim urządzeniu",
+        "text": "Ewidencja zostaje lokalnie, bez serwera, reklam i analityki. Eksport i import XLSX, JSON oraz CSV. Dokumenty prawne i panel profilu oraz plików są po polsku."
+      }
+    ],
+    "steps": [
+      "Uruchom Work Time Tracker. Nie trzeba zakładać konta ani podawać e-maila i hasła.",
+      "Ustaw nazwę lokalnego profilu, aby podpisać swoją ewidencję.",
+      "Rozpocznij i zakończ sesję jednym przyciskiem albo dodaj wpis ręcznie. Popraw godziny i dopisz notatkę.",
+      "Sprawdź podsumowanie dnia, tygodnia i miesiąca oraz bilans względem dziennej normy 8 godzin.",
+      "Oznacz własne dni wolne. Aplikacja uwzględnia weekendy i polskie święta.",
+      "Wyeksportuj wpisy, dni wolne i nazwę profilu do XLSX, JSON albo CSV. Przy imporcie zobaczysz podgląd przed zatwierdzeniem. Identyczne wpisy są pomijane, a konflikt czasu blokuje zapis.",
+      "Folder zapisu i kopie zapasowe wybierasz samodzielnie. Dane z urządzenia usuwasz w ustawieniach aplikacji."
+    ],
+    "result": "Ewidencja zostaje na urządzeniu. Wydawca nie dostaje jej kopii, dopóki sam jej nie wyślesz.",
+    "screenshots": [
+      {
+        "src": "/aplikacje/work-time-tracker/google-play/screen-04.png",
+        "caption": "Licznik bieżącej sesji i podsumowanie czasu pracy.",
+        "alt": "Work Time Tracker: Licznik bieżącej sesji i podsumowanie czasu pracy.",
+        "missing": "screen-04.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/work-time-tracker/google-play/screen-01.png",
+        "caption": "Miesięczne zestawienie i bilans czasu pracy.",
+        "alt": "Work Time Tracker: Miesięczne zestawienie i bilans czasu pracy.",
+        "missing": "screen-01.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/work-time-tracker/google-play/screen-02.png",
+        "caption": "Historia wpisów z godzinami i notatkami.",
+        "alt": "Work Time Tracker: Historia wpisów z godzinami i notatkami.",
+        "missing": "screen-02.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/work-time-tracker/google-play/screen-03.png",
+        "caption": "Profil oraz import i eksport plików.",
+        "alt": "Work Time Tracker: Profil oraz import i eksport plików.",
+        "missing": "screen-03.png",
+        "landscape": false
+      }
+    ],
+    "nip": "9372553467",
+    "email": "dev@gesoft.pl",
+    "website": "https://gesoft.pl",
+    "operatingSystem": "Android",
+    "applicationCategory": "BusinessApplication",
+    "privacy": {
+      "seoTitle": "Polityka prywatności Work Time Tracker | GESOFT",
+      "seoDescription": "Polityka prywatności aplikacji Work Time Tracker. Wydawca: GESOFT Paweł Matusiak, NIP 9372553467. Kontakt: dev@gesoft.pl.",
+      "canonical": "https://gesoft.pl/aplikacje/work-time-tracker/polityka-prywatnosci",
+      "title": "Polityka prywatności Work Time Tracker",
+      "date": "22 października 2026",
+      "modified": "2026-10-22",
+      "sections": [
+        {
+          "heading": "1. Wydawca i kontakt",
+          "paragraphs": [
+            "Wydawcą Work Time Tracker jest GESOFT Paweł Matusiak, NIP 9372553467, ul. Wielkopolska 38/2, 43-300 Bielsko-Biała. Kontakt w sprawach aplikacji i prywatności: dev@gesoft.pl.",
+            "Wydawca jest administratorem danych, które dobrowolnie przekazujesz mu w korespondencji. Ewidencja czasu pracy działa lokalnie: wydawca nie otrzymuje automatycznie jej zawartości i nie ma zdalnego dostępu do zapisanych wpisów ani nazwy profilu.",
+            "Ta sama informacja jest dostępna bez internetu po polsku w aplikacji, w panelu profilu i plików. Dokumenty prawne pozostają po polsku także wtedy, gdy interfejs ustawisz na angielski, niemiecki, rosyjski albo ukraiński."
+          ]
+        },
+        {
+          "heading": "2. Dane zapisane na urządzeniu",
+          "paragraphs": [
+            "Work Time Tracker zapisuje na urządzeniu nazwę lokalnego profilu, wpisy czasu pracy, w tym godziny sesji i wpisów dodanych ręcznie, poprawione godziny oraz notatki, a także dni wolne oznaczone przez Ciebie. Z tych danych aplikacja pokazuje historię, zestawienia dnia, tygodnia i miesiąca, wykresy oraz bilans względem dziennej normy 8 godzin. Przy podsumowaniach uwzględnia weekendy i polskie święta zapisane w aplikacji.",
+            "Dane służą osobistej ewidencji czasu pracy na tym urządzeniu. Nazwa profilu, na przykład imię, podpisuje ewidencję lokalnie. Nie jest kontem internetowym. Aplikacja nie prosi o e-mail, hasło ani rejestrację.",
+            "Raporty mają charakter pomocniczy. Norma 8 godzin jest punktem odniesienia w aplikacji i nie ustala Twojego indywidualnego wymiaru czasu pracy."
+          ]
+        },
+        {
+          "heading": "3. Brak serwera, reklam i analityki",
+          "paragraphs": [
+            "Aplikacja nie łączy się z serwerem, nie synchronizuje ewidencji, nie wyświetla reklam i nie zawiera analityki. Licznik, historia i raporty działają bez internetu. Wydawca nie sprzedaje tych danych i nie wykorzystuje ich do reklamy, ponieważ ich nie otrzymuje.",
+            "Nie ma konta użytkownika ani profilu po stronie wydawcy. Każde urządzenie przechowuje własną ewidencję. Przeniesienie danych wymaga eksportu i importu pliku, który wykonujesz samodzielnie."
+          ]
+        },
+        {
+          "heading": "4. Eksport, import i kopie",
+          "paragraphs": [
+            "Eksport do XLSX, JSON albo CSV obejmuje wpisy, dni wolne i nazwę profilu. Import przyjmuje plik w strukturze zgodnej z eksportem tej aplikacji. Przed zatwierdzeniem aplikacja pokazuje podgląd. Identyczne wpisy są pomijane. Konflikt czasu blokuje zapis.",
+            "Sam wybierasz folder. Aplikacja nie wysyła pliku do wydawcy. Jeżeli zapiszesz go w folderze chmurowym albo komuś go przekażesz, dane trafiają do wybranego dostawcy albo odbiorcy według ich zasad. O kopiach zapasowych decydujesz samodzielnie. Usunięcie danych w aplikacji nie usuwa plików, które wcześniej wyeksportowałeś."
+          ]
+        },
+        {
+          "heading": "5. Bezpieczeństwo, przechowywanie i usuwanie",
+          "paragraphs": [
+            "Ewidencja pozostaje w prywatnym obszarze aplikacji, dopóki jej nie usuniesz. Aplikacja nie ma własnej blokady hasłem. Nazwa profilu nie chroni danych przed osobą, która korzysta z odblokowanego urządzenia. Zabezpiecz urządzenie blokadą ekranu.",
+            "Dane usuwasz w ustawieniach aplikacji. Wyczyszczenie danych Work Time Tracker w ustawieniach Androida oraz odinstalowanie aplikacji usuwają lokalną ewidencję z prywatnego obszaru aplikacji. Nie usuwa to plików, które wcześniej sam wyeksportowałeś. Wydawca nie może odzyskać ewidencji, której kopii nie posiada.",
+            "Work Time Tracker nie ma konta użytkownika, więc nie ma osobnej funkcji usuwania konta."
+          ]
+        },
+        {
+          "heading": "6. Korespondencja z wydawcą",
+          "paragraphs": [
+            "Jeżeli napiszesz na dev@gesoft.pl, przetwarzamy Twój adres e-mail, treść wiadomości i dane, które dołączysz, w celu odpowiedzi i obsługi sprawy. Podanie danych jest dobrowolne, ale bez danych kontaktowych możemy nie móc odpowiedzieć. Nie przesyłaj ewidencji czasu pracy ani informacji o innych osobach, jeśli nie jest to potrzebne do sprawy.",
+            "Podstawą przetwarzania w celu odpowiedzi oraz ustalenia lub obrony roszczeń jest prawnie uzasadniony interes administratora, art. 6 ust. 1 lit. f RODO. W zakresie obowiązków prawnych podstawą jest art. 6 ust. 1 lit. c RODO. Korespondencję przechowujemy przez czas obsługi sprawy, a dłużej tylko w zakresie niezbędnym do obowiązków prawnych albo dochodzenia i obrony roszczeń, do upływu właściwych terminów. Odbiorcami mogą być dostawcy usług pocztowych obsługujący korespondencję i podmioty uprawnione na podstawie prawa."
+          ]
+        },
+        {
+          "heading": "7. Twoje prawa",
+          "paragraphs": [
+            "Dane lokalne możesz przeglądać, poprawiać, eksportować i usuwać w aplikacji. W odniesieniu do danych przetwarzanych przez wydawcę przysługują Ci, na warunkach RODO, prawa dostępu, sprostowania, usunięcia, ograniczenia, sprzeciwu oraz przenoszenia, gdy ma zastosowanie. Wnioski kieruj na dev@gesoft.pl. Możesz też wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych: https://uodo.gov.pl",
+            "Wydawca nie może zdalnie wykonać operacji na ewidencji, której nie otrzymał."
+          ]
+        },
+        {
+          "heading": "8. Zmiany dokumentu",
+          "paragraphs": [
+            "Dokument obowiązuje od 22 października 2026. Istotna zmiana sposobu przetwarzania wymaga aktualizacji tej strony i informacji w aplikacji. Aktualna wersja: https://gesoft.pl/aplikacje/work-time-tracker/polityka-prywatnosci"
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "seoTitle": "Regulamin Work Time Tracker | GESOFT",
+      "seoDescription": "Regulamin aplikacji Work Time Tracker na Androida. Wydawca: GESOFT Paweł Matusiak, NIP 9372553467. Kontakt: dev@gesoft.pl.",
+      "canonical": "https://gesoft.pl/aplikacje/work-time-tracker/regulamin",
+      "title": "Regulamin Work Time Tracker",
+      "date": "22 października 2026",
+      "modified": "2026-10-22",
+      "sections": [
+        {
+          "heading": "1. Wydawca i zakres",
+          "paragraphs": [
+            "Wydawcą i usługodawcą Work Time Tracker jest GESOFT Paweł Matusiak, NIP 9372553467, ul. Wielkopolska 38/2, 43-300 Bielsko-Biała. Kontakt: dev@gesoft.pl. Regulamin określa zasady korzystania z aplikacji Work Time Tracker na Androida.",
+            "Aplikacja służy do osobistej ewidencji czasu pracy na urządzeniu. Umożliwia rozpoczęcie i zakończenie sesji, ręczne wpisy, poprawianie godzin, notatki, historię, zestawienia dnia, tygodnia i miesiąca, wykresy, bilans względem dziennej normy 8 godzin oraz oznaczanie własnych dni wolnych. Uwzględnia weekendy i polskie święta. Pozwala eksportować i importować dane. Nie wymaga rejestracji, logowania, e-maila ani hasła. Nie łączy się z serwerem, nie wyświetla reklam i nie zawiera analityki."
+          ]
+        },
+        {
+          "heading": "2. Wymagania i rozpoczęcie korzystania",
+          "paragraphs": [
+            "Aplikacja wymaga telefonu albo tabletu z Androidem 8.0 lub nowszym oraz wolnej pamięci na dane. Licznik, historia i raporty działają bez internetu.",
+            "Interfejs jest dostępny po polsku, angielsku, niemiecku, rosyjsku i ukraińsku. Panel profilu i plików oraz regulamin i polityka prywatności są po polsku. Wersja polska opublikowana przez wydawcę jest wersją dokumentów prawnych.",
+            "Regulamin i polityka prywatności są dostępne w aplikacji bez internetu oraz na stronie wydawcy. Rozpoczęcie korzystania z aplikacji po udostępnieniu regulaminu oznacza jego przyjęcie. Nie trzeba zakładać konta internetowego. Warunki dystrybucji w sklepie z aplikacjami wynikają z regulaminu tego sklepu."
+          ]
+        },
+        {
+          "heading": "3. Profil i własne wpisy",
+          "paragraphs": [
+            "Nazwa lokalnego profilu służy podpisaniu ewidencji na urządzeniu. Nie jest kontem zabezpieczonym hasłem. Aplikacja nie ma własnej blokady hasłem i nie chroni danych przed osobą korzystającą z odblokowanego urządzenia. Ochrona dostępu należy do użytkownika przez blokadę ekranu.",
+            "Wprowadzaj dane zgodnie z prawem i szanuj prywatność innych osób. Zachowujesz prawa do swoich notatek i innych własnych treści. Aplikacja nie wymaga przekazania wydawcy praw do ewidencji ani jej publikowania."
+          ]
+        },
+        {
+          "heading": "4. Pomocniczy charakter raportów",
+          "paragraphs": [
+            "Podsumowania, wykresy, bilans względem dziennej normy 8 godzin oraz uwzględnienie weekendów i polskich świąt mają charakter pomocniczy. Przed użyciem raportu do rozliczeń użytkownik sam sprawdza godziny, dni wolne i podstawę rozliczenia. Raport nie zastępuje oficjalnej ewidencji prowadzonej przez pracodawcę ani rozliczenia z klientem, ZUS albo urzędem.",
+            "Norma 8 godzin jest stałym punktem odniesienia w aplikacji. Nie ustala indywidualnego wymiaru czasu pracy. Zestawienie weekendów i świąt może nie odpowiadać pracy zmianowej, innej normie albo innemu kalendarzowi. Aplikacja nie stanowi porady prawnej, kadrowej ani podatkowej."
+          ]
+        },
+        {
+          "heading": "5. Eksport, import i kopie",
+          "paragraphs": [
+            "Możesz wyeksportować wpisy, dni wolne i nazwę profilu do XLSX, JSON albo CSV. Sam wybierasz folder i dbasz o kopie zapasowe. Wydawca nie prowadzi serwerowej kopii ewidencji i nie otrzymuje pliku przez sam eksport.",
+            "Import przyjmuje plik w strukturze zgodnej z eksportem aplikacji. Przed zatwierdzeniem zobaczysz podgląd. Identyczne wpisy są pomijane. Konflikt czasu blokuje zapis. Pliki zapisane poza aplikacją usuwasz samodzielnie. Usunięcie danych aplikacji albo jej odinstalowanie nie kasuje wcześniej wyeksportowanych plików."
+          ]
+        },
+        {
+          "heading": "6. Zakończenie korzystania",
+          "paragraphs": [
+            "Korzystanie można zakończyć w dowolnej chwili. Wcześniej utwórz kopię, jeśli chcesz zachować ewidencję. Dane usuwasz w ustawieniach aplikacji. Wyczyszczenie danych aplikacji w Androidzie albo odinstalowanie może spowodować utratę lokalnych wpisów.",
+            "Nie ma konta do usunięcia. Wydawca nie odtworzy ewidencji, której kopii nie posiada."
+          ]
+        },
+        {
+          "heading": "7. Zgłoszenia i reklamacje",
+          "paragraphs": [
+            "Błędy, pytania i reklamacje kieruj na dev@gesoft.pl. Opisz problem, wersję aplikacji i Androida oraz oczekiwany sposób rozwiązania. Nie musisz dołączać pełnej ewidencji. Zgłoszenia rozpatrywane są z uwzględnieniem terminów i uprawnień wynikających z prawa.",
+            "Żadne postanowienie nie wyłącza ani nie ogranicza odpowiedzialności albo praw konsumenta, których nie można wyłączyć lub ograniczyć."
+          ]
+        },
+        {
+          "heading": "8. Zmiany i dostęp do dokumentów",
+          "paragraphs": [
+            "Regulamin oraz polityka prywatności są dostępne w aplikacji bez internetu, po polsku, oraz pod adresami:",
+            "https://gesoft.pl/aplikacje/work-time-tracker/regulamin",
+            "https://gesoft.pl/aplikacje/work-time-tracker/polityka-prywatnosci",
+            "Wersja obowiązuje od 22 października 2026. O istotnej zmianie regulaminu wydawca informuje przez aktualizację tej strony i informacji w aplikacji. Zmiany nie pozbawiają użytkownika praw już nabytych."
+          ]
+        }
+      ]
+    },
+    "playUrl": "https://play.google.com/store/apps/details?id=pl.gesoft.worktimetracker",
+    "playVerifiedAt": "2026-11-05"
+  }
+}

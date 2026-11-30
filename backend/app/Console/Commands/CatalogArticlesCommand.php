@@ -22,7 +22,7 @@ class CatalogArticlesCommand extends Command
 
         $payload = [
             'today' => now('Europe/Warsaw')->toDateString(),
-            'industries' => ArticleGenerator::INDUSTRIES,
+            'topics' => ArticleGenerator::TOPICS,
             'recent_generated_topics' => Article::query()
                 ->where('source', 'generated')
                 ->orderByDesc('id')

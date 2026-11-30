@@ -85,7 +85,7 @@ class StoreArticleCommand extends Command
             'category' => in_array($data['category'] ?? '', ['industry', 'business', 'laravel', 'security'], true)
                 ? $data['category']
                 : 'industry',
-            'status' => 'published',
+            'status' => 'draft',
             'source' => 'generated',
             'topic_key' => $data['topic_key'] ?? null,
             'published_at' => $data['publishedAt'] ?? now('Europe/Warsaw')->toDateString(),
@@ -102,7 +102,7 @@ class StoreArticleCommand extends Command
 
         $sitemap->write();
 
-        $this->info('Zapisano /artykuly/'.$article->slug.' (PL '.$chars.', EN '.$charsEn.' znaków bez FAQ).');
+        $this->info('Zapisano szkic do redakcji: '.$article->slug.' (PL '.$chars.', EN '.$charsEn.' znaków bez FAQ).');
 
         return self::SUCCESS;
     }

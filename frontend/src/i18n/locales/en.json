@@ -5,45 +5,55 @@
     "services": "Services",
     "technologies": "Technologies",
     "portfolio": "Inspirations",
+    "apps": "Our software",
     "articles": "Articles",
     "contact": "Contact"
   },
   "hero": {
     "badge": "GESOFT · Paweł Matusiak",
     "title": "Custom web applications and systems for companies",
-    "subtitle": "Web apps, admin panels, bookings, KSeF and Android. You describe the need — we come back with a quote within 24 hours, no hidden hours.",
+    "subtitle": "We build web and Android applications: B2B panels, CRM, bookings and integrations with the systems your business uses.",
     "cta": "Describe your project",
-    "ctaSecondary": "See examples",
-    "stackLine": "Laravel, Vue.js, Android — no experiments on your budget.",
+    "ctaSecondary": "How we work",
+    "stackLine": "Laravel and Vue.js for web applications · Kotlin for Android",
     "trust": [
-      "Quote within 24 hours",
-      "6-month warranty",
-      "You talk to the team that designs and ships"
-    ]
+      "Initial estimate within 24 hours",
+      "6-month warranty on defects",
+      "Source code after handover"
+    ],
+    "mock": {
+      "url": "panel.yourcompany.com",
+      "orders": "Orders",
+      "invoices": "Invoices",
+      "bookings": "Bookings",
+      "toast": "New booking saved"
+    }
   },
   "home": {
     "work": {
-      "title": "Example systems",
-      "subtitle": "These are scope inspirations, not off-the-shelf products. Every project is quoted for your processes.",
-      "viewAll": "All inspirations"
+      "title": "Application scope ideas",
+      "subtitle": "Sample concepts and visualisations. These are not client project case studies.",
+      "viewAll": "All inspirations",
+      "kicker": "Inspiration"
     },
     "process": {
       "title": "How we work",
-      "subtitle": "Short and concrete. No twelve-step agency process.",
+      "subtitle": "From agreeing on scope to handing over a working application.",
       "steps": [
         {
           "title": "You describe the problem",
-          "description": "Email, phone or the form. Within 24 hours we come back with a scope and a net price — or we say straight that it is not our work."
+          "description": "Send us your workflow, users and required integrations. Within 24 hours, you will receive an initial estimate or the questions needed to prepare one."
         },
         {
           "title": "We design, code and show progress",
-          "description": "You see stages along the way, not a surprise in the last week. We agree the timeline before we start and we keep it."
+          "description": "We agree on a schedule and show you the application as it develops. You can try features and provide feedback before acceptance."
         },
         {
           "title": "We launch and stay on warranty",
-          "description": "Go-live, a short handover and 6 months for defects. The code and access stay with you."
+          "description": "We launch the application and hand over the code and documentation. We fix defects covered by the warranty for 6 months."
         }
-      ]
+      ],
+      "kicker": "Process"
     },
     "promises": [
       {
@@ -52,7 +62,7 @@
       },
       {
         "title": "Deadline for the agreed scope",
-        "description": "We keep the agreed timeline. A change of scope means a new quote and a new date, not free extra work."
+        "description": "We agree on scope and deadlines before starting. Additional features are estimated separately, including their effect on the schedule."
       },
       {
         "title": "Quote after analysis",
@@ -60,10 +70,22 @@
       }
     ],
     "topics": [
-      { "label": "Glovo and Pyszne fees", "to": "/artykuly/ile-kosztuje-prowizja-glovo-pyszne-uber-eats" },
-      { "label": "Online booking", "to": "/artykuly/system-rezerwacji-online-dla-uslug" },
-      { "label": "KSeF 2026", "to": "/artykuly/ksef-obowiazkowy-w-aplikacji-firmowej" },
-      { "label": "No-shows at salons", "to": "/artykuly/no-show-ile-kosztuje-pusta-godzina" }
+      {
+        "label": "Glovo and Pyszne fees",
+        "to": "/artykuly/ile-kosztuje-prowizja-glovo-pyszne-uber-eats"
+      },
+      {
+        "label": "Online booking",
+        "to": "/artykuly/system-rezerwacji-online-dla-uslug"
+      },
+      {
+        "label": "KSeF 2026",
+        "to": "/artykuly/ksef-obowiazkowy-w-aplikacji-firmowej"
+      },
+      {
+        "label": "No-shows at salons",
+        "to": "/artykuly/no-show-ile-kosztuje-pusta-godzina"
+      }
     ],
     "whyUs": {
       "title": "Why",
@@ -98,7 +120,9 @@
       "ecommerce": {
         "title": "Online stores",
         "description": "E-commerce solutions."
-      }
+      },
+      "kicker": "Services",
+      "more": "View service"
     },
     "technologies": {
       "title": "Technologies we",
@@ -147,8 +171,8 @@
       ]
     },
     "cta": {
-      "title": "Tell us what is slowing the company down.",
-      "subtitle": "You get a quote within 24 hours — or an honest answer that a ready-made product is the better fit.",
+      "title": "What would you like to improve in your business?",
+      "subtitle": "Describe the problem, your current tools and the features you need. That is enough to start discussing a project.",
       "button": "Send inquiry",
       "phone": "or call: +48 517 123 374"
     },
@@ -157,36 +181,54 @@
       "subtitle": "Describe the problem or idea - we'll propose a solution and quote the project. No obligations.",
       "cta": "Write to us",
       "secondary": "or call: +48 517 123 374"
-    }
+    },
+    "facts": [
+      {
+        "value": "24",
+        "suffix": " h",
+        "label": "to an initial project estimate"
+      },
+      {
+        "value": "6",
+        "suffix": " mo.",
+        "label": "bug-fix warranty after launch"
+      },
+      {
+        "value": "100",
+        "suffix": "%",
+        "label": "of the source code handed over on acceptance"
+      }
+    ],
+    "techAria": "Technologies we use"
   },
   "about": {
     "header": {
       "title": "About GESOFT",
       "title1": "About",
       "title2": "us",
-      "subtitle": "GESOFT software house. We design, code and ship web apps, admin panels and Android. The company is represented by Paweł Matusiak."
+      "subtitle": "GESOFT Paweł Matusiak — web and Android applications for businesses."
     },
     "factsTitle": "How it works in practice",
     "facts": [
       {
         "title": "Direct contact",
-        "description": "From quote to launch you talk to the people who design, code and ship — no hand-offs between departments."
+        "description": "For questions about scope and development, email biuro@gesoft.pl or call +48 517 123 374."
       },
       {
         "title": "Laravel, Vue.js, Android",
-        "description": "These are the tools we use every day. We do not try a new framework on your budget."
+        "description": "Laravel handles data, permissions and integrations. Vue.js provides the browser interface, while Kotlin is used for the Android app."
       },
       {
         "title": "The code stays with you",
-        "description": "Repository, documentation, 6 months for defects. NDA on request."
+        "description": "You receive the repository and project documentation after acceptance. Handover terms and warranty coverage are set out in the agreement."
       }
     ],
     "story": {
       "title": "About the company",
       "titleHighlight": "story",
-      "content1": "GESOFT was born from a passion for building solid software. We specialize in Laravel, Vue.js and native Android - technologies we know in depth.",
-      "content2": "We treat each project individually. Before writing the first line of code - we understand the business problem we're solving.",
-      "content3": "We design, code and ship. The company is represented by Paweł Matusiak. Clients have direct contact with the team responsible for the project.",
+      "content1": "GESOFT is a software business run by Paweł Matusiak. Our services cover web applications in Laravel and Vue.js, and native Android applications in Kotlin.",
+      "content2": "We start by discussing how your business works: who will use the application, what data they need and which systems it must connect to. This helps us define and estimate the first version.",
+      "content3": "Before development starts, we agree on the schedule, payments and acceptance process. On completion, we hand over the source code and repository access. The warranty covers defects for 6 months.",
       "codePassion": "Code with passion",
       "codePassionDesc": "Every line of code is written with care for quality and performance. We use best practices and modern technologies."
     },
@@ -246,7 +288,7 @@
     },
     "cta": {
       "title": "Write what you are stuck on.",
-      "subtitle": "You get a quote within 24 hours, or an honest answer that this is not our work.",
+      "subtitle": "Describe how you work today and what you want to improve. A short email is enough to start.",
       "button": "Contact us"
     }
   },
@@ -441,25 +483,52 @@
       {
         "title": "Web applications",
         "items": [
-          { "name": "Laravel", "description": "Backend, admin panels, APIs, queues, permissions." },
-          { "name": "Vue.js", "description": "Interfaces, carts, calendars, dashboards." },
-          { "name": "PHP and MySQL / PostgreSQL", "description": "A stable server and a database you can actually maintain." }
+          {
+            "name": "Laravel",
+            "description": "Backend, admin panels, APIs, queues, permissions."
+          },
+          {
+            "name": "Vue.js",
+            "description": "Interfaces, carts, calendars, dashboards."
+          },
+          {
+            "name": "PHP and MySQL / PostgreSQL",
+            "description": "A stable server and a database you can actually maintain."
+          }
         ]
       },
       {
         "title": "Android",
         "items": [
-          { "name": "Kotlin", "description": "Native apps, not a website wrapped in a WebView." },
-          { "name": "REST API", "description": "The phone talks to a Laravel backend — data and logic live on the server." },
-          { "name": "Notifications", "description": "Firebase / FCM when a job or booking cannot wait." }
+          {
+            "name": "Kotlin",
+            "description": "Native apps, not a website wrapped in a WebView."
+          },
+          {
+            "name": "REST API",
+            "description": "The phone talks to a Laravel backend — data and logic live on the server."
+          },
+          {
+            "name": "Notifications",
+            "description": "Firebase / FCM when a job or booking cannot wait."
+          }
         ]
       },
       {
         "title": "Launch",
         "items": [
-          { "name": "Linux, Nginx, Docker", "description": "An environment that can be reproduced and handed over." },
-          { "name": "Git", "description": "Change history and access to the code after handover." },
-          { "name": "Redis", "description": "Queues and cache when they are actually needed." }
+          {
+            "name": "Linux, Nginx, Docker",
+            "description": "An environment that can be reproduced and handed over."
+          },
+          {
+            "name": "Git",
+            "description": "Change history and access to the code after handover."
+          },
+          {
+            "name": "Redis",
+            "description": "Queues and cache when they are actually needed."
+          }
         ]
       }
     ],
@@ -665,7 +734,7 @@
   "portfolio": {
     "header": {
       "title": "Inspirations",
-      "subtitle": "Project examples we can build — find an idea that fits your business."
+      "subtitle": "Application concepts and sample features. The visualisations do not document client deployments."
     },
     "filters": {
       "all": "All",
@@ -992,7 +1061,8 @@
         "description": "System for managing transport orders, fleet and drivers.",
         "fullDescription": "The system can include: client and shipper database, full truck load and groupage order management, driver and vehicle assignment, GPS fleet tracking, CMR and transport documents, driver and client billing, freight exchange integration. Stack: Laravel + Vue.js + Google Maps + MySQL + Redis."
       }
-    }
+    },
+    "showMore": "Show more concepts"
   },
   "contact": {
     "header": {
@@ -1104,7 +1174,7 @@
   "author": {
     "role": "Founder / software developer, GESOFT",
     "bio1": "Designs and ships Laravel, Vue.js and Android applications for companies: bookings, B2B panels, CRM, KSeF and field apps.",
-    "bio2": "From quote to launch the client talks to the people who design and code. After handover the code stays with the client. 6-month warranty on defects.",
+    "bio2": "To discuss a project, contact Paweł at +48 517 123 374 or use the email below. Describe the users, required features and intended deadline.",
     "articles": "Articles"
   },
   "common": {

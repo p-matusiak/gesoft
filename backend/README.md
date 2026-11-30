@@ -57,3 +57,25 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+### Redakcja wygenerowanych artykułów
+
+Nowe artykuły z generatora i `articles:store` są szkicami. Nie trafiają do publicznego API, RSS ani sitemapy do czasu zatwierdzenia. Dotychczas opublikowane teksty zachowują status.
+
+- Lista szkiców: `php artisan articles:review`
+- Odczyt PL i EN: `php artisan articles:review SLUG`
+- Po sprawdzeniu faktów, źródeł, języka i zgodności z ofertą: `php artisan articles:review SLUG --publish`
+
+Przed publikacją popraw treść szkicu w bazie, jeżeli wymaga zmian. Opcja `--publish` oznacza zatwierdzenie redakcyjne i ustawia dzień publikacji. Automatyczny generator nie powinien jej używać.
+
+### Asystent oferty (Groq / Ollama)
+
+Publiczny widżet korzysta z `POST /api/chat`. Produkcyjny dostawca to Groq: `CHAT_PROVIDER=groq`, `GROQ_MODEL=openai/gpt-oss-20b`, `GROQ_URL=https://api.groq.com/openai/v1`. `GROQ_API_KEY` przechowujemy wyłącznie w lokalnym `backend/.env`, poza repozytorium i frontendem. Po zmianach ustawień uruchom `php artisan config:clear`. Nie wyświetlaj całej konfiguracji `chat`, ponieważ zawiera klucz.
+
+Groq korzysta z lekkiego rozumowania (`reasoning_effort=low`) i wymuszonego schematu JSON. Backend sprawdza linki względem katalogu podstron. Groq Structured Outputs używa odpowiedzi bez strumieniowania po stronie dostawcy; widżet nadal obsługuje dotychczasowy protokół połączenia z backendem. Timeout Groq wynosi 40 sekund, a frontendu 50 sekund. Wiadomości są przesyłane do Groq — informacja o tym znajduje się w czacie. Klucz ani treści rozumowania nie trafiają do przeglądarki. Backend nie zapisuje rozmów ani klucza w logach błędów.
+
+Każdą odpowiedź generuje model. `SiteKnowledge` przekazuje dane kontaktowe, przegląd usług i produktów oraz dopasowane sekcje podstron. Historia jest ograniczona do 7 wiadomości, poprzednie wypowiedzi do 400 znaków; aktualne pytanie do 800 znaków. Rozmowa pozostaje w pamięci strony. Limit publicznego endpointu wynosi 20 zapytań/minutę na IP. Brak globalnej blokady rozmów. Przy zbyt podobnej odpowiedzi wykonywana jest jedna dodatkowa próba wygenerowania nowej wypowiedzi.
+
+Ollama pozostaje opcją po ustawieniu `CHAT_PROVIDER=ollama`: `OLLAMA_URL=http://192.168.88.232:11434`, `OLLAMA_MODEL=qwen3.5:4b`, `think=true`, kontekst 8192 tokenów, limit rozumowania i odpowiedzi 4096 tokenów. Backend obsługuje strumień Ollamy i podtrzymuje połączenie z klientem bez ujawniania rozumowania. Produkcyjny widżet ma krótki timeout dopasowany do Groq; powrót do powolnego lokalnego modelu z myśleniem wymaga jego ponownego dostosowania.
+
+Weryfikacja: `php artisan test --filter=SalesChatTest` i `npm run build` we frontendzie.

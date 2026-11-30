@@ -3,6 +3,7 @@
     <PageHero
       :title="$t('portfolio.header.title')"
       :subtitle="$t('portfolio.header.subtitle')"
+      wall="portfolio"
     />
 
     <section class="py-8 bg-white border-b border-gray-100">
@@ -15,15 +16,22 @@
       </div>
     </section>
 
-    <!-- Stats Banner -->
     <!-- Portfolio Grid -->
     <section class="py-16 sm:py-20 bg-gray-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <transition-group name="fade">
+        <Transition name="pf-swap" mode="out-in">
+          <TransitionGroup
+            :key="activeCategory"
+            tag="div"
+            name="pf-card"
+            :appear="!viewTransitionState.active"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          >
             <ProjectCard
-              v-for="project in filteredProjects"
+              v-for="(project, index) in visibleProjects"
               :key="project.id"
+              v-tilt
+              :style="{ '--pf-d': `${(index % PAGE_SIZE) * 70}ms` }"
               :project="project"
               :title="project.title"
               :description="project.description"
@@ -41,7 +49,10 @@
                 </span>
               </div>
             </ProjectCard>
-          </transition-group>
+          </TransitionGroup>
+        </Transition>
+        <div v-if="visibleProjects.length < filteredProjects.length" class="mt-10 text-center">
+          <button type="button" class="btn-secondary" @click="visibleCount += PAGE_SIZE">{{ $t('portfolio.showMore') }}</button>
         </div>
 
         <div v-if="filteredProjects.length === 0" class="text-center py-20">
@@ -68,12 +79,18 @@ import ProjectCard from '@/components/common/ProjectCard.vue'
 import PageHero from '@/components/common/PageHero.vue'
 import PageCta from '@/components/common/PageCta.vue'
 import FilterPills from '@/components/common/FilterPills.vue'
+import { vTilt } from '@/directives/tilt'
+import { viewTransitionState } from '@/router/portfolioViewTransition'
 
 const { t } = useI18n()
 const route = useRoute()
 const router = useRouter()
 
+const PAGE_SIZE = 9
 const activeCategory = ref('all')
+const visibleCount = ref(PAGE_SIZE)
+const visibleProjects = computed(() => filteredProjects.value.slice(0, visibleCount.value))
+watch(activeCategory, () => { visibleCount.value = PAGE_SIZE })
 
 const categories = [
   { value: 'all', labelKey: 'portfolio.filters.all' },
@@ -146,26 +163,3 @@ watch(
   { immediate: true }
 )
 </script>
-
-<style scoped>
-.fade-enter-active,
-.fade-leave-active {
-  transition: all 0.3s ease;
-}
-
-.fade-enter-from,
-.fade-leave-to {
-  opacity: 0;
-  transform: translateY(20px);
-}
-
-.modal-enter-active,
-.modal-leave-active {
-  transition: all 0.2s ease;
-}
-
-.modal-enter-from,
-.modal-leave-to {
-  opacity: 0;
-}
-</style>

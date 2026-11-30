@@ -34,6 +34,8 @@ class GenerateArticleCommandTest extends TestCase
     {
         $this->assertSame(12000, ArticleGenerator::MIN_CHARS);
         $this->assertSame(8000, ArticleGenerator::MIN_CHARS_EN);
+        $this->assertNotEmpty(ArticleGenerator::TOPICS);
+        $this->assertArrayHasKey('scope', ArticleGenerator::TOPICS[0]);
     }
 
     public function test_voice_prompt_covers_expert_article_brief(): void
@@ -74,16 +76,12 @@ class GenerateArticleCommandTest extends TestCase
         $this->assertStringContainsString('Cicha redakcja EN', $prompt);
         $this->assertStringContainsString('article-voice.md', $prompt);
         $this->assertStringContainsString('Akapity **nierównej** długości', $prompt);
-        $this->assertStringContainsString('artykuł ekspercki', $prompt);
+        $this->assertStringContainsString('Forma rozprawki', $prompt);
         $this->assertStringContainsString('12 000', $prompt);
-        $this->assertStringContainsString('wątków', $prompt);
-        $this->assertStringContainsString('jak może pomóc usługa IT', $prompt);
+        $this->assertStringContainsString('kontrargument', $prompt);
         $this->assertStringContainsString('wymyślony przykład firmy', $prompt);
-        $this->assertStringContainsString('bielsko.info', $prompt);
-        $this->assertStringContainsString('Nie skupiaj się wyłącznie na przepisach', $prompt);
-        $this->assertStringNotContainsString('14-16 nagłówków', $prompt);
-        $this->assertStringNotContainsString('10 FAQ', $prompt);
-        $this->assertStringNotContainsString('co zmieniła redakcja', $prompt);
-        $this->assertStringNotContainsString('40 000', $prompt);
+        $this->assertStringContainsString('**ważne pojęcie**', $prompt);
+        $this->assertStringContainsString('Nie szukaj newsa', $prompt);
+        $this->assertStringContainsString('`newsUrl` i `newsTitle` ustaw na `null`', $prompt);
     }
 }

@@ -16,40 +16,5 @@
       </p>
     </div>
 
-    <section v-if="articles.length" class="bg-gray-50 border-y border-gray-100 py-16">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 class="text-2xl font-bold text-gray-900 mb-8">{{ $t('author.articles') }}</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <ArticleCard
-            v-for="article in articles"
-            :key="article.slug"
-            :article="article"
-            heading="h3"
-          />
-        </div>
-      </div>
-    </section>
   </div>
 </template>
-
-<script setup>
-import { ref, watch } from 'vue'
-import { useI18n } from 'vue-i18n'
-import ArticleCard from '@/components/articles/ArticleCard.vue'
-import { fetchArticles } from '@/composables/useArticles'
-
-const { locale } = useI18n()
-const articles = ref([])
-
-watch(
-  locale,
-  async () => {
-    try {
-      articles.value = (await fetchArticles(locale.value)).slice(0, 12)
-    } catch {
-      articles.value = []
-    }
-  },
-  { immediate: true }
-)
-</script>

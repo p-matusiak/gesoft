@@ -14,32 +14,52 @@
       <article class="pb-16 sm:pb-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
-            <div class="aspect-video bg-gray-100 rounded-lg overflow-hidden border border-gray-200">
-              <img :src="project.image" :alt="project.title" class="w-full h-full object-cover" width="960" height="540" />
+            <div :key="project.key" class="pf-stage" :class="{ 'is-morphing': arrivedByMorph }">
+              <div class="pf-ambient" :style="{ backgroundImage: `url(${ambientImage})` }" aria-hidden="true"></div>
+              <figure v-tilt="{ max: 6, lift: 0, perspective: 1400 }" class="pf-frame">
+                <div class="pf-frame-bar" aria-hidden="true">
+                  <span class="pf-frame-dots"><i></i><i></i><i></i></span>
+                  <span class="pf-frame-url">{{ project.title }}</span>
+                </div>
+                <div class="pf-frame-screen">
+                  <img
+                    :src="project.image"
+                    :alt="project.title"
+                    :data-vt-key="project.key"
+                    class="fx-shot w-full h-full object-cover"
+                    width="960"
+                    height="540"
+                  />
+                  <span class="pf-frame-sweep" aria-hidden="true"></span>
+                </div>
+              </figure>
             </div>
-            <div>
-              <span class="text-sm text-brand-600 uppercase tracking-wider font-semibold">{{ categoryLabel }}</span>
+            <div :key="`copy-${project.key}`" class="pf-copy">
+              <span class="pf-up inline-block text-sm text-brand-600 uppercase tracking-wider font-semibold" style="--i: 0">{{ categoryLabel }}</span>
               <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-4">{{ project.title }}</h1>
               <p class="text-gray-700 mb-6 whitespace-pre-line">{{ project.fullDescription }}</p>
-              <div v-if="project.category === 'mobile'" class="flex items-start gap-3 bg-orange-50 border border-orange-200 rounded-md px-4 py-3 mb-6">
+              <div v-if="project.category === 'mobile'" class="pf-up flex items-start gap-3 bg-orange-50 border border-orange-200 rounded-md px-4 py-3 mb-6" style="--i: 3">
                 <p class="text-sm text-orange-700">{{ $t('portfolio.mobileBackendNote') }}</p>
               </div>
               <h2 class="text-lg font-semibold text-gray-900 mb-3">{{ $t('portfolio.technologiesUsed') }}</h2>
               <div class="flex flex-wrap gap-2 mb-8">
                 <span
-                  v-for="tech in project.technologies"
+                  v-for="(tech, index) in project.technologies"
                   :key="tech"
-                  class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded"
+                  class="pf-chip px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded"
+                  :style="{ '--i': 5 + index }"
                 >
                   {{ tech }}
                 </span>
               </div>
-              <router-link
-                :to="{ path: '/kontakt', query: { projekt: project.title } }"
-                class="btn-primary inline-flex"
-              >
-                {{ $t('portfolio.wantSimilar') }}
-              </router-link>
+              <div class="pf-up" :style="{ '--i': 6 + project.technologies.length }">
+                <router-link
+                  :to="{ path: '/kontakt', query: { projekt: project.title } }"
+                  class="btn-primary inline-flex"
+                >
+                  {{ $t('portfolio.wantSimilar') }}
+                </router-link>
+              </div>
             </div>
           </div>
         </div>
@@ -52,6 +72,7 @@
             <ProjectCard
               v-for="item in related"
               :key="item.key"
+              v-tilt="{ max: 7, lift: 4 }"
               :project="item"
               :title="item.title"
               :description="item.description"
@@ -82,12 +103,14 @@
 </template>
 
 <script setup>
-import { computed } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { projectsData } from '@/data/projects'
 import ProjectCard from '@/components/common/ProjectCard.vue'
 import PageCta from '@/components/common/PageCta.vue'
+import { vTilt } from '@/directives/tilt'
+import { viewTransitionState } from '@/router/portfolioViewTransition'
 
 const route = useRoute()
 const { t } = useI18n()
@@ -114,6 +137,15 @@ const project = computed(() => {
 })
 
 const categoryLabel = computed(() => project.value?.categoryLabel || '')
+
+// Blurred, light copy of the screenshot glows behind the frame in the project's own colours
+const ambientImage = computed(() =>
+  project.value ? project.value.image.replace('/portfolio/', '/portfolio/thumbs/').replace(/\.png$/, '.webp') : ''
+)
+
+// When the screenshot flies in from a card (view transition) the frame skips its own reveal
+const arrivedByMorph = ref(viewTransitionState.active)
+watch(() => route.params.key, () => { arrivedByMorph.value = viewTransitionState.active })
 
 const related = computed(() => {
   if (!project.value) {

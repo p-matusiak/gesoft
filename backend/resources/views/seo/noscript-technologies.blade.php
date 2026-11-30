@@ -20,3 +20,7 @@
         <a href="https://gesoft.pl/kontakt">Kontakt</a>
     </p>
 </article>
+
+<p><a href="https://gesoft.pl/technologie/laravel">Laravel w aplikacjach dla firm</a>. Proste wyjaśnienie możliwości Laravel, ze zdjęciami i wykresami.</p>
+
+<p><a href="https://gesoft.pl/technologie/vue-primevue">Vue.js i PrimeVue w aplikacjach dla firm</a>. Dlaczego wybieramy Vue.js i PrimeVue do formularzy, list i paneli dla firm.</p>

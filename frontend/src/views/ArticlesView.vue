@@ -1,6 +1,7 @@
 <template>
   <div class="pt-12 sm:pt-14 lg:pt-16">
     <PageHeader
+      wall="articles"
       :title="$t('articles.header.title')"
       :subtitle="$t('articles.header.subtitle')"
       brand

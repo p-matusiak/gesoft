@@ -4,9 +4,9 @@
       "navLabel": "Aplikacje webowe",
       "seoTitle": "Aplikacje webowe na zamówienie dla firm | GESOFT",
       "h1": "Dedykowane aplikacje webowe dla firm",
-      "description": "Projektujemy aplikacje webowe w Laravel i Vue.js: panele, rezerwacje, CRM, B2B i integracje. Wycena w 24 godziny, kod zostaje u Ciebie.",
+      "description": "Projektujemy aplikacje dopasowane do sposobu pracy firmy: panele, rezerwacje, uprawnienia i raporty.",
       "keywords": "aplikacje webowe, aplikacje webowe na zamówienie, dedykowane aplikacje webowe, tworzenie aplikacji webowych, GESOFT",
-      "lead": "Budujemy aplikacje webowe pod konkretny proces firmy, nie pod katalog funkcji. Laravel i Vue.js tam, gdzie panel, kolejki, uprawnienia i integracje mają działać latami.",
+      "lead": "Projektujemy aplikacje dopasowane do sposobu pracy firmy: panele, rezerwacje, uprawnienia i raporty. Laravel i Vue.js pozwalają połączyć te funkcje z istniejącymi systemami.",
       "sections": [
         {
           "title": "Jaki problem rozwiązuje własna aplikacja",
@@ -14,7 +14,7 @@
         },
         {
           "title": "Dla kogo to robimy",
-          "text": "Dla firm, które już wiedzą, czego im brakuje w codziennej pracy: rezerwacji, zamówień, panelu klienta, raportu, którego nikt nie klei ręcznie. Nie startujemy od slajdów. Najpierw opisujecie proces — potem mówimy, czy to w ogóle ma sens jako custom."
+          "text": "Dla firm, które potrzebują wspólnej obsługi rezerwacji, zamówień, kont klientów lub raportów. Analizujemy obecny proces i sprawdzamy, które zadania warto przenieść do aplikacji."
         },
         {
           "title": "Jakie systemy budujemy",
@@ -49,16 +49,24 @@
           "a": "Po opłaceniu odbioru kod i repozytorium zostają u Was. Możecie iść dalej z nami albo z kimś innym."
         }
       ],
-      "relatedArticles": ["ile-kosztuje-aplikacja-laravel", "system-rezerwacji-online-dla-uslug", "wordpress-vs-laravel"],
-      "relatedInspirations": ["booking", "restaurant", "medical"]
+      "relatedArticles": [
+        "ile-kosztuje-aplikacja-laravel",
+        "system-rezerwacji-online-dla-uslug",
+        "wordpress-vs-laravel"
+      ],
+      "relatedInspirations": [
+        "booking",
+        "restaurant",
+        "medical"
+      ]
     },
     "en": {
       "navLabel": "Web applications",
       "seoTitle": "Custom web applications for companies | GESOFT",
       "h1": "Custom web applications for companies",
-      "description": "We design web apps in Laravel and Vue.js: admin panels, bookings, CRM, B2B and integrations. Quote in 24 hours, you keep the code.",
+      "description": "We build applications around business workflows: panels, bookings, permissions and reports.",
       "keywords": "web applications, custom web apps, bespoke web software, Laravel Vue, GESOFT",
-      "lead": "We build web applications around a real company process, not a feature catalogue. Laravel and Vue.js where panels, queues, permissions and integrations have to last.",
+      "lead": "We build applications around business workflows: panels, bookings, permissions and reports. Laravel and Vue.js connect these features to existing systems.",
       "sections": [
         {
           "title": "What a custom web app actually solves",
@@ -101,8 +109,16 @@
           "a": "After paid handover, the repository is yours. Stay with us or take it elsewhere."
         }
       ],
-      "relatedArticles": ["ile-kosztuje-aplikacja-laravel", "system-rezerwacji-online-dla-uslug", "wordpress-vs-laravel"],
-      "relatedInspirations": ["booking", "restaurant", "medical"]
+      "relatedArticles": [
+        "ile-kosztuje-aplikacja-laravel",
+        "system-rezerwacji-online-dla-uslug",
+        "wordpress-vs-laravel"
+      ],
+      "relatedInspirations": [
+        "booking",
+        "restaurant",
+        "medical"
+      ]
     }
   },
   "oprogramowanie-na-zamowienie": {
@@ -110,9 +126,9 @@
       "navLabel": "Oprogramowanie na zamówienie",
       "seoTitle": "Oprogramowanie na zamówienie dla firm | GESOFT",
       "h1": "Dedykowane oprogramowanie dla firm",
-      "description": "Oprogramowanie na zamówienie, gdy gotowy program nie ogarnia procesu. Szczerze: Excel, SaaS albo custom. Wycena w 24 godziny.",
+      "description": "Oprogramowanie na zamówienie pozwala obsłużyć procesy, których nie obejmują dostępne narzędzia.",
       "keywords": "oprogramowanie na zamówienie, dedykowane oprogramowanie dla firm, custom software, GESOFT",
-      "lead": "Nie sprzedajemy „systemu dla każdego”. Najpierw sprawdzamy, czy problem da się zamknąć gotowym programem. Custom robimy wtedy, gdy wyjątki są droższe niż napisanie własnego obiegu.",
+      "lead": "Oprogramowanie na zamówienie pozwala obsłużyć procesy, których nie obejmują dostępne narzędzia. Przed wyceną porównujemy zakres prac z możliwością dostosowania gotowego programu.",
       "sections": [
         {
           "title": "Gotowy program, Excel czy własne oprogramowanie",
@@ -151,16 +167,24 @@
           "a": "Prosty obieg — tygodnie. System z integracjami i rolami — miesiące. Termin zapisujemy przed startem."
         }
       ],
-      "relatedArticles": ["gotowy-program-czy-oprogramowanie-na-zamowienie", "ile-kosztuje-aplikacja-laravel", "panel-b2b-dla-hurtowni"],
-      "relatedInspirations": ["crm", "invoicing", "inventory"]
+      "relatedArticles": [
+        "gotowy-program-czy-oprogramowanie-na-zamowienie",
+        "ile-kosztuje-aplikacja-laravel",
+        "panel-b2b-dla-hurtowni"
+      ],
+      "relatedInspirations": [
+        "crm",
+        "invoicing",
+        "inventory"
+      ]
     },
     "en": {
       "navLabel": "Custom software",
       "seoTitle": "Custom software for companies | GESOFT",
       "h1": "Custom software for companies",
-      "description": "Bespoke software when a ready-made tool cannot cover the process. Honest call: Excel, SaaS or custom. Quote in 24 hours.",
+      "description": "Custom software supports workflows that existing tools cannot cover.",
       "keywords": "custom software, bespoke software for companies, dedicated software, GESOFT",
-      "lead": "We do not sell a system for everyone. First we check whether a ready-made product is enough. We write custom software when exceptions cost more than a dedicated workflow.",
+      "lead": "Custom software supports workflows that existing tools cannot cover. Before estimating development, we consider whether adapting an available product would meet your needs.",
       "sections": [
         {
           "title": "Ready-made, Excel or custom",
@@ -199,8 +223,16 @@
           "a": "A simple flow: weeks. Integrations and roles: months. The date is set before we start."
         }
       ],
-      "relatedArticles": ["gotowy-program-czy-oprogramowanie-na-zamowienie", "ile-kosztuje-aplikacja-laravel", "panel-b2b-dla-hurtowni"],
-      "relatedInspirations": ["crm", "invoicing", "inventory"]
+      "relatedArticles": [
+        "gotowy-program-czy-oprogramowanie-na-zamowienie",
+        "ile-kosztuje-aplikacja-laravel",
+        "panel-b2b-dla-hurtowni"
+      ],
+      "relatedInspirations": [
+        "crm",
+        "invoicing",
+        "inventory"
+      ]
     }
   },
   "aplikacje-android": {
@@ -208,9 +240,9 @@
       "navLabel": "Aplikacje Android",
       "seoTitle": "Aplikacje Android dla firm | GESOFT",
       "h1": "Aplikacje Android dla firm",
-      "description": "Natywne aplikacje Android (Kotlin) z backendem Laravel: serwis terenowy, magazyn, transport, powiadomienia. Wycena w 24 godziny.",
+      "description": "Aplikacja Android może służyć do obsługi zleceń w terenie: zapisywania statusów, zdjęć, podpisów i lokalizacji.",
       "keywords": "aplikacje Android dla firm, aplikacja mobilna na zamówienie, Kotlin, Laravel API, GESOFT",
-      "lead": "Telefon w terenie nie zastąpi procesu. Aplikacja Android ma zbierać status, zdjęcie, podpis i lokalizację, a serwer Laravel ma trzymać prawdę o zleceniu.",
+      "lead": "Aplikacja Android może służyć do obsługi zleceń w terenie: zapisywania statusów, zdjęć, podpisów i lokalizacji. Backend Laravel synchronizuje dane z panelem firmy.",
       "sections": [
         {
           "title": "Kiedy telefon, a nie tylko panel",
@@ -245,16 +277,24 @@
           "a": "Konto deweloperskie, podpis, polityki. Możemy przeprowadzić, jeśli konto jest Wasze."
         }
       ],
-      "relatedArticles": ["aplikacja-dla-serwisu-terenowego", "aplikacja-pomoc-drogowa-laweta", "aplikacja-dla-firmy-sprzatajacej"],
-      "relatedInspirations": ["fieldService", "delivery", "warehousemobile"]
+      "relatedArticles": [
+        "aplikacja-dla-serwisu-terenowego",
+        "aplikacja-pomoc-drogowa-laweta",
+        "aplikacja-dla-firmy-sprzatajacej"
+      ],
+      "relatedInspirations": [
+        "fieldService",
+        "delivery",
+        "warehousemobile"
+      ]
     },
     "en": {
       "navLabel": "Android apps",
       "seoTitle": "Android apps for companies | GESOFT",
       "h1": "Android applications for companies",
-      "description": "Native Android apps (Kotlin) with a Laravel backend: field service, warehouse, transport, push. Quote in 24 hours.",
+      "description": "An Android app can support field work by recording job statuses, photos, signatures and locations.",
       "keywords": "Android apps for companies, custom mobile app, Kotlin, Laravel API, GESOFT",
-      "lead": "A phone does not replace a process. The Android app captures status, photo, signature and location. The Laravel server keeps the source of truth.",
+      "lead": "An Android app can support field work by recording job statuses, photos, signatures and locations. A Laravel backend synchronises the data with the business panel.",
       "sections": [
         {
           "title": "When a phone beats a desktop panel",
@@ -289,8 +329,16 @@
           "a": "Developer account, signing, policies. We can walk it through if the account is yours."
         }
       ],
-      "relatedArticles": ["aplikacja-dla-serwisu-terenowego", "aplikacja-pomoc-drogowa-laweta", "aplikacja-dla-firmy-sprzatajacej"],
-      "relatedInspirations": ["fieldService", "delivery", "warehousemobile"]
+      "relatedArticles": [
+        "aplikacja-dla-serwisu-terenowego",
+        "aplikacja-pomoc-drogowa-laweta",
+        "aplikacja-dla-firmy-sprzatajacej"
+      ],
+      "relatedInspirations": [
+        "fieldService",
+        "delivery",
+        "warehousemobile"
+      ]
     }
   },
   "laravel-vue": {
@@ -298,9 +346,9 @@
       "navLabel": "Laravel i Vue.js",
       "seoTitle": "Software house Laravel i Vue.js | GESOFT",
       "h1": "Aplikacje Laravel i Vue.js",
-      "description": "Software house Laravel: panele, API, uprawnienia, kolejki, Vue.js na froncie. Bezpieczeństwo, utrzymanie, kod do przekazania.",
+      "description": "W Laravel budujemy API, uprawnienia, kolejki i logikę aplikacji.",
       "keywords": "software house Laravel, Laravel Vue, aplikacje Laravel, GESOFT",
-      "lead": "Laravel i Vue.js to nasz codzienny stack, nie eksperyment na zleceniu. Panele, API, kolejki, role — rzeczy, które da się utrzymać po wdrożeniu.",
+      "lead": "W Laravel budujemy API, uprawnienia, kolejki i logikę aplikacji. Vue.js odpowiada za formularze, widoki danych i obsługę panelu w przeglądarce.",
       "sections": [
         {
           "title": "Dlaczego ten stack",
@@ -335,16 +383,24 @@
           "a": "Nie jako system firmowy. Strona-wizytówka to inna rozmowa niż panel z rolami i kolejkami."
         }
       ],
-      "relatedArticles": ["dlaczego-laravel-na-aplikacje-biznesowe", "bezpieczenstwo-aplikacji-laravel", "laravel-vue-crm-panele"],
-      "relatedInspirations": ["crm", "projectMgmt", "helpdesk"]
+      "relatedArticles": [
+        "dlaczego-laravel-na-aplikacje-biznesowe",
+        "bezpieczenstwo-aplikacji-laravel",
+        "laravel-vue-crm-panele"
+      ],
+      "relatedInspirations": [
+        "crm",
+        "projectMgmt",
+        "helpdesk"
+      ]
     },
     "en": {
       "navLabel": "Laravel and Vue.js",
       "seoTitle": "Laravel and Vue.js software house | GESOFT",
       "h1": "Laravel and Vue.js applications",
-      "description": "Laravel software house: admin panels, APIs, roles, queues, Vue.js on the front. Security, maintenance, code you can hand over.",
+      "description": "We use Laravel for APIs, permissions, queues and application logic.",
       "keywords": "Laravel software house, Laravel Vue, Laravel apps, GESOFT",
-      "lead": "Laravel and Vue.js are the stack we use every day, not an experiment on your job. Panels, APIs, queues, roles — things you can maintain after launch.",
+      "lead": "We use Laravel for APIs, permissions, queues and application logic. Vue.js handles forms, data views and the browser interface.",
       "sections": [
         {
           "title": "Why this stack",
@@ -379,8 +435,16 @@
           "a": "Not as company software. A brochure site is a different conversation from roles and queues."
         }
       ],
-      "relatedArticles": ["dlaczego-laravel-na-aplikacje-biznesowe", "bezpieczenstwo-aplikacji-laravel", "laravel-vue-crm-panele"],
-      "relatedInspirations": ["crm", "projectMgmt", "helpdesk"]
+      "relatedArticles": [
+        "dlaczego-laravel-na-aplikacje-biznesowe",
+        "bezpieczenstwo-aplikacji-laravel",
+        "laravel-vue-crm-panele"
+      ],
+      "relatedInspirations": [
+        "crm",
+        "projectMgmt",
+        "helpdesk"
+      ]
     }
   },
   "integracje-api": {
@@ -388,9 +452,9 @@
       "navLabel": "Integracje API",
       "seoTitle": "Integracje API i systemów dla firm | GESOFT",
       "h1": "Integracje API dla firm",
-      "description": "Łączymy systemy firmy: KSeF, płatności, kurierzy, ERP, SMS, magazyn. REST, webhooki, kolejki Laravel. Wycena w 24 godziny.",
+      "description": "Łączymy systemy, aby dane o zamówieniach, fakturach i rezerwacjach trafiały do właściwego miejsca automatycznie.",
       "keywords": "integracje API, integracje systemów, KSeF, REST API, GESOFT",
-      "lead": "Integracja ma sprawić, że faktura, paczka albo rezerwacja nie wymaga drugiego wklepywania. Nie rysujemy „szyny ESB”. Spinamy konkretne API, które już macie albo musicie mieć.",
+      "lead": "Łączymy systemy, aby dane o zamówieniach, fakturach i rezerwacjach trafiały do właściwego miejsca automatycznie. Zakres integracji zależy od dostępnych API i zasad wymiany danych.",
       "sections": [
         {
           "title": "Co najczęściej spinamy",
@@ -425,16 +489,24 @@
           "a": "Webhook, gdy dostawca go ma i da się zweryfikować. Inaczej kolejka i odpytywanie, z limitem, żeby nie zabić API."
         }
       ],
-      "relatedArticles": ["ksef-obowiazkowy-w-aplikacji-firmowej", "panel-b2b-dla-hurtowni", "wlasny-system-zamowien-online-restauracja"],
-      "relatedInspirations": ["invoicing", "wholesale", "transport"]
+      "relatedArticles": [
+        "ksef-obowiazkowy-w-aplikacji-firmowej",
+        "panel-b2b-dla-hurtowni",
+        "wlasny-system-zamowien-online-restauracja"
+      ],
+      "relatedInspirations": [
+        "invoicing",
+        "wholesale",
+        "transport"
+      ]
     },
     "en": {
       "navLabel": "API integrations",
       "seoTitle": "API and system integrations for companies | GESOFT",
       "h1": "API integrations for companies",
-      "description": "We connect company systems: KSeF, payments, couriers, ERP, SMS, warehouse. REST, webhooks, Laravel queues. Quote in 24 hours.",
+      "description": "We connect systems so orders, invoices and bookings reach the right place automatically.",
       "keywords": "API integrations, system integration, KSeF, REST API, GESOFT",
-      "lead": "An integration should stop a second round of typing for an invoice, parcel or booking. We do not draw an ESB slide. We wire the APIs you already have or must have.",
+      "lead": "We connect systems so orders, invoices and bookings reach the right place automatically. The integration scope depends on the available APIs and data exchange rules.",
       "sections": [
         {
           "title": "What we usually connect",
@@ -469,8 +541,16 @@
           "a": "Webhook when the vendor has one we can verify. Otherwise a queued poll with a limit so we do not kill their API."
         }
       ],
-      "relatedArticles": ["ksef-obowiazkowy-w-aplikacji-firmowej", "panel-b2b-dla-hurtowni", "wlasny-system-zamowien-online-restauracja"],
-      "relatedInspirations": ["invoicing", "wholesale", "transport"]
+      "relatedArticles": [
+        "ksef-obowiazkowy-w-aplikacji-firmowej",
+        "panel-b2b-dla-hurtowni",
+        "wlasny-system-zamowien-online-restauracja"
+      ],
+      "relatedInspirations": [
+        "invoicing",
+        "wholesale",
+        "transport"
+      ]
     }
   },
   "systemy-b2b": {
@@ -478,9 +558,9 @@
       "navLabel": "Systemy B2B i CRM",
       "seoTitle": "Systemy B2B i CRM na zamówienie | GESOFT",
       "h1": "Platformy B2B i CRM na zamówienie",
-      "description": "Panele B2B, CRM i obieg zamówień pod Wasz cennik i role. Laravel, Vue.js. Wycena w 24 godziny.",
+      "description": "Panel B2B może uwzględniać indywidualne cenniki, rabaty, magazyny i uprawnienia klientów.",
       "keywords": "system B2B na zamówienie, CRM na zamówienie, panel B2B, GESOFT",
-      "lead": "CRM z pudełka kończy się na Waszych rabatach, wielu magazynach albo obiegu, którego handlowiec nie kliknie. Wtedy panel B2B ma odzwierciedlać cennik i uprawnienia, a nie odwrotnie.",
+      "lead": "Panel B2B może uwzględniać indywidualne cenniki, rabaty, magazyny i uprawnienia klientów. CRM porządkuje kontakty, historię współpracy i zadania handlowców.",
       "sections": [
         {
           "title": "Co zwykle jest w takim systemie",
@@ -515,16 +595,24 @@
           "a": "Jeśli pracuje w terenie — tak, jako Android plus ten sam backend. Nie jako osobny system."
         }
       ],
-      "relatedArticles": ["panel-b2b-dla-hurtowni", "crm-dla-kancelarii-prawnej", "crm-nieruchomosci-dla-dewelopera"],
-      "relatedInspirations": ["wholesale", "crm", "inventory"]
+      "relatedArticles": [
+        "panel-b2b-dla-hurtowni",
+        "crm-dla-kancelarii-prawnej",
+        "crm-nieruchomosci-dla-dewelopera"
+      ],
+      "relatedInspirations": [
+        "wholesale",
+        "crm",
+        "inventory"
+      ]
     },
     "en": {
       "navLabel": "B2B and CRM",
       "seoTitle": "Custom B2B platforms and CRM | GESOFT",
       "h1": "Custom B2B platforms and CRM",
-      "description": "B2B portals, CRM and order flow around your price lists and roles. Laravel, Vue.js. Quote in 24 hours.",
+      "description": "A B2B panel can support customer-specific prices, discounts, warehouses and permissions.",
       "keywords": "custom B2B system, custom CRM, B2B portal, GESOFT",
-      "lead": "Boxed CRM dies on your discounts, extra warehouses or a flow sales will not click. A B2B panel should follow the price list and permissions, not the other way around.",
+      "lead": "A B2B panel can support customer-specific prices, discounts, warehouses and permissions. CRM organises contacts, customer history and sales tasks.",
       "sections": [
         {
           "title": "What usually sits in the system",
@@ -559,8 +647,16 @@
           "a": "If they work in the field — yes, Android on the same backend. Not a second system."
         }
       ],
-      "relatedArticles": ["panel-b2b-dla-hurtowni", "crm-dla-kancelarii-prawnej", "crm-nieruchomosci-dla-dewelopera"],
-      "relatedInspirations": ["wholesale", "crm", "inventory"]
+      "relatedArticles": [
+        "panel-b2b-dla-hurtowni",
+        "crm-dla-kancelarii-prawnej",
+        "crm-nieruchomosci-dla-dewelopera"
+      ],
+      "relatedInspirations": [
+        "wholesale",
+        "crm",
+        "inventory"
+      ]
     }
   },
   "strony-internetowe": {
@@ -568,9 +664,9 @@
       "navLabel": "Strony internetowe",
       "seoTitle": "Strony internetowe dla firm | GESOFT",
       "h1": "Strony internetowe dla firm",
-      "description": "Strony firmowe z CMS, SEO i formularzem. Laravel, nie motyw z katalogu. Wycena od 2 500 zł netto, w 24 godziny.",
+      "description": "Tworzymy strony firmowe z ofertą, formularzem kontaktowym i panelem do edycji treści.",
       "keywords": "strony internetowe dla firm, strona firmowa, CMS, SEO, GESOFT",
-      "lead": "Strona firmowa ma dać się znaleźć, dać się edytować i nie udawać aplikacji, której nie ma. Wizytówka Google nie zastąpi własnego adresu, gdy chcecie oferty, bloga albo rezerwacji.",
+      "lead": "Tworzymy strony firmowe z ofertą, formularzem kontaktowym i panelem do edycji treści. Zakres może obejmować blog, wersje językowe lub połączenie z systemem rezerwacji.",
       "sections": [
         {
           "title": "Co jest w stronie, a co już jest systemem",
@@ -605,16 +701,24 @@
           "a": "Wy, z panelu. Szkolenie krótkie, na tym co naprawdę klikacie, nie na 40 modułach."
         }
       ],
-      "relatedArticles": ["google-wizytowka-czy-strona-internetowa", "sklep-internetowy-dla-lokalnego-biznesu", "wordpress-vs-laravel"],
-      "relatedInspirations": ["corporate", "clinicweb", "lawweb"]
+      "relatedArticles": [
+        "google-wizytowka-czy-strona-internetowa",
+        "sklep-internetowy-dla-lokalnego-biznesu",
+        "wordpress-vs-laravel"
+      ],
+      "relatedInspirations": [
+        "corporate",
+        "clinicweb",
+        "lawweb"
+      ]
     },
     "en": {
       "navLabel": "Websites",
       "seoTitle": "Company websites | GESOFT",
       "h1": "Websites for companies",
-      "description": "Company sites with CMS, SEO and a contact form. Laravel, not a catalogue theme. From PLN 2,500 net, quote in 24 hours.",
+      "description": "We build business websites with service pages, contact forms and a content editor.",
       "keywords": "company websites, business website, CMS, SEO, GESOFT",
-      "lead": "A company website should be findable, editable and honest about not being an app. A Google Business Profile does not replace your own domain when you need an offer, a blog or bookings.",
+      "lead": "We build business websites with service pages, contact forms and a content editor. The scope can include a blog, language versions or booking integration.",
       "sections": [
         {
           "title": "Where a website ends and a system starts",
@@ -649,8 +753,16 @@
           "a": "You, from the panel. A short walkthrough of what you actually click, not 40 modules."
         }
       ],
-      "relatedArticles": ["google-wizytowka-czy-strona-internetowa", "sklep-internetowy-dla-lokalnego-biznesu", "wordpress-vs-laravel"],
-      "relatedInspirations": ["corporate", "clinicweb", "lawweb"]
+      "relatedArticles": [
+        "google-wizytowka-czy-strona-internetowa",
+        "sklep-internetowy-dla-lokalnego-biznesu",
+        "wordpress-vs-laravel"
+      ],
+      "relatedInspirations": [
+        "corporate",
+        "clinicweb",
+        "lawweb"
+      ]
     }
   }
 }

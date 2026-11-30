@@ -1,23 +1,26 @@
 <template>
   <nav
-    class="fixed top-0 left-0 right-0 z-50 transition-transform duration-200 ease-out"
+    class="gx-nav fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-out"
     role="navigation"
     aria-label="Nawigacja główna"
     :class="[
       isHidden ? '-translate-y-full lg:translate-y-0' : 'translate-y-0',
-      isScrolled ? 'bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-200' : 'bg-white border-b border-gray-100'
+      isScrolled || isMobileMenuOpen
+        ? 'bg-[#07080f]/85 backdrop-blur-xl border-b border-white/10 shadow-[0_10px_40px_-20px_rgba(0,0,0,.8)]'
+        : 'bg-[#07080f]/40 backdrop-blur-md border-b border-white/5'
     ]"
   >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between py-1.5 sm:py-2">
-        <router-link to="/" class="flex items-center">
+      <div class="flex items-center justify-between py-3 sm:py-3.5">
+        <router-link to="/" class="flex items-center gap-3" aria-label="GESOFT - Strony i aplikacje webowe">
           <img
-            src="/logo.png"
-            alt="GESOFT - Strony i aplikacje webowe"
-            class="h-10 sm:h-11 lg:h-12 w-auto"
-            width="240"
-            height="48"
+            src="/logo-icon.png"
+            alt=""
+            class="h-9 w-auto drop-shadow-[0_0_14px_rgba(255,61,46,.55)]"
+            width="34"
+            height="36"
           />
+          <span class="gx-wordmark text-[21px]">GESOFT</span>
         </router-link>
 
         <!-- Desktop Navigation -->
@@ -26,8 +29,8 @@
             v-for="link in navLinks"
             :key="link.path"
             :to="link.path"
-            class="text-gray-700 hover:text-brand-600 transition-colors duration-200 font-medium"
-            :class="{ 'text-brand-600': isActive(link.path) }"
+            class="gx-nav-a"
+            :class="{ 'is-active': isActive(link.path) }"
           >
             {{ $t(link.i18nKey) }}
           </router-link>
@@ -36,7 +39,7 @@
           <div class="relative">
             <button
               @click="isLangMenuOpen = !isLangMenuOpen"
-              class="flex items-center space-x-1 text-gray-700 hover:text-brand-600 transition-colors duration-200 font-medium"
+              class="flex items-center space-x-1 text-[#c9cde0] hover:text-white transition-colors duration-200 font-medium"
             >
               <span>{{ currentLocale === 'pl' ? 'PL' : 'EN' }}</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -51,19 +54,19 @@
             >
               <div
                 v-if="isLangMenuOpen"
-                class="absolute right-0 mt-2 w-28 bg-white border border-gray-200 rounded-md shadow-md overflow-hidden"
+                class="absolute right-0 mt-3 w-32 bg-[#11121f]/95 backdrop-blur-xl border border-white/10 rounded-xl shadow-2xl overflow-hidden"
               >
                 <button
                   @click="changeLocale('pl')"
-                  class="w-full px-4 py-2 text-left text-gray-700 hover:bg-gray-50 hover:text-brand-600 transition-colors"
-                  :class="{ 'text-brand-600 bg-gray-50': currentLocale === 'pl' }"
+                  class="w-full px-4 py-2.5 text-left text-[#c9cde0] hover:bg-white/5 hover:text-white transition-colors"
+                  :class="{ '!text-white bg-white/10': currentLocale === 'pl' }"
                 >
                   Polski
                 </button>
                 <button
                   @click="changeLocale('en')"
-                  class="w-full px-4 py-2 text-left text-gray-700 hover:bg-gray-50 hover:text-brand-600 transition-colors"
-                  :class="{ 'text-brand-600 bg-gray-50': currentLocale === 'en' }"
+                  class="w-full px-4 py-2.5 text-left text-[#c9cde0] hover:bg-white/5 hover:text-white transition-colors"
+                  :class="{ '!text-white bg-white/10': currentLocale === 'en' }"
                 >
                   English
                 </button>
@@ -71,7 +74,7 @@
             </transition>
           </div>
 
-          <router-link to="/kontakt" class="btn-primary">
+          <router-link to="/kontakt" class="gx-btn !min-h-[44px] !px-5 text-[15px]">
             {{ $t('nav.contact') }}
           </router-link>
         </div>
@@ -79,7 +82,7 @@
         <!-- Mobile Menu Button -->
         <button
           @click="isMobileMenuOpen = !isMobileMenuOpen"
-          class="lg:hidden p-1.5 -mr-1.5 text-gray-700 hover:text-brand-600"
+          class="lg:hidden p-2.5 -mr-2.5 text-white hover:text-[#ff8a7f]"
           :aria-expanded="isMobileMenuOpen"
           aria-controls="mobile-menu"
           aria-label="Otwórz menu nawigacji"
@@ -101,14 +104,14 @@
       enter-from-class="opacity-0 -translate-y-2"
       leave-to-class="opacity-0 -translate-y-2"
     >
-      <div v-if="isMobileMenuOpen" id="mobile-menu" class="lg:hidden bg-white border-t border-gray-200">
+      <div v-if="isMobileMenuOpen" id="mobile-menu" class="lg:hidden border-t border-white/10">
         <div class="px-4 py-4 space-y-2">
           <router-link
             v-for="link in navLinks"
             :key="link.path"
             :to="link.path"
-            class="block px-4 py-2 text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md transition-colors"
-            :class="{ 'text-brand-600 bg-gray-50': isActive(link.path) }"
+            class="block px-4 py-2.5 text-[#c9cde0] hover:text-white hover:bg-white/5 rounded-lg transition-colors"
+            :class="{ '!text-white bg-white/10': isActive(link.path) }"
             @click="isMobileMenuOpen = false"
           >
             {{ $t(link.i18nKey) }}
@@ -118,15 +121,15 @@
           <div class="flex px-4 py-2 space-x-2">
             <button
               @click="changeLocale('pl'); isMobileMenuOpen = false"
-              class="px-3 py-1 rounded text-sm transition-colors"
-              :class="currentLocale === 'pl' ? 'bg-brand-600 text-white' : 'bg-gray-100 text-gray-700 hover:text-brand-600'"
+              class="px-4 py-2 rounded-lg text-sm transition-colors"
+              :class="currentLocale === 'pl' ? 'bg-gradient-to-r from-[#ff3d2e] to-[#7b5cff] text-white' : 'bg-white/10 text-[#c9cde0] hover:text-white'"
             >
               PL
             </button>
             <button
               @click="changeLocale('en'); isMobileMenuOpen = false"
-              class="px-3 py-1 rounded text-sm transition-colors"
-              :class="currentLocale === 'en' ? 'bg-brand-600 text-white' : 'bg-gray-100 text-gray-700 hover:text-brand-600'"
+              class="px-4 py-2 rounded-lg text-sm transition-colors"
+              :class="currentLocale === 'en' ? 'bg-gradient-to-r from-[#ff3d2e] to-[#7b5cff] text-white' : 'bg-white/10 text-[#c9cde0] hover:text-white'"
             >
               EN
             </button>
@@ -134,7 +137,7 @@
 
           <router-link
             to="/kontakt"
-            class="block btn-primary text-center"
+            class="gx-btn w-full"
             @click="isMobileMenuOpen = false"
           >
             {{ $t('nav.contact') }}
@@ -168,7 +171,7 @@ const navLinks = [
   { i18nKey: 'nav.services', path: '/uslugi' },
   { i18nKey: 'nav.technologies', path: '/technologie' },
   { i18nKey: 'nav.portfolio', path: '/portfolio' },
-  { i18nKey: 'nav.articles', path: '/artykuly' },
+  { i18nKey: 'nav.apps', path: '/aplikacje' },
 ]
 
 const isActive = (path) => {

@@ -4,6 +4,9 @@ import App from './App.vue'
 import router from './router'
 import i18n from './i18n'
 import './assets/main.css'
+// Loaded separately so Tailwind's @apply in main.css never copies these remap rules into component classes
+import './assets/theme-dark.css'
+import './assets/portfolio-fx.css'
 
 const app = createApp(App)
 

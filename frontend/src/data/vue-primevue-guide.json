@@ -1,0 +1,681 @@
+{
+  "slug": "vue-primevue",
+  "category": "Technologie",
+  "label": "Vue.js i PrimeVue",
+  "eyebrow": "WIEDZA TECHNICZNA · VUE.JS I PRIMEVUE",
+  "title": "Vue.js i PrimeVue w aplikacjach dla firm",
+  "seoTitle": "Vue.js i PrimeVue w aplikacjach dla firm | GESOFT",
+  "description": "Dlaczego wybieramy Vue.js i PrimeVue. Prosto o formularzach, tabelach, szybkości aplikacji i różnicach między popularnymi narzędziami do budowy stron.",
+  "lead": "Vue.js i PrimeVue pomagają nam tworzyć wygodne aplikacje do obsługi klientów, zamówień i rezerwacji. Wyjaśniamy, co dają w codziennej pracy i dlaczego wybieramy je do firmowych paneli.",
+  "updated": "2026-11-05",
+  "updatedLabel": "5 listopada 2026",
+  "version": "Na podstawie dokumentacji Vue 3 i PrimeVue",
+  "sections": [
+    {
+      "id": "zastosowania",
+      "title": "Dlaczego wybieramy Vue.js",
+      "paragraphs": [
+        "Vue.js pomaga nam tworzyć strony i aplikacje, które wygodnie reagują na działania użytkownika. Po zmianie ilości produktu od razu widać nowe podsumowanie, a po wybraniu filtra pojawia się odpowiednia lista. Programista opisuje te zależności, dzięki czemu łatwiej utrzymać spójne zachowanie wielu ekranów.",
+        "Wybieramy Vue między innymi do paneli obsługi klientów, zamówień i rezerwacji. Możemy zacząć od jednej funkcji w istniejącym serwisie i stopniowo rozwijać kolejne części. Ma to sens szczególnie wtedy, gdy firma chce usprawniać pracę etapami. W tym artykule wyjaśniamy możliwości Vue 3 oraz PrimeVue na podstawie dokumentacji sprawdzonej 5 listopada 2026 r. Pokazujemy, jak te narzędzia mogą pomóc w codziennej obsłudze aplikacji."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Dlaczego wybieramy Vue.js",
+          "url": "https://vuejs.org/guide/introduction.html"
+        }
+      ]
+    },
+    {
+      "id": "komponenty",
+      "title": "Podział strony na wspólne elementy",
+      "paragraphs": [
+        "Strona aplikacji składa się z mniejszych części: wyszukiwarki, tabeli, przycisków i formularzy. W Vue takie części nazywamy komponentami. Możemy przygotować je raz i używać w wielu miejscach. Podobne formularze działają wtedy według tych samych zasad, a wygląd przycisku można poprawić wspólnie dla całej aplikacji.",
+        "To ułatwia rozwój większego panelu. Ekran klienta może korzystać z tych samych pól i komunikatów co ekran zamówienia. Zespół ma również porządek w plikach projektu i łatwiej odnajduje właściwy fragment. Podział dobieramy do potrzeb: każdy element powinien mieć czytelne zadanie. Dzięki temu późniejsza zmiana jednej funkcji jest prostsza do wykonania i sprawdzenia."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Podział strony na wspólne elementy",
+          "url": "https://vuejs.org/guide/scaling-up/sfc.html"
+        }
+      ],
+      "visual": "architecture"
+    },
+    {
+      "id": "reaktywnosc",
+      "title": "Automatyczne odświeżanie informacji",
+      "paragraphs": [
+        "Użytkownik oczekuje, że ekran pokaże skutki jego działania od razu. Vue pomaga powiązać wyświetlane informacje z danymi aplikacji. Zmiana liczby sztuk może zaktualizować kwotę, a wybór innej firmy listę dostępnych dokumentów. Ten sposób działania nosi nazwę reaktywności.",
+        "W praktyce zmniejsza to liczbę miejsc, w których trzeba osobno dopisywać każdą zmianę widoku. Ważne jest jednak uporządkowanie danych. Formularz powinien wiedzieć, co zostało już zapisane, a co jest dopiero wpisywane. Wtedy przycisk „Anuluj” może przywrócić wcześniejszą treść. Projektujemy takie zachowanie świadomie, szczególnie gdy tę samą informację pokazuje kilka części aplikacji."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Automatyczne odświeżanie informacji",
+          "url": "https://vuejs.org/guide/essentials/reactivity-fundamentals.html"
+        }
+      ]
+    },
+    {
+      "id": "computed",
+      "title": "Czytelne podsumowania i wyliczenia",
+      "paragraphs": [
+        "Wiele wartości na ekranie wynika z innych danych. Łączna cena zależy od pozycji zamówienia, a liczba znalezionych klientów od wybranego filtra. Vue pozwala zapisać, jak powstaje taki wynik, i odświeżać go po zmianie potrzebnych informacji. Dzięki temu użytkownik widzi aktualne podsumowanie podczas pracy.",
+        "Programista może zebrać takie obliczenie w jednym miejscu. Ułatwia to poprawki i ogranicza ryzyko, że dwa ekrany pokażą różne wyniki tego samego działania. Dla kwot ustalamy również zasady podatków i zaokrąglania. Podgląd w przeglądarce pomaga przy wprowadzaniu danych, a serwer potwierdza ostateczne rozliczenie. Tak łączymy wygodę użytkownika z zasadami obowiązującymi w firmie."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Czytelne podsumowania i wyliczenia",
+          "url": "https://vuejs.org/guide/essentials/computed.html"
+        }
+      ],
+      "code": {
+        "title": "Obliczenie kwoty zamówienia",
+        "text": "import { ref, computed } from 'vue'\n\nconst lines = ref([\n  { quantity: 2, unitPriceInGrosz: 12500 }\n])\n\nconst totalInGrosz = computed(() =>\n  lines.value.reduce((sum, line) =>\n    sum + line.quantity * line.unitPriceInGrosz, 0)\n)",
+        "note": "Przykład liczy kwoty w groszach. W prawdziwym zamówieniu uwzględniamy też podatki, rabaty i zasady zaokrąglania. Wynik potwierdza serwer."
+      }
+    },
+    {
+      "id": "watchers",
+      "title": "Wyniki pasujące do aktualnego wyszukiwania",
+      "paragraphs": [
+        "Gdy użytkownik zmienia filtr lub wpisuje nazwisko, aplikacja może pobrać nowe wyniki. Vue pozwala powiązać taką czynność ze zmianą wybranej informacji. Dzięki temu lista reaguje na to, co użytkownik właśnie robi, a ekran pozostaje czytelny podczas oczekiwania.",
+        "Trzeba również zadbać o kolejność odpowiedzi. Wynik starszego wyszukiwania może wrócić później niż nowszy. Aplikacja powinna wtedy zachować dane pasujące do aktualnego wpisu. Sprawdzamy też, które zmiany rzeczywiście wymagają połączenia z serwerem. Dobrze przygotowane wyszukiwanie ogranicza zbędne pobieranie danych i pomaga uniknąć sytuacji, w której użytkownik widzi listę dotyczącą poprzedniego wyboru."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Wyniki pasujące do aktualnego wyszukiwania",
+          "url": "https://vuejs.org/guide/essentials/watchers.html"
+        }
+      ]
+    },
+    {
+      "id": "kontrakty",
+      "title": "Przewidywalne zapisywanie formularzy",
+      "paragraphs": [
+        "Formularz potrzebuje informacji do wyświetlenia i sposobu przekazania zmiany po kliknięciu „Zapisz”. Vue pomaga określić te zasady dla każdego elementu strony. Dzięki temu wiadomo, skąd pochodzą dane i która część aplikacji odpowiada za ich wysłanie do serwera.",
+        "Ten sam formularz klienta może działać w osobnym widoku i w małym oknie otwieranym nad listą. W obu miejscach użytkownik otrzymuje podobne zachowanie. Przy projektowaniu oddzielamy wpisywaną wersję od już zapisanego wpisu. Pozwala to spokojnie anulować edycję, pokazać błąd i ponowić próbę. Jasny podział odpowiedzialności ułatwia też sprawdzanie, dlaczego zapis zakończył się konkretnym wynikiem."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Przewidywalne zapisywanie formularzy",
+          "url": "https://vuejs.org/guide/components/props.html"
+        },
+        {
+          "title": "Vue.js — Przewidywalne zapisywanie formularzy",
+          "url": "https://vuejs.org/guide/components/events.html"
+        }
+      ],
+      "code": {
+        "title": "Przekazanie informacji o zapisie",
+        "text": "<script setup lang=\"ts\">\nconst emit = defineEmits<{\n  save: [payload: { name: string }]\n}>()\n\nfunction submit(name: string) {\n  emit('save', { name: name.trim() })\n}\n</script>",
+        "note": "Fragment pokazuje, jak formularz przekazuje wpisane imię do części odpowiedzialnej za dalszy zapis."
+      }
+    },
+    {
+      "id": "slots",
+      "title": "Dopasowanie wspólnego wyglądu do różnych ekranów",
+      "paragraphs": [
+        "Kilka ekranów może potrzebować podobnej karty lub okna, ale innej zawartości. Vue pozwala przygotować wspólny układ i zostawić w nim miejsce na potrzebne informacje. Programiści nazywają takie miejsca slotami. Dzięki nim lista, nagłówek i przyciski mogą zachować spójny wygląd w różnych częściach aplikacji.",
+        "Przykładowo karta klienta pokaże dane kontaktowe, a karta zamówienia produkty i status. Wspólna podstawa ułatwia późniejszą poprawkę odstępów lub sposobu zamykania okna. Zakres dostosowania powinien być czytelny dla zespołu. Przy dużych różnicach wygodniej bywa przygotować osobny element. Ważne, aby podobne czynności były przedstawiane użytkownikowi w podobny sposób."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Dopasowanie wspólnego wyglądu do różnych ekranów",
+          "url": "https://vuejs.org/guide/components/slots.html"
+        }
+      ]
+    },
+    {
+      "id": "composables",
+      "title": "Mniej powtarzalnej pracy przy kolejnych ekranach",
+      "paragraphs": [
+        "W aplikacji wiele list korzysta z podobnych zasad: pobierania danych, przechodzenia między stronami i pokazania błędu. Vue pozwala zebrać taką logikę w funkcji używanej w kilku miejscach. W dokumentacji takie funkcje nazywają się composables. Pomagają utrzymać zgodne zachowanie podobnych funkcji programu.",
+        "Jeśli poprawiamy sposób ponowienia połączenia, zmiana może objąć wszystkie listy korzystające z tego samego rozwiązania. Poszczególne ekrany nadal pokazują własne dane i przyciski. Trzeba przy tym rozróżnić informacje wspólne od tych, które należą tylko do jednego formularza. Dzięki temu dwa otwarte widoki mogą działać niezależnie, a użytkownik zachowuje kontrolę nad tym, co właśnie edytuje."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Mniej powtarzalnej pracy przy kolejnych ekranach",
+          "url": "https://vuejs.org/guide/reusability/composables.html"
+        }
+      ]
+    },
+    {
+      "id": "cykl-zycia",
+      "title": "Porządek po zamknięciu ekranu",
+      "paragraphs": [
+        "Niektóre widoki regularnie odświeżają dane, pokazują mapę albo utrzymują połączenie z serwerem. Vue pozwala wskazać, co ma uruchomić się po wejściu na ekran i co powinno zakończyć działanie po jego opuszczeniu. To ważne w panelu, który pracownik ma otwarty przez wiele godzin.",
+        "Po zamknięciu nieużywanego widoku aplikacja powinna zwolnić związane z nim zasoby i zakończyć zbędne odświeżanie. Wspólne połączenie wykorzystywane przez inne ekrany wymaga z kolei zachowania. Ustalamy więc, która część programu odpowiada za każdą z tych czynności. Taki porządek pomaga utrzymać sprawne działanie przeglądarki i ogranicza niepotrzebne pobieranie danych podczas dłuższej pracy."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Porządek po zamknięciu ekranu",
+          "url": "https://vuejs.org/guide/essentials/lifecycle.html"
+        }
+      ]
+    },
+    {
+      "id": "router",
+      "title": "Wygodne przechodzenie między widokami",
+      "paragraphs": [
+        "Użytkownik powinien móc otworzyć zamówienie z linku, zapisać jego adres i wrócić do niego później. Vue Router pomaga przypisać widokom aplikacji czytelne adresy. Ułatwia też przechodzenie między listą, szczegółami i edycją, z zachowaniem ustalonej kolejności pracy.",
+        "W adresie można zachować wybrany filtr lub stronę wyników. Przydaje się to przy powrocie do listy i przekazywaniu odnośnika współpracownikowi. Dane poufne wymagają innego sposobu przechowywania. Sprawdzamy również odświeżenie strony pod konkretnym adresem, aby użytkownik ponownie trafił we właściwe miejsce. Dostęp do wyświetlanych danych potwierdza serwer zgodnie z uprawnieniami konta."
+      ],
+      "sources": [
+        {
+          "title": "Vue Router — Wygodne przechodzenie między widokami",
+          "url": "https://router.vuejs.org/guide/"
+        }
+      ]
+    },
+    {
+      "id": "pinia",
+      "title": "Wspólne informacje w kilku częściach aplikacji",
+      "paragraphs": [
+        "Imię zalogowanej osoby, wybrana firma i roboczy koszyk mogą być potrzebne na wielu ekranach. Pinia pomaga przechowywać takie wspólne informacje w uporządkowany sposób. Dzięki temu aplikacja ma jasno określone miejsce, w którym odczytuje te dane i wprowadza ich zmiany.",
+        "Ważny jest zakres współdzielenia. Stan pojedynczego otwartego okna zwykle może pozostać przy tym oknie, a zmiana firmy wymaga odświeżenia kilku modułów. Osobno projektujemy zachowanie danych po odświeżeniu strony i wylogowaniu. Czyszczenie informacji poprzedniego konta pomaga zachować właściwy dostęp. Pinia daje narzędzia do organizacji tego procesu, a zasady zapisu i połączenia z serwerem ustalamy dla konkretnego projektu."
+      ],
+      "sources": [
+        {
+          "title": "Pinia — Wspólne informacje w kilku częściach aplikacji",
+          "url": "https://pinia.vuejs.org/introduction.html"
+        }
+      ]
+    },
+    {
+      "id": "typescript",
+      "title": "Łatwiejsze wychwytywanie pomyłek w kodzie",
+      "paragraphs": [
+        "TypeScript pomaga opisać, jakich danych potrzebuje dany fragment programu. Można wskazać, że zamówienie ma numer, datę i listę pozycji, a przycisk zapisu przekazuje określony zestaw informacji. Narzędzia programisty potrafią wtedy wcześniej zauważyć część pomyłek i wskazać miejsce wymagające poprawki.",
+        "Jest to szczególnie przydatne, gdy zmianę trzeba wprowadzić w kilku modułach. Zespół łatwiej odnajduje ekrany korzystające ze zmienionej informacji. Dane rzeczywiście przesłane przez inne systemy nadal wymagają sprawdzenia. Dlatego łączymy kontrolę kodu z testami i obsługą błędnych odpowiedzi. Dla użytkownika korzyścią jest bardziej przewidywalny rozwój aplikacji i mniejsze ryzyko pomyłki po aktualizacji."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Łatwiejsze wychwytywanie pomyłek w kodzie",
+          "url": "https://vuejs.org/guide/typescript/overview.html"
+        }
+      ]
+    },
+    {
+      "id": "api",
+      "title": "Połączenie strony z danymi firmy",
+      "paragraphs": [
+        "Aplikacja w przeglądarce potrzebuje pobierać informacje i wysyłać zmiany do serwera. Służy do tego API, czyli ustalony sposób wymiany danych między programami. Vue może w ten sposób współpracować z Laravelem oraz innymi systemami. Uzgadniamy potrzebne pola, sposób logowania i komunikaty o błędach.",
+        "Na ekranie pokazujemy, kiedy trwa zapis i jak się zakończył. Użytkownik powinien zachować wpisaną treść po utracie połączenia i móc ponowić próbę. Ważna jest również ochrona przed podwójnym wykonaniem czynności po kilku kliknięciach. Formularz i serwer mają tu własne zadania. Dopracowanie takich szczegółów ogranicza pomyłki oraz niepewność, czy dokument został już przyjęty."
+      ],
+      "sources": [
+        {
+          "title": "MDN — Połączenie strony z danymi firmy",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"
+        }
+      ]
+    },
+    {
+      "id": "ssr",
+      "title": "Treść strony dostępna od pierwszego wejścia",
+      "paragraphs": [
+        "Sposób przygotowania strony dobieramy do jej przeznaczenia. Publiczny poradnik lub katalog powinien możliwie szybko pokazać swoją treść. W odpowiednim rozwiązaniu serwer może przygotować gotowy dokument, a Vue później dodaje obsługę przycisków i innych działań. To jedno z dostępnych podejść do tworzenia serwisu.",
+        "Zamknięty panel dla pracowników może mieć inne potrzeby niż strona przeznaczona dla wyszukiwarki. Wybór wpływa również na serwer i sposób pobierania danych. Narzędzia takie jak Nuxt pomagają organizować projekty korzystające z Vue. Przy publikacji sprawdzamy dodatkowo adresy, opisy stron i wyniki ich otwierania. Dzięki temu sposób działania aplikacji odpowiada temu, jak użytkownik ma do niej trafić i z niej korzystać."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Treść strony dostępna od pierwszego wejścia",
+          "url": "https://vuejs.org/guide/scaling-up/ssr.html"
+        }
+      ]
+    },
+    {
+      "id": "ladowanie-modulow",
+      "title": "Pobieranie potrzebnych funkcji we właściwym momencie",
+      "paragraphs": [
+        "Pracownik otwierający listę klientów może korzystać tylko z części dostępnych funkcji. Vue pozwala przygotować aplikację tak, aby wybrane fragmenty pobierały się dopiero wtedy, gdy użytkownik ich potrzebuje. Może to dotyczyć dużego edytora, rozbudowanego raportu lub rzadko używanego modułu.",
+        "Dzięki temu pierwsze wejście może wymagać pobrania mniejszej ilości kodu. Dokładny efekt zależy od budowy projektu i sprawdzamy go pomiarem. Podczas oczekiwania pokazujemy czytelny wskaźnik, a po błędzie możliwość ponowienia. Podział funkcji powinien wspierać płynną pracę. Zbyt wiele drobnych, zależnych pobrań może ją utrudnić, dlatego oceniamy całą drogę użytkownika do potrzebnego ekranu."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Pobieranie potrzebnych funkcji we właściwym momencie",
+          "url": "https://vuejs.org/guide/components/async.html"
+        }
+      ]
+    },
+    {
+      "id": "primevue",
+      "title": "Dlaczego wybieramy PrimeVue",
+      "paragraphs": [
+        "PrimeVue to zestaw gotowych elementów strony dla Vue: tabel, pól, okien i przycisków. Pomaga nam budować panel ze wspólnymi zasadami obsługi. Zamiast tworzyć każdy drobny element od początku, możemy skupić się na układzie pracy i informacjach potrzebnych użytkownikowi.",
+        "Korzyść jest szczególnie widoczna w aplikacji z wieloma podobnymi ekranami. Klienci, zamówienia i reklamacje mogą mieć zbliżony sposób wyszukiwania oraz zapisu. Użytkownik szybciej odnajduje się w kolejnym module, a poprawki wyglądu łatwiej wprowadzić wspólnie. Przy wyborze sprawdzamy potrzebne funkcje, sposób obsługi i warunki używania dodatków. Zakres projektu dopasowujemy do faktycznych potrzeb firmy."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Dlaczego wybieramy PrimeVue",
+          "url": "https://primevue.dev/"
+        }
+      ]
+    },
+    {
+      "id": "tabele",
+      "title": "Wygodne listy klientów i zamówień",
+      "paragraphs": [
+        "Tabela w panelu powinna pomagać szybko odnaleźć wpis, porównać informacje i wykonać właściwą czynność. PrimeVue dostarcza element o nazwie DataTable, który wspiera między innymi sortowanie, filtry i podział wyników na strony. Możemy dopasować sposób pokazania statusu, kwoty i przycisków przy każdym zamówieniu.",
+        "Duże zbiory można pobierać stronami, zgodnie z aktualnym wyborem użytkownika. Serwer nadal pilnuje widoczności danych i dozwolonych operacji. Osobno ustalamy zaznaczanie wielu pozycji: czy działanie obejmuje bieżącą stronę, czy wszystkie wyniki wyszukiwania. Czytelne określenie zakresu jest ważne szczególnie przy usuwaniu dokumentów i zbiorowej zmianie statusu."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Wygodne listy klientów i zamówień",
+          "url": "https://primevue.dev/datatable/"
+        }
+      ],
+      "code": {
+        "title": "Tabela zamówień",
+        "text": "<script setup>\nimport DataTable from 'primevue/datatable'\nimport Column from 'primevue/column'\n\ndefineProps({ orders: { type: Array, required: true } })\n</script>\n\n<template>\n  <DataTable :value=\"orders\" dataKey=\"id\" paginator :rows=\"20\">\n    <Column field=\"number\" header=\"Numer\" sortable />\n    <Column field=\"customerName\" header=\"Klient\" />\n  </DataTable>\n</template>",
+        "note": "Przykład korzysta z przekazanej listy zamówień. Połączenie z serwerem i pobieranie kolejnych stron wymagają osobnego przygotowania."
+      }
+    },
+    {
+      "id": "wirtualizacja",
+      "title": "Sprawne przewijanie długich list",
+      "paragraphs": [
+        "Przy bardzo długiej liście przeglądarka może mieć dużo pracy z przygotowaniem wszystkich wierszy. PrimeVue pozwala wyświetlać tylko część potrzebną w bieżącym miejscu przewijania oraz niewielki zapas. Ten sposób działania nazywa się wirtualizacją. Kolejne fragmenty pojawiają się podczas przesuwania listy.",
+        "Na ekranie może więc pracować kilkadziesiąt wierszy z dużo większego zbioru. Ilość informacji pobieranych z serwera ustalamy osobno. Ważne są też wielkość wiersza, zaznaczenie i obsługa klawiatury. Wykres poniżej pokazuje prosty rachunek liczby komórek tabeli. Pozwala zrozumieć, jak zmienia się ilość widocznych elementów, a sprawność rzeczywistej listy oceniamy na jej danych i funkcjach."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Sprawne przewijanie długich list",
+          "url": "https://primevue.dev/virtualscroller/"
+        }
+      ],
+      "visual": "virtualization"
+    },
+    {
+      "id": "formularze",
+      "title": "Formularze, które pomagają poprawnie wpisać dane",
+      "paragraphs": [
+        "PrimeVue oferuje narzędzia do porządkowania pól i komunikatów w formularzu. Możemy pokazać użytkownikowi, czego brakuje, które pole wymaga poprawki i kiedy trwa zapis. Dobrze przygotowany formularz pomaga wykonać czynność bez zgadywania, co aplikacja miała na myśli.",
+        "Wybór kontrahenta może na przykład zmienić dostępne adresy dostawy. Taka zależność powinna być widoczna, a wpisane dane zachowane zgodnie z ustalonymi zasadami. Po błędzie serwera lub przerwie w połączeniu użytkownik powinien móc poprawić formularz i spróbować ponownie. Sprawdzenie w przeglądarce ułatwia pracę, a serwer potwierdza poprawność danych i prawo do wykonania operacji."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Formularze, które pomagają poprawnie wpisać dane",
+          "url": "https://primevue.dev/forms/"
+        }
+      ]
+    },
+    {
+      "id": "motywy",
+      "title": "Wygląd dopasowany do firmy",
+      "paragraphs": [
+        "PrimeVue pozwala dopasować wygląd elementów do kolorów i stylu marki. Możemy ustalić wspólne ustawienia przycisków, pól, obramowań i komunikatów. Biblioteka nazywa je tokenami projektowymi. Są to po prostu nazwane wartości, dzięki którym podobne elementy zachowują spójny wygląd.",
+        "Zmiana wspólnego koloru może objąć wiele ekranów naraz. Sprawdzamy przy tym czytelność tekstu, wyróżnienie błędów i widoczność elementu wybranego klawiaturą. Jeśli projekt wymaga jasnego i ciemnego wyglądu, oba warianty potrzebują kontroli. Wspólne zasady ułatwiają rozwój aplikacji i pomagają zachować porządek także wtedy, gdy nowe funkcje powstają w różnym czasie."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Wygląd dopasowany do firmy",
+          "url": "https://primevue.dev/theming/styled/"
+        }
+      ],
+      "code": {
+        "title": "Ustawienie wspólnego wyglądu",
+        "text": "import { createApp } from 'vue'\nimport PrimeVue from 'primevue/config'\nimport Aura from '@primeuix/themes/aura'\nimport App from './App.vue'\n\ncreateApp(App)\n  .use(PrimeVue, { theme: { preset: Aura } })\n  .mount('#app')",
+        "note": "Fragment ustawia jeden z gotowych wyglądów. W projekcie używamy pasujących do siebie wersji potrzebnych pakietów."
+      }
+    },
+    {
+      "id": "unstyled",
+      "title": "Własny styl całej aplikacji",
+      "paragraphs": [
+        "Firma może mieć już ustalony wygląd swoich serwisów i potrzebować podobnego panelu. PrimeVue pozwala szerzej przejąć kontrolę nad wyglądem przy zachowaniu obsługi jego elementów. Ten tryb biblioteki nazywa się Unstyled. Może być przydatny, gdy dopasowanie do istniejącej marki jest ważną częścią projektu.",
+        "Większa swoboda oznacza też więcej pracy nad szczegółami. Trzeba przygotować pola aktywne i wyłączone, błędy, menu oraz zachowanie na telefonie. Dlatego ustalamy wspólne wzory i opisujemy ich użycie. Kolejne ekrany mogą wtedy korzystać ze sprawdzonej podstawy. Wybór gotowego motywu lub własnego stylu zależy od wymagań, dostępnego czasu i sposobu dalszego utrzymania aplikacji."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Własny styl całej aplikacji",
+          "url": "https://primevue.dev/theming/unstyled/"
+        }
+      ]
+    },
+    {
+      "id": "passthrough",
+      "title": "Dopasowanie gotowych elementów do projektu",
+      "paragraphs": [
+        "Gotowy element strony czasami wymaga dodatkowego oznaczenia lub ustawienia. Może to być pomoc dla testu, dodatkowy opis dla czytnika ekranu albo własna klasa wyglądu. PrimeVue udostępnia do tego mechanizm Pass Through. Pozwala przekazać takie ustawienia do wybranych części elementu.",
+        "Korzystamy przy tym z miejsc opisanych w dokumentacji używanej wersji. Zmiana powinna zachować działanie przycisków, klawiatury i komunikatów. Po dostosowaniu sprawdzamy więc czynność, którą użytkownik ma wykonać. Tak przygotowane rozszerzenie łatwiej utrzymać podczas aktualizacji. Zespół wie, dlaczego zostało dodane i które zachowanie aplikacji zależy od niego."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Dopasowanie gotowych elementów do projektu",
+          "url": "https://primevue.dev/passthrough/"
+        }
+      ]
+    },
+    {
+      "id": "dialogi",
+      "title": "Wygodna praca w dodatkowym oknie",
+      "paragraphs": [
+        "Dodanie notatki lub potwierdzenie zmiany można pokazać w małym oknie nad obecną stroną. Użytkownik zachowuje wtedy kontekst, w którym rozpoczął pracę. PrimeVue dostarcza elementy pomagające obsłużyć takie okna, ich otwieranie i zamykanie.",
+        "Ważne jest ustawienie miejsca pisania i działania klawiatury. Po otwarciu użytkownik powinien trafić do właściwego pola, a po zamknięciu wrócić do sensownego miejsca na stronie. Zapis i anulowanie muszą mieć czytelne skutki. Dłuższy proces może z kolei potrzebować osobnego ekranu z własnym adresem. Dobieramy sposób prezentacji do liczby danych i czasu potrzebnego na wykonanie czynności, z uwzględnieniem obsługi na telefonie."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Wygodna praca w dodatkowym oknie",
+          "url": "https://primevue.dev/dialog/"
+        }
+      ]
+    },
+    {
+      "id": "dostepnosc",
+      "title": "Wygodna obsługa dla różnych użytkowników",
+      "paragraphs": [
+        "Z aplikacji korzystają osoby o różnych potrzebach, na różnych ekranach i z różnym sposobem obsługi. Część używa głównie klawiatury, część powiększa tekst, a część korzysta z programu odczytującego stronę na głos. Vue pozwala przygotować interfejs uwzględniający takie sytuacje.",
+        "Pola powinny mieć czytelne nazwy, a komunikaty wskazywać, czego dotyczą. Przycisk z samą ikoną również potrzebuje opisu. Sprawdzamy kolejność przechodzenia klawiaturą i widoczność zaznaczenia. Przy zmianie widoku użytkownik powinien rozpoznać, gdzie się znajduje. Gotowe elementy PrimeVue mogą w tym pomagać, a ostateczny efekt oceniamy w całej aplikacji, razem z jej kolorami, treścią i własnymi poprawkami."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Wygodna obsługa dla różnych użytkowników",
+          "url": "https://vuejs.org/guide/best-practices/accessibility.html"
+        }
+      ]
+    },
+    {
+      "id": "animacje",
+      "title": "Czytelne oczekiwanie i płynne zmiany",
+      "paragraphs": [
+        "Delikatny ruch może pokazać pojawienie się komunikatu, otwarcie panelu lub zmianę listy. Vue pomaga przygotować takie przejścia między stanami ekranu. Dobrze użyta animacja wyjaśnia, co się właśnie wydarzyło, i ułatwia śledzenie działania aplikacji.",
+        "Podczas pobierania danych użytkownik potrzebuje jasnej informacji, że program pracuje. Po zakończeniu powinien zobaczyć wynik albo wskazówkę, co zrobić dalej. Ustalamy też odpowiedni czas animacji i uwzględniamy osoby, które ograniczają ruch na ekranie. Efekt ma wspierać pracę bez opóźniania dostępu do przycisków i treści. Sprawdzamy go szczególnie przy dłuższych listach i na słabszych urządzeniach."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Czytelne oczekiwanie i płynne zmiany",
+          "url": "https://vuejs.org/guide/built-ins/transition.html"
+        }
+      ]
+    },
+    {
+      "id": "testy",
+      "title": "Sprawdzanie formularzy i całej pracy użytkownika",
+      "paragraphs": [
+        "Przy testowaniu interfejsu sprawdzamy czynności ważne dla użytkownika. Czy pole przyjmuje zmianę? Czy formularz wskazuje błąd? Czy po zapisaniu widać poprawiony wpis? Vue współpracuje z narzędziami pomagającymi automatycznie powtarzać takie kontrole podczas rozwoju programu.",
+        "Mały test może dotyczyć jednego formularza, a próba w przeglądarce całej drogi przez aplikację. W panelu zamówień obejmuje to wyszukanie wpisu, edycję i potwierdzenie. Sprawdzamy również utratę połączenia, odmowę serwera i wyjście z niezapisanej zmiany. Tak dobrane próby pomagają zauważyć problemy, które mają znaczenie w codziennej pracy, oraz ocenić wpływ kolejnej aktualizacji."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Sprawdzanie formularzy i całej pracy użytkownika",
+          "url": "https://vuejs.org/guide/scaling-up/testing.html"
+        }
+      ]
+    },
+    {
+      "id": "bezpieczenstwo",
+      "title": "Ochrona danych widocznych na stronie",
+      "paragraphs": [
+        "Treść wprowadzana przez użytkowników wymaga bezpiecznego wyświetlania. Vue pomaga w zwykłym pokazywaniu tekstu, a bardziej rozbudowane treści potrzebują odpowiednich zasad sprawdzania. Dotyczy to między innymi opisów, notatek i informacji pobieranych z innych serwisów.",
+        "Uprawnienia do danych sprawdza również serwer. Układ przycisków pomaga użytkownikowi zrozumieć dostępne czynności, a każde żądanie jest osobno oceniane przed wykonaniem. Poufne klucze do usług przechowujemy po stronie serwera, poza kodem dostarczanym do przeglądarki. Ochronę uzupełniają aktualizacje i właściwe ustawienia. Dzięki temu bezpieczeństwo obejmuje całą drogę informacji, od formularza do zapisu."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Ochrona danych widocznych na stronie",
+          "url": "https://vuejs.org/guide/best-practices/security.html"
+        }
+      ]
+    },
+    {
+      "id": "wydajnosc",
+      "title": "Dlaczego dbamy o szybkość każdego ekranu",
+      "paragraphs": [
+        "Szybkość aplikacji oceniamy przez zadania użytkownika. Liczy się czas do pojawienia się listy, możliwość rozpoczęcia edycji i potwierdzenie zapisu. Sprawdzamy te czynności na urządzeniach oraz połączeniach podobnych do używanych w firmie. To pozwala znaleźć zmianę, która rzeczywiście poprawi wygodę pracy.",
+        "Vue daje sposoby usprawniania widoków, a cały wynik zależy również od serwera, zdjęć i ilości danych. Najpierw ustalamy przyczynę opóźnienia. Czasami pomaga prostszy ekran, a czasami pobieranie krótszej listy. Wykres poniżej pokazuje przykład rozmiaru jednego zestawu danych. Przyjęte liczby pomagają zrozumieć korzyść z pobierania stronami; czas działania konkretnego panelu mierzymy osobno."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Dlaczego dbamy o szybkość każdego ekranu",
+          "url": "https://vuejs.org/guide/best-practices/performance.html"
+        }
+      ],
+      "visual": "payload"
+    },
+    {
+      "id": "porownanie-react",
+      "title": "Co daje Vue w porównaniu z Reactem",
+      "paragraphs": [
+        "Vue i React to popularne narzędzia do budowania interaktywnych stron. Oba pozwalają dzielić ekran na mniejsze elementy. Różnią się sposobem zapisywania widoku i organizowania zmian. Dla firmy najważniejsze jest to, czy wybrane rozwiązanie pozwoli wygodnie rozwijać potrzebną aplikację.",
+        "Vue wybieramy chętnie przy panelach z wieloma formularzami i tabelami. Jego sposób opisywania strony jest bliski HTML, a wspólne elementy i narzędzia do nawigacji pomagają zachować porządek. React może być dobrym wyborem tam, gdzie firma ma już doświadczony zespół i gotowe rozwiązania oparte na tej technologii. Porównujemy więc wymagania, dostępne narzędzia i koszt utrzymania. Każdą decyzję odnosimy do konkretnego projektu."
+      ],
+      "sources": [
+        {
+          "title": "Vue.js — Co daje Vue w porównaniu z Reactem",
+          "url": "https://vuejs.org/guide/extras/composition-api-faq.html"
+        },
+        {
+          "title": "React — Co daje Vue w porównaniu z Reactem",
+          "url": "https://react.dev/learn"
+        }
+      ]
+    },
+    {
+      "id": "porownanie-angular",
+      "title": "Jak porównujemy Vue z Angularem",
+      "paragraphs": [
+        "Angular to rozbudowane narzędzie do tworzenia aplikacji z wieloma wspólnymi zasadami pracy. Oferuje gotowe podejście do takich obszarów jak formularze i przechodzenie między ekranami. Może odpowiadać organizacji, która chce, aby duży zespół korzystał z podobnego sposobu budowania programu.",
+        "Vue daje nam swobodę dobierania rozwiązań do wielkości projektu. Możemy zacząć od jednego fragmentu istniejącego serwisu i rozwijać go etapami. To częsty powód wyboru Vue przy modernizacji firmowego panelu. Zespół musi przy tym uzgodnić własne zasady porządku w kodzie. Gdy firma ma już dobre zaplecze w Angularze, uwzględniamy ten dorobek. O wyborze decydują potrzeby i warunki rozwoju aplikacji."
+      ],
+      "sources": [
+        {
+          "title": "Angular — Jak porównujemy Vue z Angularem",
+          "url": "https://angular.dev/overview"
+        }
+      ]
+    },
+    {
+      "id": "porownanie-svelte",
+      "title": "Vue i Svelte w pracy nad aplikacją",
+      "paragraphs": [
+        "Svelte jest kolejnym narzędziem do tworzenia interaktywnych stron. Przygotowuje kod komponentów na etapie budowania projektu i udostępnia własny sposób obsługi zmian danych. Podobnie jak przy Vue, duże znaczenie mają doświadczenie zespołu i zestaw używanych elementów strony.",
+        "Atutem Vue może być dla nas współpraca z PrimeVue. Przy panelu z tabelami, formularzami i oknami łatwo sprawdzić, czy taki zestaw odpowiada potrzebom firmy. Svelte również może dobrze obsłużyć aplikację biznesową, jeśli projekt ma właściwe narzędzia i przygotowany zespół. Wybór warto poprzedzić próbą wymagającego ekranu. Pokazuje ona więcej o przyszłej pracy niż porównanie krótkich przykładów kodu."
+      ],
+      "sources": [
+        {
+          "title": "Svelte — Vue i Svelte w pracy nad aplikacją",
+          "url": "https://svelte.dev/docs/svelte/overview"
+        }
+      ],
+      "table": {
+        "caption": "Dlaczego wybieramy te rozwiązania",
+        "headers": [
+          "Narzędzie",
+          "Jak pomaga budować aplikację",
+          "Kiedy warto je rozważyć"
+        ],
+        "rows": [
+          [
+            "Vue",
+            "Dzieli ekran na wspólne elementy i łączy widok z danymi",
+            "Gdy rozwijamy panel etapami i korzystamy z PrimeVue"
+          ],
+          [
+            "React",
+            "Pozwala budować własne elementy strony",
+            "Gdy firma ma zespół i gotowe rozwiązania w React"
+          ],
+          [
+            "Angular",
+            "Daje szeroki zestaw wspólnych zasad i narzędzi",
+            "Gdy duży zespół chce ujednolicić sposób pracy"
+          ],
+          [
+            "Svelte",
+            "Przygotowuje kod elementów podczas budowania projektu",
+            "Gdy potrzeby i doświadczenie zespołu pasują do Svelte"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "porownanie-bibliotek",
+      "title": "Dlaczego warto rozważyć PrimeVue",
+      "paragraphs": [
+        "PrimeVue, Vuetify i Element Plus to zestawy gotowych elementów strony dla Vue. Pomagają przygotować tabele, formularze i przyciski. Różnią się wyglądem, sposobami dostosowania i zakresem dostępnych funkcji. Dobór zaczynamy od tych części aplikacji, które będą najbardziej wymagające dla użytkownika.",
+        "PrimeVue rozważamy między innymi ze względu na tabele oraz możliwość dopasowania wyglądu do firmy. Vuetify może pasować do projektu opartego na stylu Material Design, znanym z wielu produktów Google. Element Plus również warto ocenić przy budowie panelu. Sprawdzamy obsługę klawiatury, języki, pracę na większych listach i warunki korzystania z dodatków. Porównanie ma pomóc wybrać zestaw odpowiedni dla konkretnej aplikacji."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Dlaczego warto rozważyć PrimeVue",
+          "url": "https://github.com/primefaces/primevue"
+        },
+        {
+          "title": "Vuetify — Dlaczego warto rozważyć PrimeVue",
+          "url": "https://vuetifyjs.com/en/introduction/why-vuetify/"
+        },
+        {
+          "title": "Element Plus — Dlaczego warto rozważyć PrimeVue",
+          "url": "https://element-plus.org/en-US/guide/design.html"
+        }
+      ],
+      "table": {
+        "caption": "Co sprawdzamy przed wyborem gotowych elementów",
+        "headers": [
+          "Zestaw",
+          "Co może być przydatne",
+          "Co sprawdzamy"
+        ],
+        "rows": [
+          [
+            "PrimeVue",
+            "Tabele i dopasowanie wyglądu do firmy",
+            "Potrzebne funkcje list oraz formularzy"
+          ],
+          [
+            "Vuetify",
+            "Elementy w stylu Material Design",
+            "Zgodność wyglądu z projektem firmy"
+          ],
+          [
+            "Element Plus",
+            "Gotowe elementy dla paneli Vue",
+            "Formularze, tabele i obsługiwane języki"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wdrozenie",
+      "title": "Aktualizacje i dalszy rozwój",
+      "paragraphs": [
+        "Vue, PrimeVue i narzędzia przygotowujące aplikację muszą ze sobą współpracować. Nowa wersja może zmienić ustawienia, wygląd lub sposób użycia wybranych elementów. Przed aktualizacją sprawdzamy opis zmian oraz to, których ekranów dotyczą. Pozwala to przygotować pracę z wyprzedzeniem.",
+        "Po zmianie uruchamiamy testy, budujemy pliki strony i sprawdzamy ważne czynności użytkownika. Kontrola obejmuje także formularze, tabele i własne poprawki wyglądu. Osoba mająca od dawna otwartą kartę może jeszcze korzystać ze starszej wersji, dlatego uwzględniamy również ten przypadek. Regularne, mniejsze aktualizacje ułatwiają utrzymanie porządku i znalezienie przyczyny ewentualnego problemu."
+      ],
+      "sources": [
+        {
+          "title": "PrimeVue — Aktualizacje i dalszy rozwój",
+          "url": "https://primevue.dev/migration/v5/"
+        }
+      ]
+    },
+    {
+      "id": "architektura-panelu",
+      "title": "Jak może działać panel zamówień",
+      "paragraphs": [
+        "Pracownik otwiera listę zamówień, wybiera kontrahenta i poprawia dokument. Vue może odpowiadać za zachowanie ekranu, a PrimeVue za tabelę, pola i przyciski. Serwer sprawdza uprawnienia, zasady firmy i zapis. To przykład pokazujący możliwy podział pracy przy tworzeniu takiego panelu.",
+        "Filtry można zachować w adresie, żeby łatwo wrócić do listy. Podczas edycji formularz przechowuje wpisywaną treść, a po zapisie pokazuje potwierdzony wynik. Przy zbiorowej zmianie jasno określamy liczbę objętych nią dokumentów. Dłuższa operacja może wykonać się w tle, z informacją o postępie. Tak zaplanowane szczegóły pomagają pracownikowi wiedzieć, co zostało zrobione i jaki powinien być kolejny krok."
+      ],
+      "sources": []
+    },
+    {
+      "id": "korzysci",
+      "title": "Co firma zyskuje dzięki dobrze przygotowanej aplikacji",
+      "paragraphs": [
+        "Vue i PrimeVue pomagają nam utrzymać wspólny sposób obsługi wielu ekranów. Raz dopracowane formularze, tabele i komunikaty mogą służyć w kolejnych modułach. Dzięki temu zespół ma więcej czasu na funkcje szczególnie ważne dla firmy, a użytkownik łatwiej odnajduje się po dodaniu nowej części programu.",
+        "Korzyść warto oceniać przez codzienne czynności: czas obsługi dokumentu, liczbę pomyłek i łatwość odszukania informacji. Wynik zależy od dopasowania całej aplikacji do pracy ludzi. Dlatego technologię łączymy z analizą potrzeb, testami i dalszym utrzymaniem. Własny panel wybieramy tam, gdzie daje konkretną poprawę procesu i pozwala firmie wygodniej korzystać ze swoich danych."
+      ],
+      "sources": []
+    }
+  ],
+  "photos": [
+    {
+      "src": "/technologie/laravel/development.jpg",
+      "alt": "Laptop z otwartym edytorem kodu na biurku programisty.",
+      "caption": "Praca nad aplikacją. Zdjęcie służy zilustrowaniu tematu.",
+      "author": "Christopher Gower",
+      "source": "https://unsplash.com/photos/m_HRfLhgABo"
+    },
+    {
+      "src": "/technologie/laravel/collaboration.jpg",
+      "alt": "Zespół wspólnie analizujący materiały i pracujący przy laptopach.",
+      "caption": "Wspólne omawianie projektu. Zdjęcie służy zilustrowaniu tematu.",
+      "author": "Annie Spratt",
+      "source": "https://unsplash.com/photos/QckxruozjRg"
+    }
+  ],
+  "visuals": {
+    "architecture": {
+      "src": "/technologie/vue-primevue/architecture.svg",
+      "title": "Jak ekran współpracuje z danymi firmy",
+      "alt": "Schemat pokazuje ekran Vue, elementy PrimeVue, obsługę danych i serwer odpowiedzialny za sprawdzenie oraz zapis.",
+      "caption": "Przykładowy podział pracy aplikacji. Ekran zbiera działania użytkownika, a serwer sprawdza je i zapisuje dane zgodnie z zasadami firmy."
+    },
+    "virtualization": {
+      "src": "/technologie/vue-primevue/virtualization.svg",
+      "title": "Ile komórek tabeli przygotowuje przeglądarka",
+      "alt": "Dla 100, 1000 i 10000 pozycji po sześć kolumn pełna lista obejmuje 600, 6000 i 60000 komórek. Przykładowe okno 30 wierszy obejmuje 180 komórek.",
+      "caption": "Przyjęliśmy sześć kolumn i okno obejmujące 30 wierszy: 20 widocznych oraz 10 dodatkowych przygotowanych na potrzeby przewijania. Daje to 180 komórek danych. Porównanie pomija nagłówki i zawartość kontrolek. Są to założenia przykładu. Podziałka osi pozwala pokazać obok siebie małe i duże liczby; odczytuj wartości z opisów punktów.",
+      "table": {
+        "caption": "Założenia liczby komórek danych",
+        "headers": [
+          "Pozycje",
+          "Pełna lista",
+          "Okno 30 wierszy"
+        ],
+        "rows": [
+          [
+            "100",
+            "600",
+            "180"
+          ],
+          [
+            "1000",
+            "6000",
+            "180"
+          ],
+          [
+            "10 000",
+            "60 000",
+            "180"
+          ]
+        ]
+      }
+    },
+    "payload": {
+      "src": "/technologie/vue-primevue/payload.svg",
+      "title": "Ile danych trzeba pobrać dla jednej strony listy",
+      "alt": "Przy założeniu 500 bajtów na wpis cały zestaw 1000, 10000 i 100000 pozycji ma 0,5, 5 i 50 MB. Strona 50 pozycji ma za każdym razem 0,025 MB.",
+      "caption": "Założyliśmy 500 bajtów na wpis i 50 pozycji na stronie. Jeden MB oznacza tu milion bajtów. Wartości pomijają dodatkowe informacje o połączeniu i zmniejszenie rozmiaru pliku przed wysłaniem. Pokazujemy jedno pobranie danych. Podziałka osi pozwala zestawić małe i duże liczby; wartości są opisane przy punktach.",
+      "table": {
+        "caption": "Rozmiar danych w przykładzie",
+        "headers": [
+          "Pozycje na liście",
+          "Cały zbiór",
+          "Jedna strona"
+        ],
+        "rows": [
+          [
+            "1000",
+            "0,5 MB",
+            "0,025 MB"
+          ],
+          [
+            "10 000",
+            "5 MB",
+            "0,025 MB"
+          ],
+          [
+            "100 000",
+            "50 MB",
+            "0,025 MB"
+          ]
+        ]
+      }
+    }
+  },
+  "articleNote": "Opisujemy działanie Vue.js i PrimeVue na przykładach pracy użytkownika. Wykresy pokazują rachunki z przyjętymi założeniami. Porównania pomagają wyjaśnić, kiedy dane rozwiązanie może przydać się w projekcie.",
+  "methodology": "Korzystaliśmy z oficjalnej dokumentacji Vue.js, PrimeVue i opisanych narzędzi. Wyjaśnienia, przykłady i wykresy przygotowaliśmy z myślą o codziennej pracy firmy. Przed rozpoczęciem projektu sprawdzamy wymagania i dostępne funkcje wybranych wersji.",
+  "ctaText": "Planujesz aplikację do obsługi zamówień, klientów lub rezerwacji? Opowiedz, kto ma z niej korzystać i co chcesz ułatwić. Omówimy potrzebne ekrany, funkcje i sposób współpracy z Twoimi obecnymi programami.",
+  "ctaLabel": "Interfejsy Vue.js i backend Laravel",
+  "characterCount": 23887,
+  "readingMinutes": 18
+}

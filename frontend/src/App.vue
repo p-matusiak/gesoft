@@ -1,15 +1,20 @@
 <template>
-  <div class="min-h-screen flex flex-col">
+  <div class="min-h-screen flex flex-col" :class="{ 'gx-theme': !isAdminRoute }">
     <NavBar v-if="!isAdminRoute" />
     <main id="main-content" class="flex-grow" role="main">
       <router-view v-slot="{ Component }">
-        <transition name="fade" mode="out-in">
+        <transition
+          name="fade"
+          mode="out-in"
+          :css="!viewTransitionState.active"
+          :on-leave="viewTransitionState.active ? deferLeave : undefined"
+        >
           <component :is="Component" />
         </transition>
       </router-view>
     </main>
     <Footer v-if="!isAdminRoute" />
-    <FloatingCta v-if="!isAdminRoute && !isContactRoute" />
+    <SalesChat v-if="!isAdminRoute" />
     <ExitIntentPopup v-if="!isAdminRoute" />
   </div>
 </template>
@@ -19,9 +24,14 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import NavBar from '@/components/layout/NavBar.vue'
 import Footer from '@/components/layout/Footer.vue'
-import FloatingCta from '@/components/common/FloatingCta.vue'
+import SalesChat from '@/components/common/SalesChat.vue'
 import ExitIntentPopup from '@/components/common/ExitIntentPopup.vue'
 import { useSeo } from '@/composables/useSeo'
+import { viewTransitionState } from '@/router/portfolioViewTransition'
+
+// During a view transition the browser animates the swap, so the route fade is skipped.
+// `done` must not run synchronously inside the patch (out-in would re-render mid-patch).
+const deferLeave = (el, done) => setTimeout(done, 0)
 
 const route = useRoute()
 
@@ -32,9 +42,6 @@ const isAdminRoute = computed(() => {
   return route.path.startsWith('/admin')
 })
 
-const isContactRoute = computed(() => {
-  return route.path.includes('kontakt')
-})
 </script>
 
 <style>

@@ -5,45 +5,55 @@
     "services": "Usługi",
     "technologies": "Technologie",
     "portfolio": "Inspiracje",
+    "apps": "Nasze oprogramowanie",
     "articles": "Artykuły",
     "contact": "Kontakt"
   },
   "hero": {
     "badge": "GESOFT · Paweł Matusiak",
     "title": "Dedykowane aplikacje webowe i systemy dla firm",
-    "subtitle": "Aplikacje webowe, panele, rezerwacje, KSeF i Android. Opisujesz potrzeby — w 24 godziny wracamy z wyceną, bez ukrytych godzin.",
+    "subtitle": "Projektujemy aplikacje webowe i Android: panele B2B, CRM, rezerwacje oraz integracje z systemami, z których korzysta Twoja firma.",
     "cta": "Opisz projekt",
-    "ctaSecondary": "Zobacz przykłady",
-    "stackLine": "Laravel, Vue.js, Android — bez eksperymentów na Twoim budżecie.",
+    "ctaSecondary": "Jak wygląda współpraca",
+    "stackLine": "Laravel i Vue.js dla aplikacji webowych · Kotlin dla Androida",
     "trust": [
-      "Wycena w 24 godziny",
-      "6 miesięcy gwarancji",
-      "Rozmawiasz z zespołem, który projektuje i wdraża"
-    ]
+      "Wstępna wycena w 24 godziny",
+      "6 miesięcy gwarancji na błędy",
+      "Kod źródłowy po odbiorze"
+    ],
+    "mock": {
+      "url": "panel.twojafirma.pl",
+      "orders": "Zlecenia",
+      "invoices": "Faktury",
+      "bookings": "Rezerwacje",
+      "toast": "Nowa rezerwacja zapisana"
+    }
   },
   "home": {
     "work": {
-      "title": "Przykłady systemów",
-      "subtitle": "To inspiracje zakresu, nie katalog gotowców. Każdy projekt wyceniamy pod Twoje procesy.",
-      "viewAll": "Wszystkie inspiracje"
+      "title": "Pomysły na zakres aplikacji",
+      "subtitle": "Przykładowe koncepcje i wizualizacje. Nie są prezentacją wdrożeń wykonanych dla klientów.",
+      "viewAll": "Wszystkie inspiracje",
+      "kicker": "Inspiracje"
     },
     "process": {
       "title": "Jak wygląda współpraca",
-      "subtitle": "Krótko, konkretnie, bez agencyjnego procesu na dwanaście etapów.",
+      "subtitle": "Od ustalenia zakresu do przekazania działającej aplikacji.",
       "steps": [
         {
           "title": "Opisujesz problem",
-          "description": "Mail, telefon albo formularz. W 24 godziny wracamy z propozycją zakresu i ceną netto — albo mówimy wprost, że to nie nasz temat."
+          "description": "Prześlij opis procesu, użytkowników i potrzebnych integracji. W ciągu 24 godzin otrzymasz wstępną wycenę lub pytania potrzebne do jej przygotowania."
         },
         {
           "title": "Projektujemy, kodujemy i pokazujemy postęp",
-          "description": "Widzisz kolejne etapy, nie gotowiec w ostatnim tygodniu. Harmonogram ustalamy przed startem i trzymamy się go."
+          "description": "Ustalamy harmonogram i pokazujemy kolejne etapy aplikacji. Możesz sprawdzić działanie funkcji i zgłosić uwagi przed odbiorem."
         },
         {
           "title": "Wdrażamy i zostajemy na gwarancji",
-          "description": "Uruchomienie, krótkie wdrożenie i 6 miesięcy na błędy. Kod i dostęp zostają u Ciebie."
+          "description": "Uruchamiamy aplikację, przekazujemy kod i dokumentację. Przez 6 miesięcy poprawiamy błędy objęte gwarancją."
         }
-      ]
+      ],
+      "kicker": "Proces"
     },
     "promises": [
       {
@@ -52,7 +62,7 @@
       },
       {
         "title": "Termin z ustalonym zakresem",
-        "description": "Dotrzymujemy uzgodnionego harmonogramu. Zmiana zakresu to nowa wycena i nowy termin, nie darmowe poprawki."
+        "description": "Zakres i termin zapisujemy przed rozpoczęciem prac. Dodatkowe funkcje wyceniamy osobno, wraz z ich wpływem na harmonogram."
       },
       {
         "title": "Wycena po analizie",
@@ -60,10 +70,22 @@
       }
     ],
     "topics": [
-      { "label": "Prowizje Glovo i Pyszne", "to": "/artykuly/ile-kosztuje-prowizja-glovo-pyszne-uber-eats" },
-      { "label": "Rezerwacje online", "to": "/artykuly/system-rezerwacji-online-dla-uslug" },
-      { "label": "KSeF 2026", "to": "/artykuly/ksef-obowiazkowy-w-aplikacji-firmowej" },
-      { "label": "No-show w salonie", "to": "/artykuly/no-show-ile-kosztuje-pusta-godzina" }
+      {
+        "label": "Prowizje Glovo i Pyszne",
+        "to": "/artykuly/ile-kosztuje-prowizja-glovo-pyszne-uber-eats"
+      },
+      {
+        "label": "Rezerwacje online",
+        "to": "/artykuly/system-rezerwacji-online-dla-uslug"
+      },
+      {
+        "label": "KSeF 2026",
+        "to": "/artykuly/ksef-obowiazkowy-w-aplikacji-firmowej"
+      },
+      {
+        "label": "No-show w salonie",
+        "to": "/artykuly/no-show-ile-kosztuje-pusta-godzina"
+      }
     ],
     "whyUs": {
       "title": "Dlaczego",
@@ -98,7 +120,9 @@
       "ecommerce": {
         "title": "Sklepy internetowe",
         "description": "Rozwiązania e-commerce."
-      }
+      },
+      "kicker": "Usługi",
+      "more": "Zobacz usługę"
     },
     "technologies": {
       "title": "Technologie, które",
@@ -147,8 +171,8 @@
       ]
     },
     "cta": {
-      "title": "Napisz, co Cię blokuje w firmie.",
-      "subtitle": "Dostaniesz wycenę w 24 godziny — albo szczerą odpowiedź, że lepiej wziąć gotowy program.",
+      "title": "Co chcesz usprawnić w swojej firmie?",
+      "subtitle": "Opisz problem, obecne narzędzia i potrzebne funkcje. To wystarczy, żeby zacząć rozmowę o projekcie.",
       "button": "Wyślij zapytanie",
       "phone": "albo zadzwoń: +48 517 123 374"
     },
@@ -157,36 +181,54 @@
       "subtitle": "Opisz problem lub pomysł - zaproponujemy rozwiązanie i wycenimy projekt. Bez zobowiązań.",
       "cta": "Napisz do nas",
       "secondary": "lub zadzwoń: +48 517 123 374"
-    }
+    },
+    "facts": [
+      {
+        "value": "24",
+        "suffix": " h",
+        "label": "na wstępną wycenę projektu"
+      },
+      {
+        "value": "6",
+        "suffix": " mies.",
+        "label": "gwarancji na błędy po wdrożeniu"
+      },
+      {
+        "value": "100",
+        "suffix": "%",
+        "label": "kodu źródłowego przekazujemy po odbiorze"
+      }
+    ],
+    "techAria": "Technologie, których używamy"
   },
   "about": {
     "header": {
       "title": "O GESOFT",
       "title1": "O",
       "title2": "nas",
-      "subtitle": "Software house GESOFT. Projektujemy, kodujemy i wdrażamy aplikacje webowe, panele i Android. Firmę reprezentuje Paweł Matusiak."
+      "subtitle": "GESOFT Paweł Matusiak — aplikacje webowe i Android dla firm."
     },
     "factsTitle": "Jak to wygląda w praktyce",
     "facts": [
       {
         "title": "Bezpośredni kontakt",
-        "description": "Od wyceny do wdrożenia rozmawiasz z osobami, które projektują, kodują i wdrażają — bez przekazywania sprawy między działami."
+        "description": "Pytania o zakres i realizację projektu możesz przesłać na biuro@gesoft.pl lub omówić telefonicznie: +48 517 123 374."
       },
       {
         "title": "Laravel, Vue.js, Android",
-        "description": "Tych technologii używamy na co dzień. Nie eksperymentujemy nowym frameworkiem na Twoim budżecie."
+        "description": "Laravel obsługuje dane, uprawnienia i integracje. Vue.js odpowiada za interfejs w przeglądarce, a Kotlin za aplikację Android."
       },
       {
         "title": "Kod i dostęp zostają u Ciebie",
-        "description": "Repozytorium, dokumentacja, 6 miesięcy na błędy. NDA na życzenie."
+        "description": "Po odbiorze otrzymujesz repozytorium i dokumentację projektu. Warunki przekazania oraz zakres gwarancji zapisujemy w umowie."
       }
     ],
     "story": {
       "title": "O firmie",
       "titleHighlight": "historia",
-      "content1": "GESOFT powstał z pasji do tworzenia solidnego oprogramowania. Specjalizujemy się w Laravel, Vue.js i natywnym Androidzie - technologiach, które znamy dogłębnie.",
-      "content2": "Każdy projekt traktujemy indywidualnie. Zanim napiszemy pierwszą linię kodu - rozumiemy problem biznesowy, który rozwiązujemy.",
-      "content3": "Projektujemy, kodujemy i wdrażamy. Firmę reprezentuje Paweł Matusiak. Klient ma bezpośredni kontakt z zespołem odpowiedzialnym za projekt.",
+      "content1": "GESOFT to firma programistyczna prowadzona przez Pawła Matusiaka. Oferta obejmuje aplikacje webowe w Laravel i Vue.js oraz natywne aplikacje Android w Kotlinie.",
+      "content2": "Rozmowę o projekcie zaczynamy od sposobu pracy firmy: kto będzie korzystać z aplikacji, jakie dane są potrzebne i z czym system ma się łączyć. Na tej podstawie ustalamy zakres pierwszej wersji i wycenę.",
+      "content3": "Przed rozpoczęciem prac uzgadniamy harmonogram, płatności i sposób odbioru. Po zakończeniu projektu przekazujemy kod źródłowy i dostęp do repozytorium. Gwarancja obejmuje poprawki błędów przez 6 miesięcy.",
       "codePassion": "Kod z pasją",
       "codePassionDesc": "Każda linia kodu jest pisana z dbałością o jakość i wydajność. Używamy najlepszych praktyk i nowoczesnych technologii."
     },
@@ -246,7 +288,7 @@
     },
     "cta": {
       "title": "Napisz, nad czym się zastanawiasz.",
-      "subtitle": "Dostaniesz wycenę w 24 godziny albo szczerą odpowiedź, że to nie nasz temat.",
+      "subtitle": "Opisz obecny sposób pracy i to, co chcesz usprawnić. Możesz zacząć od krótkiego maila.",
       "button": "Napisz do nas"
     }
   },
@@ -441,25 +483,52 @@
       {
         "title": "Aplikacje webowe",
         "items": [
-          { "name": "Laravel", "description": "Backend, panele, API, kolejki, uprawnienia." },
-          { "name": "Vue.js", "description": "Interfejsy, koszyki, kalendarze, pulpity." },
-          { "name": "PHP i MySQL / PostgreSQL", "description": "Stabilny serwer i baza, którą da się utrzymać." }
+          {
+            "name": "Laravel",
+            "description": "Backend, panele, API, kolejki, uprawnienia."
+          },
+          {
+            "name": "Vue.js",
+            "description": "Interfejsy, koszyki, kalendarze, pulpity."
+          },
+          {
+            "name": "PHP i MySQL / PostgreSQL",
+            "description": "Stabilny serwer i baza, którą da się utrzymać."
+          }
         ]
       },
       {
         "title": "Android",
         "items": [
-          { "name": "Kotlin", "description": "Natywne aplikacje, nie opakowany widok strony." },
-          { "name": "REST API", "description": "Telefon rozmawia z backendem Laravel — dane i logika są na serwerze." },
-          { "name": "Powiadomienia", "description": "Firebase / FCM, gdy zlecenie albo rezerwacja nie może czekać." }
+          {
+            "name": "Kotlin",
+            "description": "Natywne aplikacje, nie opakowany widok strony."
+          },
+          {
+            "name": "REST API",
+            "description": "Telefon rozmawia z backendem Laravel — dane i logika są na serwerze."
+          },
+          {
+            "name": "Powiadomienia",
+            "description": "Firebase / FCM, gdy zlecenie albo rezerwacja nie może czekać."
+          }
         ]
       },
       {
         "title": "Uruchomienie",
         "items": [
-          { "name": "Linux, Nginx, Docker", "description": "Środowisko, które da się odtworzyć i przekazać." },
-          { "name": "Git", "description": "Historia zmian i dostęp do kodu po odbiorze." },
-          { "name": "Redis", "description": "Kolejki i cache tam, gdzie naprawdę jest potrzebny." }
+          {
+            "name": "Linux, Nginx, Docker",
+            "description": "Środowisko, które da się odtworzyć i przekazać."
+          },
+          {
+            "name": "Git",
+            "description": "Historia zmian i dostęp do kodu po odbiorze."
+          },
+          {
+            "name": "Redis",
+            "description": "Kolejki i cache tam, gdzie naprawdę jest potrzebny."
+          }
         ]
       }
     ],
@@ -665,7 +734,7 @@
   "portfolio": {
     "header": {
       "title": "Inspiracje",
-      "subtitle": "Przykłady projektów które możemy zbudować — znajdź pomysł pasujący do Twojej firmy."
+      "subtitle": "Koncepcje aplikacji i przykładowy zakres funkcji. Prezentowane wizualizacje nie dokumentują wdrożeń dla klientów."
     },
     "filters": {
       "all": "Wszystkie",
@@ -992,7 +1061,8 @@
         "description": "System zarządzania zleceniami transportowymi, flotą i kierowcami.",
         "fullDescription": "System może obejmować: bazę klientów i zleceniodawców, zarządzanie zleceniami fracht i groupage, przypisywanie kierowców i pojazdów, śledzenie GPS floty, CMR i dokumenty przewozowe, rozliczenia z kierowcami i klientami, integrację z giełdami ładunków. Stack: Laravel + Vue.js + Google Maps + MySQL + Redis."
       }
-    }
+    },
+    "showMore": "Pokaż więcej koncepcji"
   },
   "contact": {
     "header": {
@@ -1104,7 +1174,7 @@
   "author": {
     "role": "Założyciel / programista, GESOFT",
     "bio1": "Projektuje i wdraża aplikacje Laravel, Vue.js i Android dla firm: rezerwacje, panele B2B, CRM, KSeF i aplikacje terenowe.",
-    "bio2": "Od wyceny do wdrożenia klient rozmawia z osobami, które projektują i kodują. Kod po odbiorze zostaje u klienta. 6 miesięcy na błędy.",
+    "bio2": "W sprawie projektu możesz skontaktować się z Pawłem pod numerem +48 517 123 374 lub przez e-mail poniżej. W zapytaniu opisz użytkowników aplikacji, potrzebne funkcje i planowany termin.",
     "articles": "Artykuły"
   },
   "common": {

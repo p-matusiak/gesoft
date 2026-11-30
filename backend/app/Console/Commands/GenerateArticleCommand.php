@@ -7,7 +7,7 @@ use Symfony\Component\Process\Process;
 
 class GenerateArticleCommand extends Command
 {
-    protected $signature = 'articles:generate {--topic= : Opcjonalny klucz branży}';
+    protected $signature = 'articles:generate {--topic= : Opcjonalny klucz tematu IT}';
 
     protected $description = 'Uruchom lokalnego Groka (ta sama sesja co TUI), żeby dodał 1 artykuł do bazy';
 
