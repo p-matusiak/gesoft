@@ -35,6 +35,7 @@
               </div>
             </div>
             <SocialFeedVisual v-if="service.heroVisual === 'social'" />
+            <component :is="heroVisuals[service.heroVisual]" v-else-if="heroVisuals[service.heroVisual]" />
           </header>
 
           <template v-for="section in service.sections" :key="section.title">
@@ -43,7 +44,11 @@
                 <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">{{ section.title }}</h2>
                 <p v-if="section.text" class="text-gray-700 leading-relaxed">{{ section.text }}</p>
               </div>
-              <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" role="list">
+              <ul
+                class="grid grid-cols-1 sm:grid-cols-2 gap-4"
+                :class="section.items.length % 4 === 0 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'"
+                role="list"
+              >
                 <li
                   v-for="(item, index) in section.items"
                   :key="item"
@@ -62,7 +67,7 @@
               <p class="text-gray-700 leading-relaxed">{{ section.text }}</p>
             </section>
 
-            <section v-else class="max-w-3xl mb-10">
+            <section v-else v-reveal class="max-w-3xl mb-12">
               <h2 class="text-2xl font-bold text-gray-900 mb-3">{{ section.title }}</h2>
               <p v-if="section.text" class="text-gray-700 leading-relaxed">{{ section.text }}</p>
               <ul v-if="section.items?.length" class="mt-4 space-y-2">
@@ -223,12 +228,29 @@ import PageCta from '@/components/common/PageCta.vue'
 import ServiceInquiryForm from '@/components/services/ServiceInquiryForm.vue'
 import SocialFeedVisual from '@/components/services/SocialFeedVisual.vue'
 import CountUp from '@/components/services/CountUp.vue'
+import WebAppVisual from '@/components/services/visuals/WebAppVisual.vue'
+import CustomSoftwareVisual from '@/components/services/visuals/CustomSoftwareVisual.vue'
+import AndroidVisual from '@/components/services/visuals/AndroidVisual.vue'
+import StackVisual from '@/components/services/visuals/StackVisual.vue'
+import ApiVisual from '@/components/services/visuals/ApiVisual.vue'
+import B2bVisual from '@/components/services/visuals/B2bVisual.vue'
+import WebsiteVisual from '@/components/services/visuals/WebsiteVisual.vue'
 import { vReveal } from '@/directives/reveal'
 
 const route = useRoute()
 const { t, locale } = useI18n()
 
 const service = computed(() => findService(route.params.slug, locale.value))
+// service-pages.json `heroVisual` -> themed hero illustration ('social' is SocialFeedVisual)
+const heroVisuals = {
+  web: WebAppVisual,
+  custom: CustomSoftwareVisual,
+  android: AndroidVisual,
+  stack: StackVisual,
+  api: ApiVisual,
+  b2b: B2bVisual,
+  site: WebsiteVisual
+}
 const h1Words = computed(() => (service.value?.h1 || '').split(' '))
 
 // FAQ accordion: first answer open, reset when switching service pages

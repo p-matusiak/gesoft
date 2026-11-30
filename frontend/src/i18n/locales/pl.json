@@ -1465,5 +1465,97 @@
       "Nowy komentarz",
       "Nowa wiadomość"
     ]
+  },
+  "heroVisuals": {
+    "web": {
+      "card": "Role i uprawnienia",
+      "roles": [
+        "Administrator",
+        "Kierownik",
+        "Pracownik"
+      ],
+      "toasts": [
+        "Nowa rezerwacja",
+        "Raport gotowy",
+        "Uprawnienia zapisane"
+      ]
+    },
+    "custom": {
+      "card": "Z Excela do systemu",
+      "columns": [
+        "Nowe",
+        "W toku",
+        "Gotowe"
+      ],
+      "toasts": [
+        "Status zmieniony",
+        "Dokument wygenerowany",
+        "Zadanie przypisane"
+      ]
+    },
+    "android": {
+      "card": "Synchronizacja z panelem",
+      "statuses": [
+        "W drodze",
+        "Na miejscu",
+        "Zakończone"
+      ],
+      "toasts": [
+        "Zdjęcie dodane",
+        "Podpis klienta zapisany",
+        "Dane zsynchronizowane"
+      ]
+    },
+    "stack": {
+      "card": "Role, 2FA, kopie",
+      "passed": "Testy przeszły",
+      "toasts": [
+        "Wdrożenie zakończone",
+        "Testy przeszły",
+        "Kopia zapasowa gotowa"
+      ]
+    },
+    "api": {
+      "card": "Kolejka i ponowienia",
+      "nodes": [
+        "KSeF",
+        "Płatności",
+        "Kurier",
+        "SMS",
+        "ERP",
+        "Kalendarz"
+      ],
+      "toasts": [
+        "Faktura wysłana do KSeF",
+        "Płatność potwierdzona",
+        "Etykieta kuriera gotowa"
+      ]
+    },
+    "b2b": {
+      "card": "Stany magazynowe",
+      "steps": [
+        "Złożone",
+        "Potwierdzone",
+        "Wysłane"
+      ],
+      "toasts": [
+        "Nowe zamówienie od klienta",
+        "Cennik zaktualizowany",
+        "Faktura wystawiona"
+      ]
+    },
+    "site": {
+      "card": "Gotowe do startu",
+      "checks": [
+        "Wersja mobilna",
+        "SEO i szybkość",
+        "SSL i formularz"
+      ],
+      "toasts": [
+        "Formularz wysłany",
+        "Treść zmieniona w CMS",
+        "Certyfikat SSL aktywny"
+      ]
+    }
   }
 }

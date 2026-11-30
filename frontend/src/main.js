@@ -9,6 +9,7 @@ import './assets/main.css'
 import './assets/theme-dark.css'
 import './assets/portfolio-fx.css'
 import './assets/service-fx.css'
+import './assets/service-visuals.css'
 
 // Consent Mode defaults must be queued before any Google tag can load
 initConsent()

@@ -24,7 +24,8 @@
             "Obieg zamówień, statusów i dokumentów",
             "Aplikacje z kolejkami, uprawnieniami i raportami",
             "Część publiczna plus zaplecze, z którego korzysta zespół"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Integracje i stack",
@@ -32,7 +33,8 @@
         },
         {
           "title": "Proces i cena",
-          "text": "Opisujecie problem. W 24 godziny wracamy z zakresem i ceną netto albo mówimy, że lepiej wziąć gotowiec. Harmonogram wpłat jest w umowie. Kod i dostęp po odbiorze zostają u Was. 6 miesięcy na błędy. Widełki zależą od integracji i ról — orientacyjnie od kilkunastu tysięcy złotych netto wzwyż, po analizie, nie z cennika slajdów."
+          "text": "Opisujecie problem. W 24 godziny wracamy z zakresem i ceną netto albo mówimy, że lepiej wziąć gotowiec. Harmonogram wpłat jest w umowie. Kod i dostęp po odbiorze zostają u Was. 6 miesięcy na błędy. Widełki zależą od integracji i ról — orientacyjnie od kilkunastu tysięcy złotych netto wzwyż, po analizie, nie z cennika slajdów.",
+          "layout": "callout"
         }
       ],
       "faq": [
@@ -58,7 +60,8 @@
         "booking",
         "restaurant",
         "medical"
-      ]
+      ],
+      "heroVisual": "web"
     },
     "en": {
       "navLabel": "Web applications",
@@ -84,7 +87,8 @@
             "Order, status and document workflows",
             "Apps with queues, roles and reports",
             "A public site plus the back office the team actually uses"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Integrations and stack",
@@ -92,7 +96,8 @@
         },
         {
           "title": "Process and price",
-          "text": "You describe the problem. Within 24 hours we come back with scope and a net price, or we say a ready-made tool is better. Payment schedule is in the contract. After handover the code is yours. 6-month warranty. Ranges depend on integrations and roles — typically from tens of thousands PLN net, after analysis."
+          "text": "You describe the problem. Within 24 hours we come back with scope and a net price, or we say a ready-made tool is better. Payment schedule is in the contract. After handover the code is yours. 6-month warranty. Ranges depend on integrations and roles — typically from tens of thousands PLN net, after analysis.",
+          "layout": "callout"
         }
       ],
       "faq": [
@@ -118,7 +123,8 @@
         "booking",
         "restaurant",
         "medical"
-      ]
+      ],
+      "heroVisual": "web"
     }
   },
   "oprogramowanie-na-zamowienie": {
@@ -146,11 +152,13 @@
             "Statusy, które widać bez dzwonienia",
             "Integracja z fakturami, magazynem, kurierem albo KSeF",
             "Raport, którego nikt nie składa w piątek po południu"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Jak liczymy",
-          "text": "Cena netto po opisie procesu, nie z pakietu marketingowego. Zaliczka uruchamia pracę. Zmiana zakresu to nowa wycena, nie darmowe poprawki. Kod po odbiorze jest Wasz."
+          "text": "Cena netto po opisie procesu, nie z pakietu marketingowego. Zaliczka uruchamia pracę. Zmiana zakresu to nowa wycena, nie darmowe poprawki. Kod po odbiorze jest Wasz.",
+          "layout": "callout"
         }
       ],
       "faq": [
@@ -176,7 +184,8 @@
         "crm",
         "invoicing",
         "inventory"
-      ]
+      ],
+      "heroVisual": "custom"
     },
     "en": {
       "navLabel": "Custom software",
@@ -202,11 +211,13 @@
             "Statuses you can see without calling",
             "Links to invoices, stock, couriers or KSeF",
             "A report nobody compiles on Friday afternoon"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "How we price it",
-          "text": "Net price after we understand the process. A deposit starts the work. Scope change means a new quote. After handover the code is yours."
+          "text": "Net price after we understand the process. A deposit starts the work. Scope change means a new quote. After handover the code is yours.",
+          "layout": "callout"
         }
       ],
       "faq": [
@@ -232,7 +243,8 @@
         "crm",
         "invoicing",
         "inventory"
-      ]
+      ],
+      "heroVisual": "custom"
     }
   },
   "aplikacje-android": {
@@ -256,11 +268,13 @@
             "Powiadomienia push, gdy zlecenie nie może czekać",
             "Panel biurowy w Laravel, z którego widać to samo co na telefonie",
             "Publikacja w Google Play, gdy jest potrzebna"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Czego nie obiecujemy",
-          "text": "Jednej aplikacji „na iOS i Androida tanio”, która jest opakowaną stroną. Robimy natywny Android. iOS tylko gdy naprawdę wchodzi w zakres i wycenę — nie jako dopisek."
+          "text": "Jednej aplikacji „na iOS i Androida tanio”, która jest opakowaną stroną. Robimy natywny Android. iOS tylko gdy naprawdę wchodzi w zakres i wycenę — nie jako dopisek.",
+          "layout": "callout"
         }
       ],
       "faq": [
@@ -286,7 +300,8 @@
         "fieldService",
         "delivery",
         "warehousemobile"
-      ]
+      ],
+      "heroVisual": "android"
     },
     "en": {
       "navLabel": "Android apps",
@@ -308,11 +323,13 @@
             "Push when a job cannot wait",
             "A Laravel office panel that shows the same truth",
             "Google Play publishing when you need it"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "What we will not promise",
-          "text": "A cheap “iOS and Android” wrapper of a website. We build native Android. iOS only when it is in scope and in the quote."
+          "text": "A cheap “iOS and Android” wrapper of a website. We build native Android. iOS only when it is in scope and in the quote.",
+          "layout": "callout"
         }
       ],
       "faq": [
@@ -338,7 +355,8 @@
         "fieldService",
         "delivery",
         "warehousemobile"
-      ]
+      ],
+      "heroVisual": "android"
     }
   },
   "laravel-vue": {
@@ -362,7 +380,8 @@
             "Kolejki, cache, uprawnienia",
             "Audyt i utwardzenie istniejącej aplikacji Laravel",
             "Przeniesienie z WordPressa, gdy strona udaje system"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Bezpieczeństwo bez haseł z slajdów",
@@ -392,7 +411,8 @@
         "crm",
         "projectMgmt",
         "helpdesk"
-      ]
+      ],
+      "heroVisual": "stack"
     },
     "en": {
       "navLabel": "Laravel and Vue.js",
@@ -414,7 +434,8 @@
             "Queues, cache, permissions",
             "Audit and hardening of an existing Laravel app",
             "Moving off WordPress when a brochure site pretends to be a system"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Security without slide-deck slogans",
@@ -444,7 +465,8 @@
         "crm",
         "projectMgmt",
         "helpdesk"
-      ]
+      ],
+      "heroVisual": "stack"
     }
   },
   "integracje-api": {
@@ -464,7 +486,8 @@
             "Kurierzy i statusy przesyłek",
             "SMS, e-mail, kalendarz",
             "ERP, hurtownia, magazyn, giełda ładunków"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Jak to trzymamy, żeby nie padało w nocy",
@@ -498,7 +521,8 @@
         "invoicing",
         "wholesale",
         "transport"
-      ]
+      ],
+      "heroVisual": "api"
     },
     "en": {
       "navLabel": "API integrations",
@@ -516,7 +540,8 @@
             "Couriers and shipment status",
             "SMS, email, calendar",
             "ERP, wholesale, warehouse, freight exchanges"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "How we keep it from dying at night",
@@ -550,7 +575,8 @@
         "invoicing",
         "wholesale",
         "transport"
-      ]
+      ],
+      "heroVisual": "api"
     }
   },
   "systemy-b2b": {
@@ -570,7 +596,8 @@
             "Zamówienia, statusy, dokumenty",
             "Magazyn albo podgląd stanów z ERP",
             "Raporty, których nie składa się w Excelu w niedzielę"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "CRM, ERP czy panel zamówień",
@@ -604,7 +631,8 @@
         "wholesale",
         "crm",
         "inventory"
-      ]
+      ],
+      "heroVisual": "b2b"
     },
     "en": {
       "navLabel": "B2B and CRM",
@@ -622,7 +650,8 @@
             "Orders, statuses, documents",
             "Stock, or a live view from ERP",
             "Reports that do not get built in Excel on Sunday"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "CRM, ERP or an order portal",
@@ -656,7 +685,8 @@
         "wholesale",
         "crm",
         "inventory"
-      ]
+      ],
+      "heroVisual": "b2b"
     }
   },
   "strony-internetowe": {
@@ -680,11 +710,13 @@
             "Formularz, analityka, podstawowe SEO",
             "SSL, hosting na start, jeśli go potrzebujecie",
             "Blog, wielojęzyczność, sklep — gdy są w wycenie, nie „w cenie pakietu”"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Cena",
-          "text": "Wizytówka od ok. 2 500 zł netto. Rozbudowana strona albo mały CMS — od ok. 6 000 zł netto. Dokładna kwota po liczbie podstron i integracjach. WordPress tylko gdy naprawdę ma zostać; systemy firmowe robimy w Laravelu."
+          "text": "Wizytówka od ok. 2 500 zł netto. Rozbudowana strona albo mały CMS — od ok. 6 000 zł netto. Dokładna kwota po liczbie podstron i integracjach. WordPress tylko gdy naprawdę ma zostać; systemy firmowe robimy w Laravelu.",
+          "layout": "callout"
         }
       ],
       "faq": [
@@ -710,7 +742,8 @@
         "corporate",
         "clinicweb",
         "lawweb"
-      ]
+      ],
+      "heroVisual": "site"
     },
     "en": {
       "navLabel": "Websites",
@@ -732,11 +765,13 @@
             "Form, analytics, basic SEO",
             "SSL and starter hosting if you need it",
             "Blog, extra languages, a shop — when they are in the quote"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Price",
-          "text": "A brochure site from about PLN 2,500 net. A larger site or small CMS from about PLN 6,000 net. The exact figure follows page count and integrations. WordPress only if it must stay; company systems are Laravel."
+          "text": "A brochure site from about PLN 2,500 net. A larger site or small CMS from about PLN 6,000 net. The exact figure follows page count and integrations. WordPress only if it must stay; company systems are Laravel.",
+          "layout": "callout"
         }
       ],
       "faq": [
@@ -762,7 +797,8 @@
         "corporate",
         "clinicweb",
         "lawweb"
-      ]
+      ],
+      "heroVisual": "site"
     }
   },
   "marketing-social-media": {

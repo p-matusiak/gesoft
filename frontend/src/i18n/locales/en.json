@@ -1465,5 +1465,97 @@
       "New comment",
       "New message"
     ]
+  },
+  "heroVisuals": {
+    "web": {
+      "card": "Roles and permissions",
+      "roles": [
+        "Administrator",
+        "Manager",
+        "Employee"
+      ],
+      "toasts": [
+        "New booking",
+        "Report ready",
+        "Permissions saved"
+      ]
+    },
+    "custom": {
+      "card": "From Excel to a system",
+      "columns": [
+        "New",
+        "In progress",
+        "Done"
+      ],
+      "toasts": [
+        "Status changed",
+        "Document generated",
+        "Task assigned"
+      ]
+    },
+    "android": {
+      "card": "Sync with the panel",
+      "statuses": [
+        "On the way",
+        "On site",
+        "Completed"
+      ],
+      "toasts": [
+        "Photo added",
+        "Customer signature saved",
+        "Data synced"
+      ]
+    },
+    "stack": {
+      "card": "Roles, 2FA, backups",
+      "passed": "Tests passed",
+      "toasts": [
+        "Deployment finished",
+        "Tests passed",
+        "Backup ready"
+      ]
+    },
+    "api": {
+      "card": "Queue and retries",
+      "nodes": [
+        "KSeF",
+        "Payments",
+        "Courier",
+        "SMS",
+        "ERP",
+        "Calendar"
+      ],
+      "toasts": [
+        "Invoice sent to KSeF",
+        "Payment confirmed",
+        "Courier label ready"
+      ]
+    },
+    "b2b": {
+      "card": "Stock levels",
+      "steps": [
+        "Placed",
+        "Confirmed",
+        "Shipped"
+      ],
+      "toasts": [
+        "New order from a client",
+        "Price list updated",
+        "Invoice issued"
+      ]
+    },
+    "site": {
+      "card": "Ready to launch",
+      "checks": [
+        "Mobile version",
+        "SEO and speed",
+        "SSL and form"
+      ],
+      "toasts": [
+        "Form sent",
+        "Content updated in CMS",
+        "SSL certificate active"
+      ]
+    }
   }
 }
