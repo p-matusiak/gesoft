@@ -9,7 +9,7 @@ import { reactive } from 'vue'
  * does not need consent.
  *
  * Tag IDs come from the build env (frontend/.env.production):
- *   VITE_GA4_ID=G-XXXXXXXXXX      Google Analytics 4 measurement ID
+ *   VITE_GA4_ID=G-...            Google Analytics 4 measurement ID (defaults to G-H1FYEL7VZC)
  *   VITE_GTM_ID=GTM-XXXXXXX       Google Tag Manager container (optional)
  *   VITE_GOOGLE_ADS_ID=AW-...     Google Ads tag (defaults to the existing GESOFT tag)
  * Configure GA4 either directly (VITE_GA4_ID) or inside GTM, not both, or page views double.
@@ -21,7 +21,7 @@ const MAX_AGE_MS = 365 * 24 * 60 * 60 * 1000 // ask again after 12 months
 
 const env = import.meta.env
 export const tagIds = {
-  ga4: env.VITE_GA4_ID || '',
+  ga4: env.VITE_GA4_ID || 'G-H1FYEL7VZC',
   gtm: env.VITE_GTM_ID || '',
   ads: env.VITE_GOOGLE_ADS_ID ?? 'AW-18427735488'
 }
@@ -98,8 +98,48 @@ function loadTags() {
   if (gtagIds.length) {
     injectScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gtagIds[0])}`)
     gtag('js', new Date())
-    gtagIds.forEach((id) => gtag('config', id))
+    if (tagIds.ga4) {
+      // page views are sent by trackPageView() on every route change (SPA)
+      gtag('config', tagIds.ga4, { send_page_view: false })
+    }
+    if (tagIds.ads) {
+      gtag('config', tagIds.ads)
+    }
   }
+  trackPageView()
+}
+
+let lastTracked = ''
+
+/**
+ * GA4 page_view for the current URL. Vue Router changes the URL without a reload and GA4 does
+ * not pick that up on its own here, so this runs after each navigation (installPageViews).
+ * Keep "Page changes based on browser history events" off in the GA4 stream settings,
+ * otherwise route changes would be counted twice.
+ */
+export function trackPageView() {
+  if (consentState.decision !== 'granted' || !tagIds.ga4 || !tagsLoaded) {
+    return
+  }
+  const location = window.location.href
+  if (location === lastTracked) {
+    return
+  }
+  lastTracked = location
+  gtag('event', 'page_view', {
+    send_to: tagIds.ga4,
+    page_location: location,
+    page_title: document.title
+  })
+}
+
+export function installPageViews(router) {
+  // short delay so useSeo has set the final document.title for the new page
+  router.afterEach((to, from, failure) => {
+    if (!failure) {
+      setTimeout(trackPageView, 150)
+    }
+  })
 }
 
 // Removes first-party Google cookies set before the visitor withdrew consent
