@@ -788,11 +788,13 @@
             "Moderacja komentarzy i odpowiedzi na wiadomości w ustalonych godzinach",
             "Miesięczny raport: zasięgi, interakcje, najlepsze publikacje i plan zmian",
             "Sesje zdjęciowe i nagrania wideo na miejscu — tylko po wcześniejszym uzgodnieniu, wyceniane osobno"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Kampanie reklamowe — osobno",
-          "text": "Kampanie płatne (Meta Ads na Facebooku i Instagramie, TikTok Ads i inne) nie wchodzą w skład pakietów. Budżet reklamowy płacicie bezpośrednio platformie, a za przygotowanie, prowadzenie i rozliczenie kampanii doliczamy prowizję od budżetu, ustalaną w ofercie. Dzięki temu zawsze widać, ile kosztują treści, a ile reklama."
+          "text": "Kampanie płatne (Meta Ads na Facebooku i Instagramie, TikTok Ads i inne) nie wchodzą w skład pakietów. Budżet reklamowy płacicie bezpośrednio platformie, a za przygotowanie, prowadzenie i rozliczenie kampanii doliczamy prowizję od budżetu, ustalaną w ofercie. Dzięki temu zawsze widać, ile kosztują treści, a ile reklama.",
+          "layout": "callout"
         }
       ],
       "packagesTitle": "Pakiety i ceny",
@@ -917,7 +919,8 @@
         ]
       },
       "relatedArticles": [],
-      "relatedInspirations": []
+      "relatedInspirations": [],
+      "heroVisual": "social"
     },
     "en": {
       "navLabel": "Marketing & Social Media",
@@ -941,11 +944,13 @@
             "Comment moderation and replies to messages within agreed hours",
             "Monthly report: reach, engagement, best posts and planned changes",
             "On-site photo and video sessions — only when agreed in advance, priced separately"
-          ]
+          ],
+          "layout": "cards"
         },
         {
           "title": "Ad campaigns — separately",
-          "text": "Paid campaigns (Meta Ads on Facebook and Instagram, TikTok Ads and others) are not part of the packages. You pay the ad budget directly to the platform, and we add a commission on the budget for setting up, running and reporting the campaigns, agreed in the quote. That way it is always clear what content costs and what advertising costs."
+          "text": "Paid campaigns (Meta Ads on Facebook and Instagram, TikTok Ads and others) are not part of the packages. You pay the ad budget directly to the platform, and we add a commission on the budget for setting up, running and reporting the campaigns, agreed in the quote. That way it is always clear what content costs and what advertising costs.",
+          "layout": "callout"
         }
       ],
       "packagesTitle": "Packages and prices",
@@ -1070,7 +1075,8 @@
         ]
       },
       "relatedArticles": [],
-      "relatedInspirations": []
+      "relatedInspirations": [],
+      "heroVisual": "social"
     }
   }
 }

@@ -1432,7 +1432,22 @@
       "body": "We will reply with a proposed scope and price, usually within 24 business hours. A confirmation was sent to:",
       "again": "Send another enquiry"
     },
-    "choose": "Ask about this package"
+    "choose": "Ask about this package",
+    "stepsTitle": "What happens next?",
+    "steps": [
+      {
+        "title": "You send an enquiry",
+        "text": "A few sentences about your company and channels are enough to start."
+      },
+      {
+        "title": "We reply with a proposal",
+        "text": "Scope, package and price — usually within 24 business hours."
+      },
+      {
+        "title": "A short call and we start",
+        "text": "We agree on tone of voice, profile access and the schedule for the first month."
+      }
+    ]
   },
   "cookies": {
     "title": "Cookies",
@@ -1441,5 +1456,14 @@
     "accept": "Accept",
     "reject": "Reject",
     "settings": "Cookie settings"
+  },
+  "socialVisual": {
+    "brand": "Your brand",
+    "schedule": "Publishing schedule",
+    "toasts": [
+      "Post published",
+      "New comment",
+      "New message"
+    ]
   }
 }

@@ -2,7 +2,7 @@
   <div class="gx-card sif p-6 sm:p-9">
     <div v-if="sentTo" ref="successBox" class="text-center py-6" role="status" tabindex="-1" data-testid="inquiry-success">
       <span class="gx-tick sif-done mx-auto mb-5" aria-hidden="true">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7" /></svg>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path class="sif-draw" pathLength="1" d="M5 13l4 4L19 7" /></svg>
       </span>
       <h3 class="gx-h text-2xl font-bold mb-3">{{ $t('serviceInquiry.success.title') }}</h3>
       <p class="gx-muted mb-2">{{ $t('serviceInquiry.success.body') }}</p>
@@ -288,5 +288,29 @@ const submit = async () => {
 .sif-done {
   width: 3.25rem;
   height: 3.25rem;
+  animation: sif-pop 0.6s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+  box-shadow: 0 0 0 0 rgba(232, 25, 122, 0.45);
+}
+.sif-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: sif-draw 0.55s ease-out 0.35s forwards;
+}
+@keyframes sif-pop {
+  from { scale: 0.3; opacity: 0; }
+  70% { box-shadow: 0 0 0 14px rgba(232, 25, 122, 0); }
+  to { scale: 1; opacity: 1; }
+}
+@keyframes sif-draw {
+  to { stroke-dashoffset: 0; }
+}
+.input-field {
+  transition: border-color 0.2s ease, box-shadow 0.3s ease;
+}
+.input-field:focus {
+  box-shadow: 0 0 0 4px rgba(123, 92, 255, 0.18);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sif-draw { stroke-dashoffset: 0; }
 }
 </style>

@@ -1,121 +1,195 @@
 <template>
-  <div class="pt-12 sm:pt-14 lg:pt-16">
+  <div class="svc pt-12 sm:pt-14 lg:pt-16">
     <template v-if="service">
-      <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 text-sm text-gray-500" aria-label="Breadcrumb">
-        <ol class="flex flex-wrap items-center gap-2">
-          <li>
-            <router-link to="/uslugi" class="hover:text-brand-600">{{ $t('nav.services') }}</router-link>
-          </li>
-          <li aria-hidden="true">/</li>
-          <li class="text-gray-900 font-medium">{{ service.navLabel }}</li>
-        </ol>
-      </nav>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav class="mb-6 text-sm text-gray-500" aria-label="Breadcrumb">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li>
+              <router-link to="/uslugi" class="hover:text-brand-600">{{ $t('nav.services') }}</router-link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li class="text-gray-900 font-medium">{{ service.navLabel }}</li>
+          </ol>
+        </nav>
 
-      <article class="pb-16">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">{{ service.h1 }}</h1>
-          <p class="text-lg text-gray-700 leading-relaxed" :class="service.leadMore ? 'mb-4' : 'mb-10'">{{ service.lead }}</p>
-          <p v-if="service.leadMore" class="text-lg text-gray-700 mb-8 leading-relaxed">{{ service.leadMore }}</p>
-          <button
-            v-if="service.inquiry"
-            type="button"
-            class="gx-btn mb-12"
-            data-testid="offer-cta"
-            @click="goToInquiry()"
+        <article :key="service.slug" class="pb-16">
+          <header
+            class="grid gap-6 lg:gap-14 items-center mb-14 lg:mb-20"
+            :class="{ 'lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]': service.heroVisual }"
           >
-            {{ service.offerCta || service.inquiry.title }}
-          </button>
+            <div class="svc-hero-in" :class="{ 'max-w-3xl': !service.heroVisual }">
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-5 leading-tight" style="--i: 0">
+                <template v-for="(word, w) in h1Words" :key="w">
+                  <span class="svc-h1-word"><span :style="{ '--w': w }">{{ word }}</span></span>{{ w < h1Words.length - 1 ? ' ' : '' }}
+                </template>
+              </h1>
+              <p class="text-lg text-gray-700 leading-relaxed" :class="service.leadMore ? 'mb-4' : 'mb-8'" style="--i: 1">{{ service.lead }}</p>
+              <p v-if="service.leadMore" class="text-lg text-gray-700 mb-8 leading-relaxed" style="--i: 2">{{ service.leadMore }}</p>
+              <div v-if="service.inquiry" class="svc-cta-row flex flex-wrap gap-3" style="--i: 3">
+                <button type="button" class="gx-btn" data-testid="offer-cta" @click="goToInquiry()">
+                  {{ service.offerCta || service.inquiry.title }}
+                </button>
+                <button v-if="service.packages?.length" type="button" class="gx-ghost" @click="scrollToId('pakiety')">
+                  {{ service.packagesTitle }}
+                </button>
+              </div>
+            </div>
+            <SocialFeedVisual v-if="service.heroVisual === 'social'" />
+          </header>
 
-          <section v-for="section in service.sections" :key="section.title" class="mb-10">
-            <h2 class="text-2xl font-bold text-gray-900 mb-3">{{ section.title }}</h2>
-            <p v-if="section.text" class="text-gray-700 leading-relaxed">{{ section.text }}</p>
-            <ul v-if="section.items?.length" class="mt-4 space-y-2">
-              <li v-for="item in section.items" :key="item" class="text-gray-700">{{ item }}</li>
-            </ul>
-          </section>
-
-        </div>
-
-        <section v-if="service.packages?.length" id="pakiety" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-16" aria-labelledby="pakiety-title">
-          <div class="max-w-3xl mb-8">
-            <h2 id="pakiety-title" class="text-2xl font-bold text-gray-900 mb-3">{{ service.packagesTitle }}</h2>
-            <p v-if="service.packagesIntro" class="text-gray-700 leading-relaxed">{{ service.packagesIntro }}</p>
-          </div>
-          <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 md:items-stretch" role="list">
-            <li
-              v-for="item in service.packages"
-              :key="item.id"
-              class="svc-pkg"
-              :class="{ 'is-featured': item.featured }"
-              :data-testid="`package-${item.id}`"
-            >
-              <h3 class="gx-h text-xl font-bold mb-1">{{ item.name }}</h3>
-              <p class="gx-muted text-sm mb-5">{{ item.channels }}</p>
-              <p class="mb-6">
-                <span class="gx-h text-4xl font-extrabold" :class="{ 'gx-gt': item.featured }">{{ item.price }}</span>
-                <span class="gx-muted ml-1.5 text-sm">{{ item.period }}</span>
-              </p>
-              <dl class="svc-pkg-stats mb-6">
-                <div v-for="stat in item.stats" :key="stat.label">
-                  <dt>{{ stat.label }}</dt>
-                  <dd>{{ stat.value }}</dd>
-                </div>
-              </dl>
-              <ul class="flex flex-col gap-2.5 mb-8 text-[15px] text-[#c9cde0]">
-                <li v-for="feature in item.includes" :key="feature" class="flex items-start gap-2.5">
-                  <span class="gx-tick mt-0.5" aria-hidden="true">
-                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7" /></svg>
-                  </span>
-                  {{ feature }}
+          <template v-for="section in service.sections" :key="section.title">
+            <section v-if="section.layout === 'cards'" class="mb-16">
+              <div v-reveal class="max-w-3xl mb-8">
+                <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">{{ section.title }}</h2>
+                <p v-if="section.text" class="text-gray-700 leading-relaxed">{{ section.text }}</p>
+              </div>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" role="list">
+                <li
+                  v-for="(item, index) in section.items"
+                  :key="item"
+                  v-reveal="(index % 4) * 90 + Math.floor(index / 4) * 60"
+                  class="svc-scope"
+                  @pointermove="trackPointer"
+                >
+                  <span class="svc-scope-num" aria-hidden="true">{{ String(index + 1).padStart(2, '0') }}</span>
+                  <span>{{ item }}</span>
                 </li>
               </ul>
-              <button
-                v-if="service.inquiry"
-                type="button"
-                class="mt-auto w-full"
-                :class="item.featured ? 'gx-btn' : 'gx-ghost'"
-                @click="goToInquiry(item.name)"
-              >
-                {{ $t('serviceInquiry.choose') }}<span class="sr-only">: {{ item.name }}</span>
-              </button>
-            </li>
-          </ul>
-          <p v-if="service.packagesNote" class="mt-8 text-sm text-gray-600 leading-relaxed max-w-4xl">{{ service.packagesNote }}</p>
-          <p v-if="service.adsNote" class="mt-3 text-sm text-gray-600 leading-relaxed max-w-4xl">{{ service.adsNote }}</p>
-        </section>
+            </section>
 
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <section v-if="service.faq?.length" class="mb-12">
-            <h2 class="text-2xl font-bold text-gray-900 mb-4">{{ $t('articles.faqTitle') }}</h2>
-            <dl class="space-y-6">
-              <div v-for="item in service.faq" :key="item.q">
-                <dt class="font-semibold text-gray-900">{{ item.q }}</dt>
-                <dd class="text-gray-700 mt-1 leading-relaxed">{{ item.a }}</dd>
+            <section v-else-if="section.layout === 'callout'" v-reveal class="svc-callout max-w-4xl mb-16">
+              <h2 class="text-2xl font-bold text-gray-900 mb-3">{{ section.title }}</h2>
+              <p class="text-gray-700 leading-relaxed">{{ section.text }}</p>
+            </section>
+
+            <section v-else class="max-w-3xl mb-10">
+              <h2 class="text-2xl font-bold text-gray-900 mb-3">{{ section.title }}</h2>
+              <p v-if="section.text" class="text-gray-700 leading-relaxed">{{ section.text }}</p>
+              <ul v-if="section.items?.length" class="mt-4 space-y-2">
+                <li v-for="item in section.items" :key="item" class="text-gray-700">{{ item }}</li>
+              </ul>
+            </section>
+          </template>
+
+          <section v-if="service.packages?.length" id="pakiety" class="mb-20 scroll-mt-24" aria-labelledby="pakiety-title">
+            <div v-reveal class="max-w-3xl mb-10">
+              <h2 id="pakiety-title" class="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">{{ service.packagesTitle }}</h2>
+              <p v-if="service.packagesIntro" class="text-gray-700 leading-relaxed">{{ service.packagesIntro }}</p>
+            </div>
+            <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 md:items-stretch" role="list">
+              <li
+                v-for="(item, index) in service.packages"
+                :key="item.id"
+                v-reveal="index * 130"
+                class="svc-pkg"
+                :class="{ 'is-featured': item.featured }"
+                :data-testid="`package-${item.id}`"
+              >
+                <span v-if="item.featured" class="svc-pkg-badge">{{ $t('packages.popular') }}</span>
+                <h3 class="gx-h text-xl font-bold mb-1">{{ item.name }}</h3>
+                <p class="gx-muted text-sm mb-5">{{ item.channels }}</p>
+                <p class="mb-6">
+                  <span class="gx-h text-4xl font-extrabold" :class="{ 'gx-gt': item.featured }">{{ item.price }}</span>
+                  <span class="gx-muted ml-1.5 text-sm">{{ item.period }}</span>
+                </p>
+                <dl class="svc-pkg-stats mb-6">
+                  <div v-for="stat in item.stats" :key="stat.label">
+                    <dt>{{ stat.label }}</dt>
+                    <dd><CountUp :value="stat.value" /></dd>
+                  </div>
+                </dl>
+                <ul class="flex flex-col gap-2.5 mb-8 text-[15px] text-[#c9cde0]">
+                  <li v-for="(feature, k) in item.includes" :key="feature" class="flex items-start gap-2.5">
+                    <span class="gx-tick mt-0.5" :style="{ '--k': k }" aria-hidden="true">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    {{ feature }}
+                  </li>
+                </ul>
+                <button
+                  v-if="service.inquiry"
+                  type="button"
+                  class="mt-auto w-full"
+                  :class="item.featured ? 'gx-btn' : 'gx-ghost'"
+                  @click="goToInquiry(item.name)"
+                >
+                  {{ $t('serviceInquiry.choose') }}<span class="sr-only">: {{ item.name }}</span>
+                </button>
+              </li>
+            </ul>
+            <div v-reveal class="mt-8 max-w-4xl">
+              <p v-if="service.packagesNote" class="text-sm text-gray-600 leading-relaxed">{{ service.packagesNote }}</p>
+              <p v-if="service.adsNote" class="mt-3 text-sm text-gray-600 leading-relaxed">{{ service.adsNote }}</p>
+            </div>
+          </section>
+
+          <section v-if="service.faq?.length" class="mb-20 grid grid-cols-1 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-6 lg:gap-14">
+            <h2 v-reveal class="text-2xl sm:text-3xl font-bold text-gray-900">{{ $t('articles.faqTitle') }}</h2>
+            <div class="border-t border-gray-200">
+              <div
+                v-for="(item, index) in service.faq"
+                :key="item.q"
+                v-reveal="index * 70"
+                class="svc-faq-item"
+                :class="{ 'is-open': openFaq === index }"
+              >
+                <h3>
+                  <button
+                    :id="`faq-q-${index}`"
+                    type="button"
+                    class="svc-faq-q"
+                    :aria-expanded="openFaq === index"
+                    :aria-controls="`faq-a-${index}`"
+                    @click="openFaq = openFaq === index ? null : index"
+                  >
+                    {{ item.q }}
+                    <span class="svc-faq-icon" aria-hidden="true"></span>
+                  </button>
+                </h3>
+                <div :id="`faq-a-${index}`" class="svc-faq-a" role="region" :aria-labelledby="`faq-q-${index}`">
+                  <div><p>{{ item.a }}</p></div>
+                </div>
               </div>
-            </dl>
+            </div>
           </section>
 
           <router-link v-if="!service.inquiry" to="/kontakt" class="btn-primary inline-flex">{{ $t('hero.cta') }}</router-link>
-        </div>
 
-        <section
-          v-if="service.inquiry"
-          id="zapytanie"
-          ref="inquirySection"
-          class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24"
-          aria-labelledby="zapytanie-title"
-        >
-          <h2 id="zapytanie-title" class="text-2xl font-bold text-gray-900 mb-2">{{ service.inquiry.title }}</h2>
-          <p class="text-gray-700 mb-6 leading-relaxed">{{ service.inquiry.subtitle }}</p>
-          <ServiceInquiryForm
-            ref="inquiryForm"
-            :key="service.slug"
-            :source="service.inquiry.source"
-            :packages="service.packages || []"
-            :channels="service.inquiry.channels || []"
-          />
-        </section>
-      </article>
+          <section
+            v-if="service.inquiry"
+            id="zapytanie"
+            ref="inquirySection"
+            class="grid grid-cols-1 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] gap-10 lg:gap-14 scroll-mt-24"
+            aria-labelledby="zapytanie-title"
+          >
+            <div>
+              <div v-reveal>
+                <h2 id="zapytanie-title" class="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">{{ service.inquiry.title }}</h2>
+                <p class="text-gray-700 mb-10 leading-relaxed">{{ service.inquiry.subtitle }}</p>
+              </div>
+              <h3 v-reveal class="text-sm font-semibold uppercase tracking-wider text-gray-500 mb-5">{{ $t('serviceInquiry.stepsTitle') }}</h3>
+              <ol v-reveal class="svc-steps">
+                <li v-for="(step, index) in $tm('serviceInquiry.steps')" :key="index" v-reveal="250 + index * 220" class="svc-step">
+                  <span class="svc-step-dot" aria-hidden="true">{{ index + 1 }}</span>
+                  <div>
+                    <p class="font-semibold text-gray-900">{{ step.title }}</p>
+                    <p class="text-sm text-gray-600 leading-relaxed mt-1">{{ step.text }}</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+            <div v-reveal="150">
+              <ServiceInquiryForm
+                ref="inquiryForm"
+                :key="service.slug"
+                :source="service.inquiry.source"
+                :packages="service.packages || []"
+                :channels="service.inquiry.channels || []"
+              />
+            </div>
+          </section>
+        </article>
+      </div>
 
       <RelatedProjectList
         v-if="relatedProjects.length"
@@ -139,7 +213,7 @@
 </template>
 
 <script setup>
-import { computed, ref, nextTick } from 'vue'
+import { computed, ref, watch, nextTick } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { findService } from '@/data/services'
@@ -147,11 +221,19 @@ import { getProjectsByKeys } from '@/data/projects'
 import RelatedProjectList from '@/components/articles/RelatedProjectList.vue'
 import PageCta from '@/components/common/PageCta.vue'
 import ServiceInquiryForm from '@/components/services/ServiceInquiryForm.vue'
+import SocialFeedVisual from '@/components/services/SocialFeedVisual.vue'
+import CountUp from '@/components/services/CountUp.vue'
+import { vReveal } from '@/directives/reveal'
 
 const route = useRoute()
 const { t, locale } = useI18n()
 
 const service = computed(() => findService(route.params.slug, locale.value))
+const h1Words = computed(() => (service.value?.h1 || '').split(' '))
+
+// FAQ accordion: first answer open, reset when switching service pages
+const openFaq = ref(0)
+watch(() => route.params.slug, () => { openFaq.value = 0 })
 
 const categoryLabelKeys = {
   mobile: 'portfolio.filters.mobile',
@@ -176,68 +258,26 @@ const relatedProjects = computed(() => {
 const inquirySection = ref(null)
 const inquiryForm = ref(null)
 
+const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+const scrollToId = (id) => {
+  document.getElementById(id)?.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' })
+}
+
 // "Poproś o ofertę" / package buttons: preselect the package, scroll to the form, focus the first field
 const goToInquiry = async (packageName) => {
   if (packageName) {
     inquiryForm.value?.choosePackage(packageName)
   }
   await nextTick()
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  inquirySection.value?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' })
+  inquirySection.value?.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' })
   inquirySection.value?.querySelector('input')?.focus({ preventScroll: true })
 }
-</script>
 
-<style scoped>
-.svc-pkg {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  padding: 2rem;
-  border-radius: 24px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: linear-gradient(170deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015));
-  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+// Spotlight that follows the pointer on scope cards
+const trackPointer = (event) => {
+  const rect = event.currentTarget.getBoundingClientRect()
+  event.currentTarget.style.setProperty('--mx', `${event.clientX - rect.left}px`)
+  event.currentTarget.style.setProperty('--my', `${event.clientY - rect.top}px`)
 }
-.svc-pkg:hover {
-  transform: translateY(-6px);
-  border-color: rgba(255, 255, 255, 0.22);
-  box-shadow: 0 30px 80px -34px var(--gx-b);
-}
-.svc-pkg.is-featured {
-  border: 1px solid transparent;
-  background:
-    linear-gradient(170deg, #161227, #0b0b16) padding-box,
-    linear-gradient(135deg, var(--gx-a), var(--gx-b), var(--gx-c)) border-box;
-  box-shadow: 0 30px 90px -40px var(--gx-b);
-}
-.svc-pkg-stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.5rem;
-  padding: 0.9rem 0.5rem;
-  border-radius: 16px;
-  background: rgba(255, 255, 255, 0.04);
-  text-align: center;
-}
-.svc-pkg-stats dt {
-  order: 2;
-  font-size: 0.72rem;
-  line-height: 1.25;
-  color: #a9aec8;
-}
-.svc-pkg-stats dd {
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: #fff;
-}
-.svc-pkg-stats div {
-  display: flex;
-  flex-direction: column-reverse;
-  gap: 0.15rem;
-}
-@media (prefers-reduced-motion: reduce) {
-  .svc-pkg,
-  .svc-pkg:hover { transition: none; transform: none; }
-}
-</style>
+</script>

@@ -1,6 +1,6 @@
 <template>
   <div class="pt-12 sm:pt-14 lg:pt-16 pb-20">
-    <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">{{ policy.title }}</h1>
       <p class="text-gray-600 mb-10">{{ policy.updated }}</p>
 

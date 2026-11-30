@@ -8,6 +8,7 @@ import './assets/main.css'
 // Loaded separately so Tailwind's @apply in main.css never copies these remap rules into component classes
 import './assets/theme-dark.css'
 import './assets/portfolio-fx.css'
+import './assets/service-fx.css'
 
 // Consent Mode defaults must be queued before any Google tag can load
 initConsent()

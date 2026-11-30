@@ -1432,7 +1432,22 @@
       "body": "Odpowiemy z propozycją zakresu i ceny, zwykle w ciągu 24 godzin roboczych. Potwierdzenie wysłaliśmy na adres:",
       "again": "Wyślij kolejne zapytanie"
     },
-    "choose": "Zapytaj o ten pakiet"
+    "choose": "Zapytaj o ten pakiet",
+    "stepsTitle": "Co dalej?",
+    "steps": [
+      {
+        "title": "Wysyłasz zapytanie",
+        "text": "Kilka zdań o firmie i kanałach wystarczy na start."
+      },
+      {
+        "title": "Odpowiadamy z propozycją",
+        "text": "Zakres, pakiet i cena — zwykle w ciągu 24 godzin roboczych."
+      },
+      {
+        "title": "Krótka rozmowa i start",
+        "text": "Ustalamy styl komunikacji, dostępy do profili i harmonogram na pierwszy miesiąc."
+      }
+    ]
   },
   "cookies": {
     "title": "Pliki cookie",
@@ -1441,5 +1456,14 @@
     "accept": "Zaakceptuj",
     "reject": "Odrzuć",
     "settings": "Ustawienia cookies"
+  },
+  "socialVisual": {
+    "brand": "Twoja marka",
+    "schedule": "Harmonogram publikacji",
+    "toasts": [
+      "Post opublikowany",
+      "Nowy komentarz",
+      "Nowa wiadomość"
+    ]
   }
 }
