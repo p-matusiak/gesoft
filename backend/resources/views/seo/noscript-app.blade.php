@@ -17,7 +17,7 @@
     <p>{{ $app['platformNote'] }}</p>
 
     @if (!empty($app['appUrl']))
-        <p><a href="{{ $app['appUrl'] }}">Otwórz Warun PG</a></p>
+        <p><a href="{{ $app['appUrl'] }}">{{ $app['appUrlLabel'] ?? 'Otwórz '.$app['name'] }}</a></p>
     @endif
     @if (!empty($app['playUrl']))
         <p><a href="{{ $app['playUrl'] }}">Pobierz z Google Play</a></p>
@@ -64,8 +64,8 @@
 
     <h2>Dokumenty i informacje</h2>
     <ul>
-        <li><a href="https://gesoft.pl/aplikacje/{{ $app['slug'] }}/polityka-prywatnosci">Polityka prywatności</a></li>
-        <li><a href="https://gesoft.pl/aplikacje/{{ $app['slug'] }}/regulamin">Regulamin</a></li>
+        <li><a href="{{ $app['privacyUrl'] ?? 'https://gesoft.pl/aplikacje/'.$app['slug'].'/polityka-prywatnosci' }}">Polityka prywatności</a></li>
+        <li><a href="{{ $app['termsUrl'] ?? 'https://gesoft.pl/aplikacje/'.$app['slug'].'/regulamin' }}">Regulamin</a></li>
         <li><a href="mailto:{{ $app['email'] }}">Kontakt z producentem</a></li>
         <li><a href="{{ $app['website'] }}">Strona główna GESOFT</a></li>
     </ul>

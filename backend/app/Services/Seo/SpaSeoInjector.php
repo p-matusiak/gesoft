@@ -568,7 +568,7 @@ class SpaSeoInjector
             return [
                 'title' => 'Nasze oprogramowanie | GESOFT',
                 'description' => 'Oprogramowanie tworzone i rozwijane przez GESOFT. Każda aplikacja ma opis, funkcje, politykę prywatności i regulamin.',
-                'keywords' => 'aplikacje, GESOFT, PinTrail, Warun PG, Work Time Tracker, Android',
+                'keywords' => 'aplikacje, GESOFT, '.implode(', ', array_column($apps, 'name')).', Android',
                 'path' => $path,
                 'url' => self::BASE_URL.'/aplikacje',
                 'ogType' => 'website',
@@ -608,10 +608,10 @@ class SpaSeoInjector
 
         $documentKey = $matches[2] ?? null;
         if ($documentKey === 'polityka-prywatnosci') {
-            return $this->appDocumentSeo($app, $app['privacy'], $path);
+            return empty($app['privacy']) ? null : $this->appDocumentSeo($app, $app['privacy'], $path);
         }
         if ($documentKey === 'regulamin') {
-            return $this->appDocumentSeo($app, $app['terms'], $path);
+            return empty($app['terms']) ? null : $this->appDocumentSeo($app, $app['terms'], $path);
         }
 
         $image = self::BASE_URL.$app['ogImage'];

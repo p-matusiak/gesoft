@@ -702,5 +702,187 @@
     },
     "playUrl": "https://play.google.com/store/apps/details?id=pl.gesoft.worktimetracker",
     "playVerifiedAt": "2026-11-05"
+  },
+  "bikego": {
+    "name": "BikeGo",
+    "tagline": "Twoja droga. Twój rytm.",
+    "summary": "Licznik rowerowy GPS na Androida. Nagrywaj przejazdy, śledź dystans, prędkość i przewyższenia, wyznaczaj cele i wracaj do historii tras — także w przeglądarce.",
+    "publisherName": "GESOFT Paweł Matusiak",
+    "platform": "Android i WWW",
+    "platformNote": "Android 7.0 lub nowszy. Nagrywanie przejazdu działa bez internetu; konto, synchronizacja i wersja w przeglądarce wymagają połączenia.",
+    "seoTitle": "BikeGo – licznik rowerowy GPS na Androida | GESOFT",
+    "seoDescription": "BikeGo nagrywa trasy rowerowe z GPS: dystans, czas jazdy, prędkość, przewyższenia, cele i historia przejazdów. Eksport GPX i wersja w przeglądarce.",
+    "ogTitle": "BikeGo – Twoja droga. Twój rytm.",
+    "ogDescription": "Licznik rowerowy GPS: nagrywaj przejazdy, śledź postępy i wracaj do swoich tras.",
+    "canonical": "https://gesoft.pl/aplikacje/bikego",
+    "keywords": "BikeGo, licznik rowerowy, GPS, trasy rowerowe, Android, GESOFT",
+    "icon": "/aplikacje/bikego/google-play/icon.png",
+    "iconMissing": "Ikona BikeGo",
+    "ogImage": "/aplikacje/bikego/google-play/icon.png",
+    "ogImageWidth": 512,
+    "ogImageHeight": 512,
+    "appUrl": "https://bikego.gesoft.pl",
+    "appUrlLabel": "Otwórz BikeGo w przeglądarce",
+    "playUrl": "https://play.google.com/store/apps/details?id=pl.gesoft.bikego",
+    "about": [
+      "BikeGo to aplikacja dla osób, które lubią jazdę na rowerze i chcą zachować wspomnienia ze swoich przejazdów. Nagrywaj trasy, obserwuj postępy i wracaj do przebytych kilometrów — po krótkiej przejażdżce, codziennym dojeździe albo dłuższej wyprawie.",
+      "Podczas jazdy aplikacja zapisuje przebieg trasy na podstawie GPS: dystans, aktywny czas jazdy, prędkość i przewyższenie. Nagrywanie można wstrzymać na postoju i wznowić, a podział na segmenty zachowuje przerwy w zapisie. Brak internetu nie przerywa nagrywania.",
+      "Konto online synchronizuje profil, cele i historię przejazdów między urządzeniami. W przeglądarce obejrzysz zsynchronizowane trasy na interaktywnej mapie z wykresami wysokości i prędkości oraz udostępnisz wybraną trasę publicznym linkiem, który możesz w każdej chwili wyłączyć."
+    ],
+    "features": [
+      {
+        "title": "Nagrywanie z GPS",
+        "text": "Dystans, aktywny czas jazdy, prędkość i przewyższenie. Pauza na postoju i segmenty, także bez internetu."
+      },
+      {
+        "title": "Historia i postępy",
+        "text": "Własne nazwy przejazdów, ulubione trasy, statystyki tygodnia, miesiąca i roku oraz eksport do GPX."
+      },
+      {
+        "title": "Cele dystansu",
+        "text": "Cele na 7, 30 i 365 dni. Każdy przejazd przybliża Cię do ich realizacji."
+      },
+      {
+        "title": "Wersja w przeglądarce",
+        "text": "Mapa trasy ze startem i metą, wykresy wysokości i prędkości oraz udostępnianie trasy linkiem."
+      }
+    ],
+    "steps": [
+      "Zainstaluj BikeGo i załóż konto. Pierwsza rejestracja i pierwsze logowanie na urządzeniu wymagają internetu.",
+      "Uzupełnij profil i ustaw cele dystansu na 7, 30 lub 365 dni.",
+      "Naciśnij Start i jedź. Aplikacja zapisuje ślad GPS, dystans, czas, prędkość i przewyższenie; na postoju możesz wstrzymać nagrywanie.",
+      "Po zakończeniu nadaj przejazdowi nazwę, oznacz go jako ulubiony albo wyeksportuj do pliku GPX.",
+      "Przeglądaj historię i postępy w aplikacji lub w przeglądarce na bikego.gesoft.pl."
+    ],
+    "result": "Kolejne kilometry zostają w historii. Synchronizacja z kontem następuje, gdy telefon odzyska połączenie z internetem.",
+    "screenshots": [
+      {
+        "src": "/aplikacje/bikego/google-play/screen-03.png",
+        "caption": "Postępy: dystans, czas jazdy, przewyższenia i wykres tygodnia.",
+        "alt": "BikeGo: Postępy: dystans, czas jazdy, przewyższenia i wykres tygodnia.",
+        "missing": "screen-03.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/bikego/google-play/screen-01.png",
+        "caption": "Ślad GPS przejazdu na mapie z profilem wysokości.",
+        "alt": "BikeGo: Ślad GPS przejazdu na mapie z profilem wysokości.",
+        "missing": "screen-01.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/bikego/google-play/screen-02.png",
+        "caption": "Szczegóły trasy: dystans, prędkość, przewyższenia i kalorie.",
+        "alt": "BikeGo: Szczegóły trasy: dystans, prędkość, przewyższenia i kalorie.",
+        "missing": "screen-02.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/bikego/google-play/screen-04.png",
+        "caption": "Historia przejazdów z wyszukiwaniem i ulubionymi trasami.",
+        "alt": "BikeGo: Historia przejazdów z wyszukiwaniem i ulubionymi trasami.",
+        "missing": "screen-04.png",
+        "landscape": false
+      }
+    ],
+    "nip": "9372553467",
+    "email": "devgesoft@gmail.com",
+    "website": "https://gesoft.pl",
+    "privacyUrl": "https://bikego.gesoft.pl/privacy",
+    "termsUrl": "https://bikego.gesoft.pl/terms",
+    "operatingSystem": "Android, Web",
+    "applicationCategory": "SportsApplication",
+    "playVerifiedAt": "2026-11-30"
+  },
+  "grupa-poludnie": {
+    "name": "Grupa Południe",
+    "tagline": "Poznaj ludzi i zobacz, dokąd pojedziemy następnym razem.",
+    "summary": "Aplikacja społeczności Grupa Południe: wydarzenia, wyjazdy i spływy w jednym miejscu. Rezerwuj miejsce, opłacaj udział, odbieraj bilet i umawiaj wspólne przejazdy.",
+    "publisherName": "GESOFT Paweł Matusiak",
+    "platform": "Android",
+    "platformNote": "Android 7.0 lub nowszy. Konto zakładasz adresem e-mail albo kontem Google; dane konta zmienisz, a konto usuniesz w aplikacji.",
+    "seoTitle": "Grupa Południe – wydarzenia i wyjazdy w aplikacji | GESOFT",
+    "seoDescription": "Aplikacja Grupy Południe: integracje, spływy kajakowe, rejsy i wyjazdy w góry. Rezerwacja miejsca, płatność, bilet, wspólne przejazdy i galerie zdjęć.",
+    "ogTitle": "Grupa Południe – wydarzenia i wyjazdy w jednym miejscu",
+    "ogDescription": "Sprawdź, co nas czeka, zarezerwuj miejsce i miej bilet zawsze przy sobie.",
+    "canonical": "https://gesoft.pl/aplikacje/grupa-poludnie",
+    "keywords": "Grupa Południe, wydarzenia, wyjazdy, spływy kajakowe, rezerwacje, bilety, Android, GESOFT",
+    "icon": "/aplikacje/grupa-poludnie/google-play/icon.png",
+    "iconMissing": "Ikona Grupa Południe",
+    "ogImage": "/aplikacje/grupa-poludnie/google-play/icon.png",
+    "ogImageWidth": 512,
+    "ogImageHeight": 512,
+    "appUrl": "https://grupa-poludnie.com",
+    "appUrlLabel": "Strona Grupy Południe",
+    "playUrl": "https://play.google.com/store/apps/details?id=pl.gesoft.grupapoludnie",
+    "about": [
+      "Grupa Południe to społeczność ludzi, którzy lubią wspólnie spędzać czas, poznawać nowe osoby i przeżywać coś więcej niż kolejny wieczór w domu. Aplikacja zbiera w jednym miejscu wszystko, co dzieje się wokół grupy, żeby dołączenie do wyjazdu czy spotkania zajmowało chwilę.",
+      "Integracje w miastach, spływy kajakowe, rejsy, weekendowe wypady i wyjazdy w góry: w aplikacji sprawdzisz, co nas czeka, zarezerwujesz miejsce, opłacisz udział i odbierzesz bilet, który w dniu wydarzenia masz zawsze przy sobie.",
+      "Możesz zaoferować wolne miejsca w samochodzie albo zgłosić się na przejazd, zadeklarować, co weźmiesz na wydarzenie, i dostawać powiadomienia o ważnych zmianach. Po wydarzeniu zostają galerie zdjęć i filmy z poprzednich wypraw."
+    ],
+    "features": [
+      {
+        "title": "Wydarzenia i wyjazdy",
+        "text": "Integracje, spływy, rejsy i wyjazdy w góry w jednym miejscu, z wyszukiwarką i filtrami."
+      },
+      {
+        "title": "Rezerwacja i bilet",
+        "text": "Rezerwujesz miejsce, opłacasz udział i odbierasz bilet, który masz zawsze w telefonie."
+      },
+      {
+        "title": "Wspólne przejazdy",
+        "text": "Oferujesz wolne miejsca w samochodzie albo zgłaszasz się na przejazd z dogodnego miejsca."
+      },
+      {
+        "title": "Galerie i społeczność",
+        "text": "Zdjęcia i filmy z poprzednich wypraw oraz ludzie, którzy jeżdżą razem z Tobą."
+      }
+    ],
+    "steps": [
+      "Zainstaluj aplikację i załóż konto adresem e-mail albo zaloguj się kontem Google.",
+      "Przejrzyj nadchodzące wydarzenia i wyjazdy; użyj wyszukiwarki i filtrów.",
+      "Zarezerwuj miejsce, opłać udział i odbierz bilet w aplikacji.",
+      "Zaproponuj wolne miejsca w samochodzie albo zgłoś się na przejazd i zadeklaruj, co weźmiesz ze sobą.",
+      "Po wydarzeniu wracaj do galerii zdjęć i filmów z wyprawy."
+    ],
+    "result": "Wszystko o wyjeździe w jednym miejscu — od rezerwacji po zdjęcia. Dane konta zmienisz, a samo konto usuniesz w aplikacji.",
+    "screenshots": [
+      {
+        "src": "/aplikacje/grupa-poludnie/google-play/screen-04.png",
+        "caption": "Ekran główny z galeriami, wydarzeniami i społecznością.",
+        "alt": "Grupa Południe: Ekran główny z galeriami, wydarzeniami i społecznością.",
+        "missing": "screen-04.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/grupa-poludnie/google-play/screen-03.png",
+        "caption": "Szczegóły wydarzenia z terminem, miejscem i rezerwacją.",
+        "alt": "Grupa Południe: Szczegóły wydarzenia z terminem, miejscem i rezerwacją.",
+        "missing": "screen-03.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/grupa-poludnie/google-play/screen-06.png",
+        "caption": "Galeria zdjęć z poprzedniego wyjazdu.",
+        "alt": "Grupa Południe: Galeria zdjęć z poprzedniego wyjazdu.",
+        "missing": "screen-06.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/grupa-poludnie/google-play/screen-01.png",
+        "caption": "Wyszukiwanie wydarzeń z filtrami i kategoriami.",
+        "alt": "Grupa Południe: Wyszukiwanie wydarzeń z filtrami i kategoriami.",
+        "missing": "screen-01.png",
+        "landscape": false
+      }
+    ],
+    "nip": "9372553467",
+    "email": "devgesoft@gmail.com",
+    "website": "https://gesoft.pl",
+    "privacyUrl": "https://grupa-poludnie.com/polityka-prywatnosci",
+    "termsUrl": "https://grupa-poludnie.com/regulamin",
+    "operatingSystem": "Android",
+    "applicationCategory": "LifestyleApplication",
+    "playVerifiedAt": "2026-11-30"
   }
 }
