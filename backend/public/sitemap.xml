@@ -821,4 +821,31 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://gesoft.pl/aplikacje/vpn-client</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/vpn-client"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/vpn-client?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/vpn-client"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://gesoft.pl/aplikacje/vpn-client/polityka-prywatnosci</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/vpn-client/polityka-prywatnosci"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/vpn-client/polityka-prywatnosci?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/vpn-client/polityka-prywatnosci"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://gesoft.pl/aplikacje/vpn-client/regulamin</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gesoft.pl/aplikacje/vpn-client/regulamin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gesoft.pl/aplikacje/vpn-client/regulamin?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gesoft.pl/aplikacje/vpn-client/regulamin"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
 </urlset>

@@ -27,7 +27,7 @@
                   <div>
                     <h2 class="gx-h text-3xl sm:text-4xl font-bold text-white">{{ app.name }}</h2>
                     <p class="mt-1 inline-flex items-center gap-2 text-sm gx-muted">
-                      <span class="gx-dot" aria-hidden="true"></span>{{ app.platform }} · Google Play
+                      <span class="gx-dot" aria-hidden="true"></span>{{ app.platform }} · {{ app.playUrl ? 'Google Play' : 'wkrótce w Google Play' }}
                     </p>
                   </div>
                 </div>

@@ -884,5 +884,290 @@
     "operatingSystem": "Android",
     "applicationCategory": "LifestyleApplication",
     "playVerifiedAt": "2026-11-30"
+  },
+  "vpn-client": {
+    "name": "L2TP/IPsec VPN",
+    "tagline": "Twój serwer L2TP/IPsec znów na Androidzie.",
+    "summary": "Klient VPN L2TP/IPsec PSK dla Androida 12 i nowszych. Łączy z Twoim routerem lub serwerem firmowym, ma kafelek szybkich ustawień, diagnostykę połączenia i tunel dzielony. Bez reklam i śledzenia.",
+    "publisherName": "GESOFT Paweł Matusiak",
+    "platform": "Android",
+    "platformNote": "Android 12 lub nowszy. Wymaga własnego serwera L2TP/IPsec PSK (IKEv1). Interfejs po polsku, angielsku, niemiecku, francusku i rosyjsku.",
+    "seoTitle": "L2TP/IPsec VPN – klient VPN na Androida | GESOFT",
+    "seoDescription": "Klient VPN L2TP/IPsec PSK (IKEv1) na Androida 12+: kafelek szybkich ustawień, tunel dzielony, diagnostyka i Kill Switch. Bez reklam, bez zbierania danych.",
+    "ogTitle": "L2TP/IPsec VPN – klient VPN do Twojego serwera",
+    "ogDescription": "Połącz Androida z własnym routerem lub serwerem L2TP/IPsec. Bez roota, bez reklam, bez śledzenia.",
+    "canonical": "https://gesoft.pl/aplikacje/vpn-client",
+    "keywords": "L2TP/IPsec VPN, klient VPN, L2TP, IPsec, PSK, IKEv1, Android 12, MikroTik, GESOFT",
+    "icon": "/aplikacje/vpn-client/google-play/icon.png",
+    "iconMissing": "Ikona L2TP/IPsec VPN",
+    "ogImage": "/aplikacje/vpn-client/google-play/feature.png",
+    "ogImageWidth": 1024,
+    "ogImageHeight": 500,
+    "about": [
+      "Android 12 usunął wbudowaną obsługę L2TP/IPsec. L2TP/IPsec VPN ją przywraca: cały stos protokołów działa w aplikacji, bez roota, bez dodatkowych aplikacji i bez serwera pośredniczącego.",
+      "Aplikacja łączy się z Twoim własnym serwerem lub routerem, na przykład MikroTik, strongSwan, Libreswan albo NAS, przez L2TP/IPsec z kluczem współdzielonym (PSK, IKEv1). Uwierzytelnianie użytkownika obsługuje MS-CHAPv2 i CHAP. To nie jest usługa VPN: potrzebujesz serwera, do którego masz dane dostępowe.",
+      "Jedno dotknięcie kafelka w szybkich ustawieniach włącza lub wyłącza VPN. Możesz kierować przez tunel cały ruch z blokadą wycieków IPv6 albo tylko wybrane podsieci i aplikacje. Ekran diagnostyki pokazuje etapy IKE, IPsec, L2TP i PPP oraz rozróżnia błędne hasło, zły klucz PSK i brak odpowiedzi serwera.",
+      "Brak reklam, analityki, telemetrii i kont. Hasło i klucz PSK są szyfrowane AES-GCM z kluczem w Android Keystore i nie trafiają do kopii zapasowych. Domyślnie używane są najsilniejsze algorytmy: AES-256, SHA-256 i DH 2048 bit."
+    ],
+    "features": [
+      {
+        "title": "Kafelek szybkich ustawień",
+        "text": "Jedno dotknięcie włącza VPN, kolejne wyłącza. Działa bez otwierania aplikacji i pokazuje rzeczywisty stan połączenia."
+      },
+      {
+        "title": "Tunel pełny lub dzielony",
+        "text": "Cały ruch przez VPN z blokadą wycieków IPv6 albo tylko wybrane podsieci CIDR i aplikacje. Własne DNS i MTU."
+      },
+      {
+        "title": "Diagnostyka połączenia",
+        "text": "Etapy IKE, IPsec, L2TP i PPP, parametry sesji, trasy i kody błędów. Dziennik eksportowany w wersji zanonimizowanej."
+      },
+      {
+        "title": "Zawsze połączony",
+        "text": "Ponowne łączenie po utracie sieci i przy zmianie Wi-Fi/LTE/5G, auto-łączenie w niezaufanym Wi-Fi oraz systemowy Kill Switch."
+      }
+    ],
+    "steps": [
+      "Zainstaluj L2TP/IPsec VPN na telefonie lub tablecie z Androidem 12 lub nowszym.",
+      "Dodaj profil: adres serwera, nazwę użytkownika, hasło i klucz współdzielony (PSK) otrzymane od administratora serwera.",
+      "Wybierz tunel pełny albo dzielony i opcjonalnie wskaż aplikacje, DNS i MTU.",
+      "Naciśnij Połącz i zaakceptuj systemową zgodę na VPN. Gdy tunel działa, widzisz powiadomienie z czasem sesji.",
+      "Dodaj kafelek do szybkich ustawień, aby włączać VPN jednym dotknięciem. W razie problemu otwórz Diagnostykę."
+    ],
+    "result": "Ruch urządzenia trafia tylko do Twojego serwera. Wydawca nie widzi go i nie zbiera żadnych danych.",
+    "screenshots": [
+      {
+        "src": "/aplikacje/vpn-client/google-play/screen-01.png",
+        "caption": "Ekran główny: profil, przycisk połączenia i informacja o protokole.",
+        "alt": "L2TP/IPsec VPN: Ekran główny: profil, przycisk połączenia i informacja o protokole.",
+        "missing": "screen-01.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/vpn-client/google-play/screen-02.png",
+        "caption": "Połączony tunel: stan na żywo oraz prędkość pobierania i wysyłania.",
+        "alt": "L2TP/IPsec VPN: Połączony tunel: stan na żywo oraz prędkość pobierania i wysyłania.",
+        "missing": "screen-02.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/vpn-client/google-play/screen-03.png",
+        "caption": "Profile VPN: tworzenie, edycja, duplikowanie i profil domyślny.",
+        "alt": "L2TP/IPsec VPN: Profile VPN: tworzenie, edycja, duplikowanie i profil domyślny.",
+        "missing": "screen-03.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/vpn-client/google-play/screen-04.png",
+        "caption": "Diagnostyka: etapy IKE, IPsec, L2TP i PPP oraz parametry sesji.",
+        "alt": "L2TP/IPsec VPN: Diagnostyka: etapy IKE, IPsec, L2TP i PPP oraz parametry sesji.",
+        "missing": "screen-04.png",
+        "landscape": false
+      },
+      {
+        "src": "/aplikacje/vpn-client/google-play/screen-05.png",
+        "caption": "Ustawienia: tunel pełny lub dzielony, DNS, MTU i auto-łączenie.",
+        "alt": "L2TP/IPsec VPN: Ustawienia: tunel pełny lub dzielony, DNS, MTU i auto-łączenie.",
+        "missing": "screen-05.png",
+        "landscape": false
+      }
+    ],
+    "nip": "9372553467",
+    "email": "devgesoft@gmail.com",
+    "website": "https://gesoft.pl",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "privacy": {
+      "seoTitle": "Polityka prywatności L2TP/IPsec VPN | GESOFT",
+      "seoDescription": "Polityka prywatności aplikacji L2TP/IPsec VPN na Androida. Aplikacja nie zbiera danych. Wydawca: GESOFT Paweł Matusiak, NIP 9372553467. Kontakt: devgesoft@gmail.com.",
+      "canonical": "https://gesoft.pl/aplikacje/vpn-client/polityka-prywatnosci",
+      "title": "Polityka prywatności L2TP/IPsec VPN",
+      "date": "1 grudnia 2026",
+      "modified": "2026-12-01",
+      "sections": [
+        {
+          "heading": "1. Administrator i kontakt",
+          "paragraphs": [
+            "Wydawcą aplikacji L2TP/IPsec VPN (pakiet pl.gesoft.vpnclient) jest GESOFT Paweł Matusiak, ul. Wielkopolska 38/2, 43-300 Bielsko-Biała, NIP 9372553467, REGON 380242220. Kontakt w sprawach aplikacji i prywatności: devgesoft@gmail.com.",
+            "Wydawca jest administratorem wyłącznie tych danych, które dobrowolnie przekażesz mu w korespondencji, na przykład w zgłoszeniu błędu. Sama aplikacja nie przekazuje wydawcy żadnych danych."
+          ]
+        },
+        {
+          "heading": "2. Aplikacja nie zbiera danych",
+          "paragraphs": [
+            "L2TP/IPsec VPN nie zbiera, nie przesyła i nie udostępnia wydawcy ani innym podmiotom żadnych danych osobowych. Aplikacja działa wyłącznie na Twoim urządzeniu. Wydawca nie ma serwerów, z którymi aplikacja się łączy, i nie widzi Twojego ruchu sieciowego.",
+            "Aplikacja jest klientem VPN do serwera, który sam wskazujesz. Nie jest usługą VPN: wydawca nie dostarcza serwera, nie zapewnia anonimowości ani dostępu do treści."
+          ]
+        },
+        {
+          "heading": "3. Dane zapisane na urządzeniu",
+          "paragraphs": [
+            "Konfiguracja profilu VPN: nazwa profilu, adres serwera, nazwa użytkownika, opcjonalna nazwa grupy oraz ustawienia sieci, takie jak tunel pełny lub dzielony, podsieci, wybrane aplikacje, serwery DNS i MTU. Dane służą wyłącznie do zestawienia połączenia.",
+            "Hasło i klucz współdzielony (PSK) są zapisywane lokalnie i szyfrowane algorytmem AES-256-GCM kluczem chronionym przez Android Keystore. Nigdy nie są zapisywane jawnym tekstem ani w dzienniku.",
+            "Dziennik diagnostyczny jest przechowywany tylko w pamięci aplikacji, bez haseł i kluczy. Opuszcza urządzenie wyłącznie wtedy, gdy sam go skopiujesz, udostępnisz lub zapiszesz. Eksport jest zanonimizowany: adresy IP, nazwa serwera i nazwa użytkownika są zastępowane znacznikami. To Ty decydujesz, komu go przekażesz.",
+            "Dane konfiguracji są wyłączone z kopii zapasowych Androida i z przenoszenia na inne urządzenie."
+          ]
+        },
+        {
+          "heading": "4. Dokąd trafia Twój ruch sieciowy",
+          "paragraphs": [
+            "Aplikacja kieruje ruch urządzenia wyłącznie do serwera VPN wskazanego przez Ciebie w profilu, na przykład Twojego routera lub serwera firmowego. Aby uwierzytelnić tunel, aplikacja przesyła na ten serwer Twoją nazwę użytkownika, hasło i dowód znajomości klucza PSK. Nie ma serwerów pośredniczących ani serwerów wydawcy.",
+            "Za przetwarzanie danych na serwerze VPN odpowiada jego administrator, na przykład Twój pracodawca, szkoła albo Ty sam. Zasady prywatności tego serwera ustala jego administrator."
+          ]
+        },
+        {
+          "heading": "5. Czego aplikacja nie robi",
+          "paragraphs": [
+            "Brak reklam, analityki, telemetrii, raportowania awarii do usług zewnętrznych, kont użytkowników, identyfikatora reklamowego, trackerów i bibliotek (SDK) firm trzecich. Wydawca nie sprzedaje danych, ponieważ ich nie otrzymuje."
+          ]
+        },
+        {
+          "heading": "6. Uprawnienia",
+          "paragraphs": [
+            "INTERNET i ACCESS_NETWORK_STATE: połączenie z Twoim serwerem VPN, wykrywanie zmian sieci i ponowne łączenie.",
+            "ACCESS_WIFI_STATE: rozpoznanie sieci Wi-Fi na potrzeby opcjonalnego łączenia w niezaufanych sieciach.",
+            "FOREGROUND_SERVICE (specialUse: vpn_tunnel) i POST_NOTIFICATIONS: utrzymanie tunelu w tle i stałe powiadomienie, gdy VPN jest aktywny.",
+            "Systemowa zgoda na VPN (VpnService): Android pyta o nią przed pierwszym połączeniem.",
+            "Aplikacja nie ma dostępu do lokalizacji, kontaktów, SMS-ów, połączeń, aparatu, mikrofonu ani plików."
+          ]
+        },
+        {
+          "heading": "7. Korespondencja z wydawcą",
+          "paragraphs": [
+            "Jeśli napiszesz do wydawcy, przetwarza on Twój adres e-mail i treść wiadomości w celu udzielenia odpowiedzi i obsługi zgłoszenia, na podstawie prawnie uzasadnionego interesu (art. 6 ust. 1 lit. f RODO). Korespondencja jest przechowywana tak długo, jak to potrzebne do obsługi zgłoszenia i ewentualnych roszczeń.",
+            "Nie wysyłaj w zgłoszeniu haseł ani kluczy PSK. Jeśli dołączasz dziennik, użyj eksportu zanonimizowanego."
+          ]
+        },
+        {
+          "heading": "8. Odbiorcy i przekazywanie poza EOG",
+          "paragraphs": [
+            "Wydawca nie przekazuje danych innym podmiotom i nie przekazuje ich poza Europejski Obszar Gospodarczy. Aplikację dystrybuuje Google Play, który przetwarza dane związane z pobraniem i aktualizacjami na własnych zasadach."
+          ]
+        },
+        {
+          "heading": "9. Usuwanie danych",
+          "paragraphs": [
+            "Usunięcie profilu usuwa jego hasło i klucz PSK. Odinstalowanie aplikacji albo wyczyszczenie jej danych w ustawieniach Androida usuwa wszystkie dane zapisane przez aplikację. Nie ma konta do usunięcia."
+          ]
+        },
+        {
+          "heading": "10. Twoje prawa",
+          "paragraphs": [
+            "W zakresie danych przetwarzanych przez wydawcę masz prawo dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, sprzeciwu i przenoszenia danych. Napisz na devgesoft@gmail.com.",
+            "Masz prawo wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa."
+          ]
+        },
+        {
+          "heading": "11. Dzieci",
+          "paragraphs": [
+            "Aplikacja jest narzędziem sieciowym dla osób dorosłych i nie jest kierowana do dzieci."
+          ]
+        },
+        {
+          "heading": "12. Zmiany polityki",
+          "paragraphs": [
+            "Polityka jest dostępna pod adresem:",
+            "https://gesoft.pl/aplikacje/vpn-client/polityka-prywatnosci",
+            "Wersja obowiązuje od 1 grudnia 2026. O istotnych zmianach wydawca informuje przez aktualizację tej strony i opisu aplikacji w Google Play. Jeśli aplikacja zacznie zbierać dane, polityka zostanie zmieniona przed udostępnieniem takiej wersji."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "seoTitle": "Regulamin L2TP/IPsec VPN | GESOFT",
+      "seoDescription": "Regulamin aplikacji L2TP/IPsec VPN na Androida. Wydawca: GESOFT Paweł Matusiak, NIP 9372553467. Kontakt: devgesoft@gmail.com.",
+      "canonical": "https://gesoft.pl/aplikacje/vpn-client/regulamin",
+      "title": "Regulamin L2TP/IPsec VPN",
+      "date": "1 grudnia 2026",
+      "modified": "2026-12-01",
+      "sections": [
+        {
+          "heading": "1. Wydawca i definicje",
+          "paragraphs": [
+            "Wydawcą i usługodawcą aplikacji L2TP/IPsec VPN (pakiet pl.gesoft.vpnclient) jest GESOFT Paweł Matusiak, ul. Wielkopolska 38/2, 43-300 Bielsko-Biała, NIP 9372553467, REGON 380242220. Kontakt: devgesoft@gmail.com.",
+            "Aplikacja oznacza program na Androida udostępniany przez Google Play. Użytkownik oznacza osobę korzystającą z Aplikacji. Regulamin określa zasady korzystania z Aplikacji i jest regulaminem w rozumieniu ustawy o świadczeniu usług drogą elektroniczną."
+          ]
+        },
+        {
+          "heading": "2. Czym jest Aplikacja",
+          "paragraphs": [
+            "Aplikacja jest bezpłatnym klientem VPN, który łączy urządzenie z serwerem lub routerem Użytkownika przez protokół L2TP/IPsec z kluczem współdzielonym (PSK, IKEv1). Nie wyświetla reklam.",
+            "Aplikacja nie jest usługą VPN. Wydawca nie dostarcza serwera VPN, nie pośredniczy w ruchu, nie zapewnia anonimowości ani dostępu do treści i nie służy do omijania ograniczeń regionalnych."
+          ]
+        },
+        {
+          "heading": "3. Wymagania techniczne",
+          "paragraphs": [
+            "Do korzystania potrzebujesz urządzenia z Androidem 12 lub nowszym, dostępu do internetu oraz serwera zgodnego z L2TP/IPsec PSK (IKEv1), do którego masz dane dostępowe. Aplikacja nie obsługuje serwerów wyłącznie IKEv2, OpenVPN ani WireGuard. Wewnątrz tunelu obsługiwany jest IPv4.",
+            "Rozpoczęcie korzystania z Aplikacji po udostępnieniu regulaminu oznacza jego akceptację. Nie trzeba zakładać konta. Warunki pobrania i aktualizacji określa także regulamin Google Play."
+          ]
+        },
+        {
+          "heading": "4. Licencja",
+          "paragraphs": [
+            "Wydawca udziela Użytkownikowi niewyłącznej, nieprzenoszalnej i bezpłatnej licencji na korzystanie z Aplikacji na własne potrzeby. Zabronione są odsprzedaż Aplikacji, jej rozpowszechnianie w zmienionej postaci oraz dekompilacja w zakresie wykraczającym poza dozwolony przez prawo.",
+            "Komponenty zewnętrzne zawarte w Aplikacji są udostępniane na ich własnych licencjach, opisanych w Aplikacji."
+          ]
+        },
+        {
+          "heading": "5. Zasady korzystania",
+          "paragraphs": [
+            "Łącz się wyłącznie z sieciami i serwerami, do których masz prawo dostępu. Nie używaj Aplikacji do działań niezgodnych z prawem, w tym do uzyskiwania nieuprawnionego dostępu do cudzych sieci lub zakłócania ich działania.",
+            "Korzystanie z VPN bywa ograniczone przepisami niektórych krajów. Użytkownik odpowiada za zgodność korzystania z Aplikacji z prawem kraju, w którym przebywa."
+          ]
+        },
+        {
+          "heading": "6. Bezpieczeństwo i tryb zgodności",
+          "paragraphs": [
+            "Domyślnie Aplikacja używa algorytmów AES-256, SHA-256 i grupy DH 2048 bit. Starsze algorytmy (3DES, SHA-1, MODP-1024, PAP) są słabsze; Użytkownik włącza je świadomie w trybie zgodności, po ostrzeżeniu, i na własne ryzyko.",
+            "L2TP/IPsec z kluczem współdzielonym jest starszym protokołem. Używaj długiego, losowego klucza PSK i silnych haseł, chroń dane logowania i zabezpiecz urządzenie blokadą ekranu."
+          ]
+        },
+        {
+          "heading": "7. Dostępność i odpowiedzialność",
+          "paragraphs": [
+            "Wydawca dokłada starań, aby Aplikacja działała poprawnie, ale nie gwarantuje współpracy z każdym serwerem, routerem ani siecią operatora. Działanie połączenia zależy także od konfiguracji serwera Użytkownika i od sieci, z której korzysta.",
+            "W granicach dozwolonych przez prawo wydawca nie odpowiada za działanie serwerów VPN Użytkownika, przerwy w dostępie do sieci, utratę danych przechowywanych poza Aplikacją ani skutki korzystania z trybu zgodności. Ograniczenia nie dotyczą szkody wyrządzonej umyślnie.",
+            "Żadne postanowienie regulaminu nie wyłącza ani nie ogranicza praw konsumenta, w tym odpowiedzialności za brak zgodności treści cyfrowej z umową, których nie można wyłączyć lub ograniczyć."
+          ]
+        },
+        {
+          "heading": "8. Dane osobowe",
+          "paragraphs": [
+            "Aplikacja nie zbiera danych osobowych i nie przesyła ich wydawcy. Szczegóły zawiera polityka prywatności:",
+            "https://gesoft.pl/aplikacje/vpn-client/polityka-prywatnosci"
+          ]
+        },
+        {
+          "heading": "9. Zgłoszenia i reklamacje",
+          "paragraphs": [
+            "Błędy, pytania i reklamacje kieruj na devgesoft@gmail.com albo na adres wydawcy podany w punkcie 1. Opisz problem, wersję Aplikacji i Androida oraz oczekiwany sposób rozwiązania. Nie podawaj haseł ani kluczy PSK; jeśli dołączasz dziennik, użyj eksportu zanonimizowanego.",
+            "Wydawca odpowiada na reklamację w ciągu 14 dni od jej otrzymania.",
+            "Konsument może skorzystać z pozasądowych sposobów rozpatrywania sporów, na przykład z pomocy miejskiego lub powiatowego rzecznika konsumentów albo wojewódzkiego inspektoratu Inspekcji Handlowej."
+          ]
+        },
+        {
+          "heading": "10. Prawa autorskie i znaki towarowe",
+          "paragraphs": [
+            "Prawa do Aplikacji, jej nazwy, ikon i grafik należą do wydawcy. L2TP i IPsec są nazwami protokołów. Android i Google Play są znakami towarowymi Google LLC. Aplikacja nie jest powiązana z Google ani przez nie wspierana."
+          ]
+        },
+        {
+          "heading": "11. Zakończenie korzystania",
+          "paragraphs": [
+            "Możesz zakończyć korzystanie w każdej chwili, odinstalowując Aplikację. Odinstalowanie usuwa zapisane profile, hasła i klucze. Nie ma konta do usunięcia."
+          ]
+        },
+        {
+          "heading": "12. Zmiany regulaminu i prawo właściwe",
+          "paragraphs": [
+            "Regulamin jest dostępny pod adresem:",
+            "https://gesoft.pl/aplikacje/vpn-client/regulamin",
+            "Wersja obowiązuje od 1 grudnia 2026. O istotnej zmianie regulaminu wydawca informuje przez aktualizację tej strony i opisu Aplikacji w Google Play co najmniej 14 dni przed jej wejściem w życie. Zmiany nie pozbawiają Użytkownika praw już nabytych.",
+            "Regulamin podlega prawu polskiemu, bez uszczerbku dla bezwzględnie obowiązujących przepisów chroniących konsumenta w kraju jego zwykłego pobytu."
+          ]
+        }
+      ]
+    }
   }
 }
